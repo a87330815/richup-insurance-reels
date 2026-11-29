@@ -1,0 +1,32 @@
+검수 통과: 걸린 항목 없음
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 '달력 서류 책상' → OK naver / Naver 이미지 검색 / 서류정리함 책상서랍장 칼라 3단 : 예일달력
+  [사진] 02 '오래된 서류 파일' → OK naver / Naver 이미지 검색 / 오래 된 종이 서식 파일 — 스톡 사진 © maxym #7820415 오
+  [사진] 03 '달력 11월' → OK naver / Naver 이미지 검색 / 11월 달력 배경화면 - └ 잇게시판(콧멍으로 편입) - ＊여성시대＊ 차
+  [사진] 04 '체크리스트 펜' → OK naver / Naver 이미지 검색 / 체크리스트 도장 다이어리 꾸미기 투두리스트 할일 관리 만년 스탬프 : T
+  [사진] 05 '계산기 노트' → OK naver / Naver 이미지 검색 / 노트 계산기 회사 태양광 휴대용 전자 독특한 튼튼한 캐릭터 학생용 디자인
+  [사진] 06 '사무실 서류 책상' → OK naver / Naver 이미지 검색 / 사무실 책상 A4 멀티 트레이 파일꽂이 서류 정리함 카탈로그 보관 선반 
+  [사진] 07 '돋보기 서류' → OK naver / Naver 이미지 검색 / led가 장착된 대형 돋보기 LED 독서용 돗보기 : 이노베이샵
+  [사진] 08 '초기 실손, 유지 할인과 전환 할인 두 가지' → OK naver / Naver 이미지 검색 / 내달부터 초기 실손보험 할인… 유지·전환 득실 따져야
+  [TTS] ElevenLabs 빠르기 1.15
+  [TTS elevenlabs] 1/8 6.4초  2013년 전 실손, 이번 달 바뀐 점. 초기 실손 가…
+  [TTS elevenlabs] 2/8 8.0초  누가 해당될까요. 이천십삼년 삼월 이전에 가입했고, 재…
+  [TTS elevenlabs] 3/8 9.4초  이번 달부터 시행. 금융위원회 발표에 따라 이천이십육년…
+  [TTS elevenlabs] 4/8 12.5초  선택지 하나, 유지하며 할인. 기존 계약은 그대로 두고…
+  [TTS elevenlabs] 5/8 8.6초  할인 폭은 회사마다 달라요. 모든 옵션을 고르면 약 삼…
+  [TTS elevenlabs] 6/8 12.5초  선택지 둘, 전환 할인. 가입한 보험회사의 오세대 실손…
+  [TTS elevenlabs] 7/8 9.7초  바꾸기 전 꼭 비교하세요. 오세대는 비중증 비급여 자기…
+  [TTS elevenlabs] 8/8 5.5초  초기 실손, 유지 할인과 전환 할인 두 가지. 저장해두…
+배경 사진 8/8장 (출처 photos/credits.json)
+음성: elevenlabs, 총 73초
+만든 파일:
+  contentagent/out/richup/2026-11-30_초기실손할인/cards/01.png
+  contentagent/out/richup/2026-11-30_초기실손할인/cards/02.png
+  contentagent/out/richup/2026-11-30_초기실손할인/cards/03.png
+  contentagent/out/richup/2026-11-30_초기실손할인/cards/04.png
+  contentagent/out/richup/2026-11-30_초기실손할인/cards/05.png
+  contentagent/out/richup/2026-11-30_초기실손할인/cards/06.png
+  contentagent/out/richup/2026-11-30_초기실손할인/cards/07.png
+  contentagent/out/richup/2026-11-30_초기실손할인/cards/08.png
+  contentagent/out/richup/2026-11-30_초기실손할인/reel.mp4
+  contentagent/out/richup/2026-11-30_초기실손할인/caption.txt
