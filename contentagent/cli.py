@@ -40,8 +40,10 @@ def _save_script(script, outdir, cfg):
     return f
 
 
-def _plan_text(cfg):
-    p = accounts.plan(cfg)
+def _plan_text(cfg, date=None):
+    from datetime import datetime
+    now = datetime.strptime(date, "%Y-%m-%d").replace(hour=9, tzinfo=accounts.KST) if date else None
+    p = accounts.plan(cfg, now)
     lines = [f"계정: {cfg['brand']} ({cfg['handle']})  상태: {cfg.get('status', '')}",
              f"오늘: {p['date']} ({p['weekday']})"]
     if not p["series"]:
@@ -75,6 +77,7 @@ def main(argv=None):
     voice = _flag(args, "--voice")
     require_voice = _flag(args, "--require-voice")
     wait = int(_opt(args, "--wait", "0"))
+    date = _opt(args, "--date")
     if not args:
         sys.exit(__doc__)
     cmd, rest = args[0], args[1:]
@@ -93,7 +96,7 @@ def main(argv=None):
         p = accounts.plan(cfg)
         series = p["series"]["name"] if p["series"] else None
     if cmd == "plan":
-        print(_plan_text(cfg))
+        print(_plan_text(cfg, date))
     elif cmd == "prompt" and len(rest) == 2:
         print(draft.build_prompt(rest[0], Path(rest[1]).read_text(encoding="utf-8"), cfg, series))
     elif cmd == "import" and len(rest) == 2:
