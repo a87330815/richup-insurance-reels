@@ -45,14 +45,25 @@ def api(method, path, **params):
 def upload_video(path, **params):
     """resumable 컨테이너를 만들고 파일을 직접 올립니다. 컨테이너 id 를 돌려줍니다."""
     res = api("POST", f"{IG_ID}/media", upload_type="resumable", **params)
-    cid, uri = res["id"], res.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{res['id']}"
+    cid = res["id"]
     data = Path(path).read_bytes()
-    r = requests.post(uri, data=data, timeout=300, headers={
-        "Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(data))})
-    if r.status_code != 200 or not r.json().get("success", True):
-        raise SystemExit(f"업로드 실패 HTTP {r.status_code}: {scrub(r.text[:300])}")
-    print(f"  올림 {Path(path).name} ({len(data) / 1e6:.1f}MB) → 컨테이너 {cid}")
-    return cid
+    uris = list(dict.fromkeys([u for u in [res.get("uri"),
+                                           f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}",
+                                           f"https://rupload.facebook.com/ig-api-upload/{cid}"] if u]))
+    last = ""
+    for uri in uris:
+        for ctype in ("application/octet-stream", None):
+            h = {"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(data))}
+            if ctype:
+                h["Content-Type"] = ctype
+            r = requests.post(uri, data=data, timeout=300, headers=h)
+            shown = uri.replace(cid, "<id>")
+            print(f"  업로드 시도 {shown} ct={ctype} → HTTP {r.status_code} {scrub(r.text[:160])}")
+            if r.status_code == 200 and r.json().get("success", True):
+                print(f"  올림 {Path(path).name} ({len(data) / 1e6:.1f}MB) → 컨테이너 {cid}")
+                return cid
+            last = f"HTTP {r.status_code}: {scrub(r.text[:300])}"
+    raise SystemExit(f"업로드 실패 {last}")
 
 
 def wait(cid, timeout=600):
