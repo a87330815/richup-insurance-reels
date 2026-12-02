@@ -71,7 +71,7 @@ jobs:
           acc, folder, fmt = os.environ["ACCOUNT"], os.environ.get("FOLDER_IN", ""), os.environ.get("FORMAT_IN", "")
           cfg = accounts.load(acc)
           now = accounts.today()
-          names = subprocess.run(["git", "ls-tree", "--name-only", "FETCH_HEAD", f"{acc}/"], capture_output=True, text=True).stdout.split()
+          names = subprocess.run(["git", "-c", "core.quotepath=false", "ls-tree", "--name-only", "FETCH_HEAD", f"{acc}/"], capture_output=True, text=True).stdout.split()
           names = [n.split("/", 1)[1] for n in names]
           if not folder:
               today = [n for n in names if n.startswith(now.strftime("%Y-%m-%d"))]
