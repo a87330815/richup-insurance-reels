@@ -18,6 +18,8 @@ def narration(script, cfg):
     lines = [f"{script['title']}. {script.get('hook', '')}".strip()]
     lines += [f"{s['head']}. {s['body']}" for s in script["slides"]]
     lines.append(f"{script.get('summary', script['title'])}. {cfg['cta']}")
+    if (cfg.get("promo") or {}).get("narration"):
+        lines.append(cfg["promo"]["narration"])
     return [ln.replace("…", ".").replace("·", ", ") for ln in lines]
 
 

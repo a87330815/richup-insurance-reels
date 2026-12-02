@@ -161,18 +161,42 @@ def draw_end(p, script, total, photo=None):
     return im
 
 
+def draw_promo(p, total, photo=None):
+    """계정 안내(지점 소개·신청 방법) 장면. 계정 파일 "promo" 가 있을 때 맨 끝에 붙습니다."""
+    pr = p.cfg["promo"]
+    im, d = p.new(photo)
+    items = [("tag", pr.get("tag") or p.cfg["brand"], 44, None, 0, 50, None),
+             ("text", pr["title"], 84, p.c["text"], 1.22, 44, 3),
+             ("bar", None, 0, None, 0, 50, None)]
+    items += [("text", ln, 48, p.c["text"], 1.45, 22, 3) for ln in pr.get("lines", [])]
+    if pr.get("action"):
+        items.append(("text", pr["action"], 52, p.c["accent"], 1.35, 0, 2))
+    stack(p, d, items)
+    if pr.get("note"):
+        p.block(d, (p.pad, p.bottom - 150), pr["note"], 28, p.c["sub"], p.W - 2 * p.pad, max_lines=3)
+    p.footer(d, total, total, None)
+    return im
+
+
 def frames(script, cfg, kind, photos=None):
     p = Painter(cfg, kind)
-    total = len(script["slides"]) + 2
+    promo = bool(cfg.get("promo"))
+    total = len(script["slides"]) + 2 + promo
+    n_end = len(script["slides"]) + 2
     ph = list(photos or []) + [None] * total
     out = [draw_cover(p, script, total, ph[0])]
     out += [draw_slide(p, script, i, sl, total, ph[i]) for i, sl in enumerate(script["slides"], 1)]
-    out.append(draw_end(p, script, total, ph[total - 1]))
+    out.append(draw_end(p, script, total, ph[n_end - 1]))
+    if promo:
+        out.append(draw_promo(p, total, None))
     return out
 
 
 def caption_text(script, cfg):
     parts = [script.get("caption", "").strip()]
+    promo = (cfg.get("promo") or {}).get("caption")
+    if promo:
+        parts.append(promo.strip())
     for extra in cfg.get("required_caption", []) + [cfg["disclaimer"]]:
         if extra and extra not in parts[0]:
             parts.append(extra)

@@ -1,0 +1,139 @@
+name: 콘텐츠 에이전트 게시 (인스타)
+
+# contentagent-out 브랜치의 오늘(KST) 결과 폴더를 인스타그램에 올린다. 하루 1개.
+# 형식(릴스/카드뉴스)은 accounts/<계정>.json 의 요일 시리즈 format 을 따른다.
+# 계정 status 가 auto_publish 일 때만 게시한다. 이미 올린 폴더(published.json)는 건너뛴다.
+# 기본 실행은 Claude 예약 작업이 19:00 KST 에 workflow_dispatch 로 부른다.
+# 아래 schedule 은 그게 빠졌을 때의 예비(19:40 KST, GitHub 지연 감안)다.
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        description: "계정 id"
+        required: true
+        default: richup
+      folder:
+        description: "결과폴더 이름 (비우면 오늘 KST 날짜 폴더)"
+        required: false
+        default: ""
+      format:
+        description: "reel / carousel (비우면 계정 요일 편성대로)"
+        required: false
+        default: ""
+      publish:
+        description: "실제 게시 (끄면 업로드·처리까지만)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "40 10 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contentagent-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ACCOUNT: ${{ inputs.account || 'richup' }}
+      FOLDER_IN: ${{ inputs.folder }}
+      FORMAT_IN: ${{ inputs.format }}
+      # 체크 해제된 boolean 은 문자열 "false" 로 온다. 예약 실행(schedule)은 게시.
+      PUBLISH_IN: ${{ github.event_name == 'schedule' && 'true' || inputs.publish }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 의존성
+        run: |
+          pip install -q requests
+          command -v ffmpeg || { sudo apt-get update -qq; sudo apt-get install -y -qq --no-install-recommends ffmpeg; }
+
+      - name: 오늘 폴더·형식 고르기
+        id: pick
+        run: |
+          set -e
+          case "$ACCOUNT$FOLDER_IN" in *..*|*/*) echo "::error::잘못된 이름"; exit 1;; esac
+          git fetch -q --depth 1 origin contentagent-out
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, subprocess, sys
+          from datetime import datetime
+          sys.path.insert(0, ".")
+          from contentagent import accounts
+          acc, folder, fmt = os.environ["ACCOUNT"], os.environ.get("FOLDER_IN", ""), os.environ.get("FORMAT_IN", "")
+          cfg = accounts.load(acc)
+          now = accounts.today()
+          names = subprocess.run(["git", "ls-tree", "--name-only", "FETCH_HEAD", f"{acc}/"], capture_output=True, text=True).stdout.split()
+          names = [n.split("/", 1)[1] for n in names]
+          if not folder:
+              today = [n for n in names if n.startswith(now.strftime("%Y-%m-%d"))]
+              folder = sorted(today)[-1] if today else ""
+          day = datetime.strptime(folder[:10], "%Y-%m-%d").replace(tzinfo=accounts.KST) if folder[:10].count("-") == 2 else now
+          s = accounts.series_for(cfg, day)
+          fmt = fmt or (s or {}).get("format") or cfg.get("default_format", "reel")
+          print(f"folder={folder}")
+          print(f"format={fmt}")
+          print(f"status={cfg.get('status', '')}")
+          PY
+          cat "$GITHUB_OUTPUT"
+
+      - name: 결과 폴더 받기
+        if: steps.pick.outputs.folder != ''
+        env:
+          FOLDER: ${{ steps.pick.outputs.folder }}
+        run: |
+          git archive FETCH_HEAD "$ACCOUNT/$FOLDER" | tar -x -C "$RUNNER_TEMP"
+          D="$RUNNER_TEMP/$ACCOUNT/$FOLDER"
+          ls -la "$D"
+          python -c "import json,sys; s=json.load(open(sys.argv[1])); sys.exit(0 if s.get('ok') else 1)" "$D/status.json" \
+            || { echo "::error::렌더 결과가 실패 상태입니다(status.json ok=false)"; exit 1; }
+          echo "D=$D" >> "$GITHUB_ENV"
+
+      - name: 게시
+        if: steps.pick.outputs.folder != ''
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID || vars.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_API_HOST: ${{ vars.IG_API_HOST || 'graph.facebook.com' }}
+          FORMAT: ${{ steps.pick.outputs.format }}
+          STATUS: ${{ steps.pick.outputs.status }}
+        run: |
+          set -o pipefail
+          FLAG=""
+          if [ "$PUBLISH_IN" = "true" ]; then
+            [ "$STATUS" = "auto_publish" ] || { echo "::error::계정 status=$STATUS — auto_publish 가 아니라 게시하지 않습니다"; exit 1; }
+            FLAG="--publish"; echo "::warning::실제 게시 모드"
+          fi
+          python -u -m contentagent.igpublish "$D" --format "$FORMAT" $FLAG 2>&1 | tee "$D/publish.log"
+
+      - name: 게시 기록 올리기 (contentagent-out)
+        if: always() && steps.pick.outputs.folder != ''
+        env:
+          FOLDER: ${{ steps.pick.outputs.folder }}
+        run: |
+          [ -f "$D/publish.log" ] || exit 0
+          W=$(mktemp -d)
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            rm -rf "$W"; mkdir -p "$W"; cd "$W"
+            git init -q && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            git fetch -q --depth 1 origin contentagent-out && git checkout -q -b contentagent-out FETCH_HEAD
+            cp "$D/publish.log" "$ACCOUNT/$FOLDER/publish.log"
+            [ -f "$D/published.json" ] && cp "$D/published.json" "$ACCOUNT/$FOLDER/published.json"
+            git add -A && git commit -qm "게시 기록: $ACCOUNT/$FOLDER (run ${{ github.run_id }})" || exit 0
+            git push -q origin contentagent-out && exit 0
+            cd "$GITHUB_WORKSPACE"; sleep $((i * 5))
+          done
+          exit 1
+
+      - name: 오늘 폴더 없음
+        if: steps.pick.outputs.folder == ''
+        run: echo "::warning::오늘 날짜 결과 폴더가 contentagent-out 에 없습니다. 게시하지 않습니다."

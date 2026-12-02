@@ -88,8 +88,17 @@ def fetch(script, cfg, outdir):
     naver = bool(os.environ.get("NAVER_CLIENT_ID", "").strip() and os.environ.get("NAVER_CLIENT_SECRET", "").strip())
     print(f"  [사진] 공급자: {'naver → ' if naver else ''}{'unsplash → ' if key else ''}openverse")
     fb = cfg.get("photo_fallback") or ["office desk morning light"]
+    # 지점이 직접 보낸 사진: 대본의 photo_file / slides[].photo_file / end_photo_file (저장소 기준 경로)
+    own = [script.get("photo_file")] + [sl.get("photo_file") for sl in script.get("slides", [])] + [script.get("end_photo_file")]
+    root = Path(__file__).resolve().parent.parent
     for n, (q, qk) in enumerate(zip(queries(script, cfg), queries_kr(script, cfg)), 1):
         got = None
+        mine = own[n - 1] if n - 1 < len(own) else None
+        if mine and (root / mine).is_file() and (root / mine).resolve().is_relative_to(root):
+            f = pd / f"{n:02d}.jpg"; Image.open(root / mine).convert("RGB").save(f, quality=90)
+            credits.append({"page": n, "query": "", "source": "지점 제공", "url": mine, "credit": "리치업지점"})
+            print(f"  [사진] {n:02d} 지점 제공 사진 {mine}")
+            paths.append(f); continue
         # 1) 네이버(한국어) 2) 대본 영문 검색어 3) 계정 기본 검색어 순서로 시도
         tries = ([("naver", qk, _naver)] if naver and qk else [])
         for qq in dict.fromkeys([q, fb[n % len(fb)]]):

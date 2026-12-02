@@ -7,7 +7,7 @@
 - 저장소 최상위에서 `pip install pillow` (ffmpeg 이 있으면 릴스 MP4까지 만듭니다).
 - `python3 -m contentagent --account $ACCOUNT plan` 을 실행해 오늘(KST) 시리즈, 주제 후보, 출처 우선순위, 납품 폴더 id 를 확인합니다.
   "쉬는 날"이면 업무일지에 `휴무`만 남기고 끝냅니다.
-- 계정 파일의 `writing_rules`, `rule_presets`, `banned_names`, `status` 를 읽습니다. `status` 가 `draft_only` 면 게시하지 않습니다(지금 모든 계정).
+- 계정 파일의 `writing_rules`, `rule_presets`, `banned_names`, `status` 를 읽습니다. `status` 가 `draft_only` 면 게시하지 않습니다. `auto_publish` 면 이 단계(제작·납품)는 그대로 하고, 게시는 `contentagent_publish.yml` 이 `schedule.post_times_kst` 에 contentagent-out 의 오늘 폴더를 올립니다(richup: 매일 19:00).
 
 ## 1. 지난 주제 확인
 드라이브 납품 폴더(`delivery.drive_folder_id`)의 하위 폴더 이름(`YYYY-MM-DD_주제`)을 보고 최근 14일 주제와 겹치지 않게 합니다.

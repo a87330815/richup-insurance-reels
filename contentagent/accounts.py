@@ -59,9 +59,29 @@ def today(now=None):
     return (now or datetime.now(KST)).astimezone(KST)
 
 
+def active_events(cfg, date):
+    """date(YYYY-MM-DD)에 진행 중인 행사. 계정 파일 "events" 의 start~end, closed 가 아닌 것."""
+    return [e for e in cfg.get("events", [])
+            if not e.get("closed") and e.get("start", "0000") <= date <= e.get("end", "9999")]
+
+
+def series_for(cfg, d):
+    """그날 시리즈. needs 조건(event / branch_news)이 안 맞으면 fallback 시리즈로 바꿉니다."""
+    s = cfg["series_by_weekday"].get(WEEKDAYS[d.weekday()])
+    date = d.strftime("%Y-%m-%d")
+    while s and s.get("needs"):
+        ok = (s["needs"] == "event" and active_events(cfg, date)) or \
+             (s["needs"] == "branch_news" and [n for n in cfg.get("branch_news", []) if not n.get("posted")])
+        if ok:
+            break
+        s = s.get("fallback")
+    if s:
+        s = {**s, "format": s.get("format") or cfg.get("default_format", "reel")}
+    return s
+
+
 def plan(cfg, now=None):
-    """오늘(KST) 이 계정이 할 일. 쉬는 날이면 series 가 None."""
+    """오늘(KST) 이 계정이 할 일. 쉬는 날이면 series 가 None. series["format"] = reel | carousel."""
     d = today(now)
     key = WEEKDAYS[d.weekday()]
-    s = cfg["series_by_weekday"].get(key)
-    return {"date": d.strftime("%Y-%m-%d"), "weekday": key, "series": s}
+    return {"date": d.strftime("%Y-%m-%d"), "weekday": key, "series": series_for(cfg, d)}

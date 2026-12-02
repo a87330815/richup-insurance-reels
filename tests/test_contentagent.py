@@ -32,7 +32,18 @@ class AccountsTest(unittest.TestCase):
         cfg = accounts.load("richup")
         wed = accounts.plan(cfg, datetime(2026, 11, 25, 9, tzinfo=accounts.KST))
         self.assertEqual(wed["series"]["name"], "보험금 청구 꿀팁")
-        self.assertIsNone(accounts.plan(cfg, datetime(2026, 11, 28, 9, tzinfo=accounts.KST))["series"])
+        self.assertEqual(wed["series"]["format"], "reel")
+        # 토요일: 진행 중 행사가 있으면 행사 안내(카드뉴스), 없으면 보험 상식(릴스)
+        sat = datetime(2026, 12, 5, 9, tzinfo=accounts.KST)
+        self.assertEqual(accounts.plan(cfg, sat)["series"]["name"], "행사 안내")
+        no_event = {**cfg, "events": []}
+        self.assertEqual(accounts.plan(no_event, sat)["series"]["format"], "reel")
+        # 금요일: 지점 소식이 없으면 설계사의 하루
+        fri = datetime(2026, 12, 4, 9, tzinfo=accounts.KST)
+        self.assertEqual(accounts.plan({**cfg, "branch_news": []}, fri)["series"]["name"], "설계사의 하루")
+        self.assertEqual(accounts.plan({**cfg, "branch_news": [{"title": "x"}]}, fri)["series"]["name"], "리치업지점 소식")
+        # 쉬는 요일이 없는 계정 설정이면 None
+        self.assertIsNone(accounts.plan({**cfg, "series_by_weekday": {}}, sat)["series"])
 
 
 class RichupComplianceTest(unittest.TestCase):
@@ -77,12 +88,14 @@ class EngineTest(unittest.TestCase):
         cap = render.caption_text(sample(), cfg)
         for phrase in cfg["required_caption"] + [cfg["disclaimer"]]:
             self.assertIn(phrase, cap)
+        self.assertIn("richup-survey", cap)
+        self.assertLess(len(cap), 2200)
 
     def test_render_cards(self):
         cfg = accounts.load("richup")
         with tempfile.TemporaryDirectory() as d:
             made = render.render(sample(), cfg, d, reel=False)
-            self.assertEqual(len(list(Path(d, "cards").glob("*.png"))), len(sample()["slides"]) + 2)
+            self.assertEqual(len(list(Path(d, "cards").glob("*.png"))), len(sample()["slides"]) + 3)  # + 지점 안내 장면
             self.assertTrue(any(str(m).endswith("caption.txt") for m in made))
 
 
@@ -97,7 +110,8 @@ def test_narration_and_remote_request(tmp_path):
     src = Path(__file__).resolve().parents[1] / "agents/content/examples/richup/script.json"
     script = _j.loads(src.read_text(encoding="utf-8"))
     lines = _v.narration(script, cfg)
-    assert len(lines) == len(script["slides"]) + 2
+    assert len(lines) == len(script["slides"]) + 3  # + 지점 안내(promo) 한 줄
+    assert "리치업지점" in lines[-1]
     d = tmp_path / "2026-11-25_테스트"; d.mkdir()
     (d / "script.json").write_bytes(src.read_bytes())
     req = _j.loads(_r.request("richup", d / "script.json"))
