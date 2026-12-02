@@ -1,6 +1,21 @@
-계정 17841453286591100 / 형식 reel / 드라이런(게시 안 함) / 2026-12-02_실손24청구
-  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
-  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=None → HTTP 200 {"success":true,"message":"Upload Successful."}
-  올림 reel.mp4 (6.2MB) → 컨테이너 18026050781776220
-처리 완료: 18026050781776220
+계정 17841453286591100 / 형식 carousel / 드라이런(게시 안 함) / 2026-12-02_실손24청구
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 01.mp4 (0.3MB) → 컨테이너 18026051267776220
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 02.mp4 (0.3MB) → 컨테이너 18026051384776220
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 03.mp4 (0.2MB) → 컨테이너 18026051396776220
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 04.mp4 (0.4MB) → 컨테이너 18026051534776220
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 05.mp4 (0.1MB) → 컨테이너 18026051558776220
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 06.mp4 (0.3MB) → 컨테이너 18026051711776220
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 07.mp4 (0.4MB) → 컨테이너 18026051759776220
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 08.mp4 (0.3MB) → 컨테이너 18026051885776220
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 09.mp4 (0.1MB) → 컨테이너 18026051948776220
+처리 완료: 18026051963776220
 드라이런이라 여기서 멈춥니다.
