@@ -8,7 +8,7 @@
 | 기획 | 매주 일요일 저녁 | 다음 주 7개 편성 확인, 필요한 소재 요청 | `accounts/richup.json` 의 series_by_weekday·events·branch_news 를 보고, 모자란 소재를 "무엇을 / 언제까지 / 어느 게시물에" 형식으로 지점장에게 요청 |
 | 제작 | 매일 08:17 KST | 오늘 1개 제작 | `agents/content/RUNBOOK.md` (ACCOUNT=richup). 형식은 plan 의 "게시 형식" |
 | 검수 | 제작 중 | 자동 검수 | `[수정필요]` 가 남으면 그날은 게시하지 않고 보고 |
-| 게시 | 매일 19:00 KST | contentagent-out 오늘 폴더 게시 | `contentagent_publish.yml` (publish=true). 예비: 19:40 GitHub 예약 실행 |
+| 게시 | 매일 19:00 KST | contentagent-out 오늘 폴더 게시 | `contentagent_publish.yml` GitHub 예약 실행 18:55 KST(예비 19:35). 수동은 publish=true 로 실행 |
 | 성과 | 매주 월요일 | 게시 건수, 설문 신청 수, 팔로워 | 경영실장 브리핑에 포함 |
 
 ## 편성 (요약)
