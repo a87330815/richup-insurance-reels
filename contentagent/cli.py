@@ -40,15 +40,26 @@ def _save_script(script, outdir, cfg):
     return f
 
 
-def _plan_text(cfg):
-    p = accounts.plan(cfg)
+def _plan_text(cfg, date=None):
+    from datetime import datetime
+    now = datetime.strptime(date, "%Y-%m-%d").replace(hour=9, tzinfo=accounts.KST) if date else None
+    p = accounts.plan(cfg, now)
     lines = [f"계정: {cfg['brand']} ({cfg['handle']})  상태: {cfg.get('status', '')}",
              f"오늘: {p['date']} ({p['weekday']})"]
     if not p["series"]:
         lines.append("오늘은 쉬는 날입니다(series_by_weekday 에 없음). 만들지 않습니다.")
     else:
         s = p["series"]
-        lines += [f"시리즈: {s['name']}", f"방향: {s['brief']}"]
+        lines += [f"시리즈: {s['name']}", f"방향: {s['brief']}",
+                  f"게시 형식: {s['format']} (reel=릴스, carousel=카드뉴스 여러 장)"]
+        if s.get("needs") == "event":
+            for e in accounts.active_events(cfg, p["date"]):
+                lines.append("진행 중 행사: " + json.dumps(e, ensure_ascii=False))
+        if s.get("needs") == "branch_news":
+            for n in [n for n in cfg.get("branch_news", []) if not n.get("posted")][:3]:
+                lines.append("지점 소식(아직 안 올린 것, 맨 앞 것부터): " + json.dumps(n, ensure_ascii=False))
+    if cfg.get("promo"):
+        lines.append("모든 게시물 끝에 지점 안내 장면·캡션이 자동으로 붙습니다(계정 파일 promo). 대본에 따로 넣지 않습니다.")
     lines.append("주제 후보 풀: " + " / ".join(cfg.get("topic_pool", [])))
     lines.append("출처 우선순위: " + " > ".join(cfg.get("sources_priority", [])))
     dl = cfg["delivery"]
@@ -66,6 +77,7 @@ def main(argv=None):
     voice = _flag(args, "--voice")
     require_voice = _flag(args, "--require-voice")
     wait = int(_opt(args, "--wait", "0"))
+    date = _opt(args, "--date")
     if not args:
         sys.exit(__doc__)
     cmd, rest = args[0], args[1:]
@@ -84,7 +96,7 @@ def main(argv=None):
         p = accounts.plan(cfg)
         series = p["series"]["name"] if p["series"] else None
     if cmd == "plan":
-        print(_plan_text(cfg))
+        print(_plan_text(cfg, date))
     elif cmd == "prompt" and len(rest) == 2:
         print(draft.build_prompt(rest[0], Path(rest[1]).read_text(encoding="utf-8"), cfg, series))
     elif cmd == "import" and len(rest) == 2:

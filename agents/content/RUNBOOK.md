@@ -7,7 +7,7 @@
 - 저장소 최상위에서 `pip install pillow` (ffmpeg 이 있으면 릴스 MP4까지 만듭니다).
 - `python3 -m contentagent --account $ACCOUNT plan` 을 실행해 오늘(KST) 시리즈, 주제 후보, 출처 우선순위, 납품 폴더 id 를 확인합니다.
   "쉬는 날"이면 업무일지에 `휴무`만 남기고 끝냅니다.
-- 계정 파일의 `writing_rules`, `rule_presets`, `banned_names`, `status` 를 읽습니다. `status` 가 `draft_only` 면 게시하지 않습니다(지금 모든 계정).
+- 계정 파일의 `writing_rules`, `rule_presets`, `banned_names`, `status` 를 읽습니다. `status` 가 `draft_only` 면 게시하지 않습니다. `auto_publish` 면 이 단계(제작·납품)는 그대로 하고, 게시는 `contentagent_publish.yml` 이 `schedule.post_times_kst` 에 contentagent-out 의 오늘 폴더를 올립니다(richup: 매일 19:00).
 
 ## 1. 지난 주제 확인
 드라이브 납품 폴더(`delivery.drive_folder_id`)의 하위 폴더 이름(`YYYY-MM-DD_주제`)을 보고 최근 14일 주제와 겹치지 않게 합니다.
@@ -54,6 +54,12 @@ WebSearch 로 `sources_priority` 순서대로 찾습니다. 언론 기사는 사
 
 ## 8. 끝 보고
 한 줄: `<브랜드> | 시리즈 | 주제 | 드라이브 폴더 주소`. 실패하면 어느 단계에서 왜 막혔는지.
+
+## 9. 주말분 미리 만들기 (금요일, 계정 schedule 이 매일 게시일 때)
+예약 작업은 평일에만 돕니다. 계정 `schedule.post_times_kst` 가 있고 `status` 가 `auto_publish` 인 계정은
+**금요일 실행에서 토·일 분까지 3개**를 만듭니다. 토·일 분은 `python3 -m contentagent --account $ACCOUNT plan --date YYYY-MM-DD`
+로 그날 시리즈·형식을 보고, 1~5단계와 5-1 을 그날 날짜 폴더(`YYYY-MM-DD_주제`)로 그대로 반복합니다.
+게시는 `contentagent_publish.yml` 이 날짜 폴더를 골라 그날 19:00 에 올립니다. 드라이브 납품·업무일지에도 세 건을 적습니다.
 
 ## 금지 (모든 계정)
 - 메모에 없는 숫자, 기사 문장 그대로 옮기기, 출처 사진·그래픽 사용.
