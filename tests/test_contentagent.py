@@ -31,16 +31,19 @@ class AccountsTest(unittest.TestCase):
     def test_plan_weekday_and_weekend(self):
         cfg = accounts.load("richup")
         wed = accounts.plan(cfg, datetime(2026, 11, 25, 9, tzinfo=accounts.KST))
-        self.assertEqual(wed["series"]["name"], "보험금 청구 꿀팁")
+        self.assertEqual(wed["series"]["name"], "상품 개정·판매중지 브리핑")
         self.assertEqual(wed["series"]["format"], "reel")
         # 토요일: 진행 중 행사가 있으면 행사 안내(카드뉴스), 없으면 보험 상식(릴스)
         sat = datetime(2026, 12, 5, 9, tzinfo=accounts.KST)
-        self.assertEqual(accounts.plan(cfg, sat)["series"]["name"], "행사 안내")
+        ev = {**cfg, "events": [{"name": "신입 설명회", "start": "2026-12-01", "end": "2026-12-31"}]}
+        self.assertEqual(accounts.plan(ev, sat)["series"]["name"], "지점 행사·리쿠르팅 안내")
+        # 소비자 설문 행사는 닫혀 있어 영업 노하우로 대체
+        self.assertEqual(accounts.plan(cfg, sat)["series"]["name"], "영업 노하우 한 장")
         no_event = {**cfg, "events": []}
         self.assertEqual(accounts.plan(no_event, sat)["series"]["format"], "reel")
         # 금요일: 지점 소식이 없으면 설계사의 하루
         fri = datetime(2026, 12, 4, 9, tzinfo=accounts.KST)
-        self.assertEqual(accounts.plan({**cfg, "branch_news": []}, fri)["series"]["name"], "설계사의 하루")
+        self.assertEqual(accounts.plan({**cfg, "branch_news": []}, fri)["series"]["name"], "설계사로 일한다는 것")
         self.assertEqual(accounts.plan({**cfg, "branch_news": [{"title": "x"}]}, fri)["series"]["name"], "리치업지점 소식")
         # 쉬는 요일이 없는 계정 설정이면 None
         self.assertIsNone(accounts.plan({**cfg, "series_by_weekday": {}}, sat)["series"])
@@ -78,17 +81,19 @@ class RichupComplianceTest(unittest.TestCase):
 class EngineTest(unittest.TestCase):
     def test_prompt_contains_account_rules(self):
         cfg = accounts.load("richup")
-        p = draft.build_prompt("소멸시효", "사실", cfg, "보험금 청구 꿀팁")
+        p = draft.build_prompt("1200%룰", "사실", cfg, "법·규정·수수료 변경 체크")
         self.assertIn("리치업지점", p)
         self.assertIn("굿리치", p)  # 금지 규칙 문장으로 들어감
-        self.assertIn("보험금 청구 꿀팁", p)
+        self.assertIn("법·규정·수수료 변경 체크", p)
+        self.assertIn("설계사", p)
 
     def test_caption_has_required_notice(self):
         cfg = accounts.load("richup")
         cap = render.caption_text(sample(), cfg)
         for phrase in cfg["required_caption"] + [cfg["disclaimer"]]:
             self.assertIn(phrase, cap)
-        self.assertIn("richup-survey", cap)
+        self.assertIn("합류·교육 문의", cap)
+        self.assertNotIn("richup-survey", cap)
         self.assertLess(len(cap), 2200)
 
     def test_render_cards(self):
