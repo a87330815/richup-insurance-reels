@@ -1,9 +1,9 @@
 {
  "series": "속보 · 11월 27일 금융위 발표",
- "title": "1월 1일 계약부터, 수수료 한도가 하나 더 생깁니다",
- "hook": "분급제 시작과 함께 바뀌는 3가지와 지금 할 일",
- "photo": "calendar desk january",
- "photo_kr": "책상 위 탁상 달력",
+ "title": "D-28, 1월 계약부터 수수료 한도 또 생깁니다",
+ "hook": "첫해에 몰아 받던 수수료, 이제 4년에 나눠 받습니다",
+ "photo": "worried man calculator bills",
+ "photo_kr": "계산기 보며 고민하는 남자",
  "slides": [
   {
    "head": "4년 나눠 받기 시작",
@@ -26,8 +26,8 @@
   {
    "head": "지금 할 일",
    "body": "주력 상품의 나이·납입기간별 새 지급기준을 확인하고, 연말 시책이 회사 지급기준 안에 있는지 점검하세요.",
-   "photo": "checklist clipboard",
-   "photo_kr": "체크리스트 클립보드"
+   "photo": "businessman stressed documents",
+   "photo_kr": "서류 보며 스트레스 받는 직장인"
   }
  ],
  "summary": "1월 1일 이후 계약부터 적용됩니다",
@@ -39,6 +39,7 @@
   "#표준해약공제액",
   "#GA",
   "#보험업감독규정",
+  "#굿리치",
   "#리치업지점"
  ],
  "sources": [
