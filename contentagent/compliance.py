@@ -4,7 +4,7 @@
 계정별 검사: 계정 설정의 rule_presets + compliance.block / compliance.warn (presets.py 참고).
 """
 import re
-from . import presets
+from . import presets, topics
 
 WEAK_SOURCES = r"^(google\s*trends|구글\s*트렌드|네이버\s*데이터랩|뉴스|인터넷|SNS|유튜브)$"
 NUMBER = re.compile(r"\d")
@@ -61,6 +61,8 @@ def check(script, cfg):
     if has_numbers and srcs and not strong:
         out.append(("block", "sources", "숫자가 있는데 출처가 검색 트렌드·불명확한 출처뿐입니다."))
 
+    # 주제 검수 기록(최신성·설계사 관련성·갈래) — contentagent/topics.py
+    out += topics.gate(script, cfg)
     return out
 
 

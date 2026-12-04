@@ -8,7 +8,7 @@
 | 기획 | 매주 일요일 저녁 | 다음 주 7개 편성 확인, 필요한 소재 요청 | `accounts/richup.json` 의 series_by_weekday·events·branch_news 를 보고, 모자란 소재를 "무엇을 / 언제까지 / 어느 게시물에" 형식으로 지점장에게 요청 |
 | 제작 | 매일 08:17 KST | 오늘 1개 제작 | `agents/content/RUNBOOK.md` (ACCOUNT=richup). 형식은 plan 의 "게시 형식" |
 | 검수 | 제작 중 | 자동 검수 | `[수정필요]` 가 남으면 그날은 게시하지 않고 보고 |
-| 게시 | 매일 19:00 KST | contentagent-out 오늘 폴더 게시 | `contentagent_publish.yml` GitHub 예약 실행 18:52 KST(예비 19:33). 수동은 publish=true 로 실행 |
+| 게시 | **지점장 승인 후** (2026-12-04~) | 승인한 폴더만 게시 | 계정 status=approval_required 라 예약 실행은 건너뜀. 승인 후 `contentagent_publish.yml` 을 folder 지정 + publish=true 로 수동 실행 |
 | 성과 | 매주 월요일 | 게시 건수, 합류·교육 문의(DM) 수, 팔로워 | 경영실장 브리핑에 포함 |
 
 ## 대상 (지점장 지시 2026-12-03)
@@ -21,6 +21,11 @@
 - **표지 태그(series):** 최신 소식이면 "속보 · M월 D일 ○○ 발표"처럼 날짜를 넣습니다.
 - **캡션:** 끝에 "출처: 기관·매체(YYYY-MM-DD)"를 꼭 적습니다.
 - **길이:** 표지 + 본문 4장 + 모집 안내 = 6장면, 음성 1.2배(최대). 45~60초 목표. (`summary_scene: false`)
+
+## 주제 검수 (지점장 지시 2026-12-04)
+소재는 `python -m contentagent --account richup topics <news.json>` 결과(topics.md)에서 **통과**한 것만 씁니다.
+갈래: 뉴스형(14일 이내) · 이슈성 정보형(최근 이슈와 연결) · AI 활용형(구체적 업무 활용) · 영업 노하우형(웹 검색 60일 이내 자료) ·
+지점 AI 사례형("리치업지점은 AI로 이렇게 한다, 같이 하자"). 통과 소재가 없으면 만들지 않고 보고합니다. 자세한 건 agents/content/RUNBOOK.md 2단계.
 
 ## 편성 (요약)
 **형식: 당분간 모든 요일 릴스** (지점장 지시 2026-12-04, 카드뉴스는 기존 팔로워 피드에만 주로 노출돼 신규 설계사 도달이 약함).

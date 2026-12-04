@@ -14,8 +14,13 @@ on:
         description: "결과폴더 이름 (예: 2026-11-25_실손청구)"
         required: true
       script_b64:
-        description: "script.json 을 base64 로 (python -m contentagent remote 가 만들어 줌)"
-        required: true
+        description: "script.json 을 base64 로 (python -m contentagent remote 가 만들어 줌). 주제 검수만 할 때는 비움"
+        required: false
+        default: ""
+      topics_only:
+        description: "렌더 없이 네이버 뉴스 수집 + 주제 검수(topics.md)만"
+        type: boolean
+        default: false
       voice:
         description: "음성 넣기"
         type: boolean
@@ -51,6 +56,7 @@ jobs:
           command -v ffmpeg && command -v ffprobe
 
       - name: 대본 풀기
+        if: ${{ !inputs.topics_only }}
         env:
           ACCOUNT: ${{ inputs.account }}
           FOLDER: ${{ inputs.folder }}
@@ -64,6 +70,7 @@ jobs:
 
       - name: 검수 + 렌더
         id: render
+        if: ${{ !inputs.topics_only }}
         env:
           ACCOUNT: ${{ inputs.account }}
           FOLDER: ${{ inputs.folder }}
@@ -91,12 +98,24 @@ jobs:
           NAVER_NEWS_CLIENT_SECRET: ${{ secrets.NAVER_NEWS_CLIENT_SECRET }}
         run: python -u -m contentagent.news "$ACCOUNT" "contentagent/out/$ACCOUNT/$FOLDER/news.json" --days 21
 
+      - name: 주제 검수 (최신성·설계사 영향도·소비자용/일반론 탈락 → topics.md)
+        id: topics
+        continue-on-error: true
+        env:
+          ACCOUNT: ${{ inputs.account }}
+          FOLDER: ${{ inputs.folder }}
+        run: |
+          D="contentagent/out/$ACCOUNT/$FOLDER"
+          [ -f "$D/news.json" ] || { echo "news.json 없음"; exit 1; }
+          python -u -m contentagent --account "$ACCOUNT" topics "$D/news.json" --out "$D" | tee "$GITHUB_STEP_SUMMARY"
+
       - name: 결과 올리기 (contentagent-out 브랜치)
         if: always()
         env:
           ACCOUNT: ${{ inputs.account }}
           FOLDER: ${{ inputs.folder }}
-          OK: ${{ steps.render.outcome == 'success' }}
+          OK: ${{ steps.render.outcome == 'success' || (inputs.topics_only && steps.topics.outcome == 'success') }}
+          TOPICS_ONLY: ${{ inputs.topics_only }}
         run: |
           D="contentagent/out/$ACCOUNT/$FOLDER"
           [ -d "$D" ] || exit 0
@@ -105,7 +124,9 @@ jobs:
           d, ok, run = pathlib.Path(sys.argv[1]), sys.argv[2] == "true", sys.argv[3]
           log = (d / "render.log").read_text(encoding="utf-8") if (d / "render.log").exists() else ""
           notes = [l for l in log.splitlines() if l.startswith(("음성", "배경 사진", "[확인]", "[수정필요]", "음성을"))]
-          json.dump({"ok": ok and (d / "reel.mp4").exists(), "run_id": run, "notes": notes},
+          import os
+          done = (d / "topics.md").exists() if os.environ.get("TOPICS_ONLY") == "true" else (d / "reel.mp4").exists()
+          json.dump({"ok": ok and done, "run_id": run, "notes": notes},
                     open(d / "status.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
           PY
           rm -rf "$D/reel_frames"

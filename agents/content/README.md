@@ -24,7 +24,7 @@ agents/content/
 | `rule_presets`, `banned_names`, `compliance` | 자동 검수(block = 제작 중단, warn = 확인 표시) |
 | `disclaimer`, `required_caption`, `default_hashtags`, `cta` | 카드·캡션에 자동으로 붙는 문구 |
 | `schedule`, `delivery` | 실행 시각, 드라이브 납품 폴더·업무일지 폴더 id |
-| `status` | `draft_only`(납품까지만) / `auto_post`(자동 게시, 아직 없음) |
+| `status` | `draft_only`(납품까지만) / `approval_required`(제작 후 승인받은 폴더만 수동 게시) / `auto_publish`(예약 자동 게시) |
 
 ## 새 계정 추가 (5분)
 1. `python3 -m contentagent new <계정id>` → `accounts/<계정id>.json` 생성

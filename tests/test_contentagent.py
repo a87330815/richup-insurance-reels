@@ -11,7 +11,11 @@ SAMPLE = ROOT / "agents/content/examples/richup/script.json"
 
 
 def sample():
-    return json.loads(SAMPLE.read_text(encoding="utf-8"))
+    s = json.loads(SAMPLE.read_text(encoding="utf-8"))
+    # 주제 검수 기록(2026-12-04~ richup 필수). 날짜는 오늘로.
+    s["topic_review"] = {"type": "뉴스형", "id": "N1", "date": datetime.now(accounts.KST).strftime("%Y-%m-%d"),
+                         "reasons": ["최신성 +3", "설계사 영향 +3: 제재·처분"]}
+    return s
 
 
 class AccountsTest(unittest.TestCase):

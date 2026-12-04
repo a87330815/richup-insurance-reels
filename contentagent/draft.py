@@ -60,7 +60,14 @@ def build_prompt(topic, facts, cfg, series=None):
             + "\n\n아래 JSON 형식으로만 답해(설명 붙이지 말 것):\n"
             + json.dumps({"series": series, "title": "", "hook": "", "photo": "", "photo_kr": "", "slides": [{"head": "", "body": "", "photo": "", "photo_kr": ""}],
                           "summary": "", "caption": "", "hashtags": ["#"],
-                          "sources": [{"name": "", "date": "YYYY-MM-DD", "url": ""}]}, ensure_ascii=False, indent=1))
+                          "sources": [{"name": "", "date": "YYYY-MM-DD", "url": ""}],
+                          "topic_review": {"type": "뉴스형 | 이슈성 정보형 | AI 활용형 | 영업 노하우형 | 지점 AI 사례형",
+                                           "id": "topics.md 의 id", "date": "근거 소식 발표일 YYYY-MM-DD",
+                                           "reasons": ["topics.md 의 통과 사유 그대로"],
+                                           "linked_news": "(이슈성 정보형만) 연결된 기사 제목 (YYYY-MM-DD)",
+                                           "references": "(영업 노하우형만) [{name, date, url}] 60일 이내 자료",
+                                           "practice": "(지점 AI 사례형만) branch_ai_practices 의 name"}},
+                         ensure_ascii=False, indent=1))
 
 
 def draft_openai(prompt, cfg):
