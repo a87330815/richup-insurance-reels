@@ -115,7 +115,9 @@ def score_cluster(arts, cfg, now, series=None):
     titles = " ".join(a["title"] for a in arts)
     dates = [d for d in (_date(a.get("date", "")) for a in arts) if d]
     first = min(dates) if dates else None
-    age = (now - first).days if first else None
+    last = max(dates) if dates else None
+    # 최신성은 그 소식의 가장 최근 보도 기준(계속 이어지는 이슈는 오늘도 이슈). 첫 보도일도 함께 기록.
+    age = (now - last).days if last else None
     reasons, rejects, score = [], [], 0
 
     is_ai = bool(re.search(AI, titles, re.I))
@@ -126,11 +128,12 @@ def score_cluster(arts, cfg, now, series=None):
     if age is None:
         rejects.append("발표일을 알 수 없음")
     elif age > max_age:
-        rejects.append(f"오래된 소식(첫 보도 {first:%Y-%m-%d}, {age}일 전 > 기준 {max_age}일)")
+        rejects.append(f"오래된 소식(최근 보도 {last:%Y-%m-%d}, {age}일 전 > 기준 {max_age}일)")
     else:
         rs = 3 if age <= 3 else 2 if age <= 7 else 1
         score += rs
-        reasons.append(f"최신성 +{rs}: 첫 보도 {first:%Y-%m-%d} ({age}일 전)")
+        since = f", 첫 보도 {first:%Y-%m-%d}" if first != last else ""
+        reasons.append(f"최신성 +{rs}: 최근 보도 {last:%Y-%m-%d} ({age}일 전{since})")
 
     # 2) 무조건 탈락 규칙 (제목 기준 — 본문 요약은 언급만 있어도 걸리므로)
     for why, pat in REJECT:
@@ -187,7 +190,7 @@ def score_cluster(arts, cfg, now, series=None):
     if not rejects and not passed:
         rejects.append(f"점수 부족({score} < {need})")
     return {"type": typ, "headline": head["title"], "first_date": f"{first:%Y-%m-%d}" if first else "",
-            "latest_date": head.get("date", "")[:10], "articles": n, "categories": [n for n, _ in cats],
+            "latest_date": f"{last:%Y-%m-%d}" if last else "", "articles": n, "categories": [n for n, _ in cats],
             "score": score, "passed": passed, "reasons": reasons, "rejects": rejects,
             "urls": [a.get("url") for a in arts[:3]], "titles": [a["title"] for a in arts[:5]]}
 
@@ -252,7 +255,7 @@ def to_markdown(rv):
     if not ok:
         L.append("- 없음 — 오늘은 억지로 만들지 말고 보고합니다.")
     for r in ok:
-        L.append(f"- **{r['id']} [{r['type']}] {r['headline']}** — {r['score']}점, 첫 보도 {r['first_date']}, 기사 {r['articles']}건")
+        L.append(f"- **{r['id']} [{r['type']}] {r['headline']}** — {r['score']}점, 최근 보도 {r['latest_date']}, 기사 {r['articles']}건")
         L.append(f"  - 사유: {' / '.join(r['reasons'])}")
         L.append(f"  - 출처: {r['urls'][0]}")
     pool_ok = [p for p in rv["pool"] if p["passed"]]
@@ -268,7 +271,7 @@ def to_markdown(rv):
     L += ["", "## 영업 노하우형", "웹 검색으로 60일 이내 자료를 찾은 경우에만. 대본 topic_review.references 에 자료 이름·날짜·주소를 적습니다."]
     L += ["", "## 탈락"]
     for r in [r for r in rv["news"] if not r["passed"]]:
-        L.append(f"- {r['id']} {r['headline']} ({r['first_date']}, {r['score']}점) — {' / '.join(r['rejects'])}")
+        L.append(f"- {r['id']} {r['headline']} ({r['latest_date']}, {r['score']}점) — {' / '.join(r['rejects'])}")
     pool_no = [p["topic"] for p in rv["pool"] if not p["passed"]]
     if pool_no:
         L.append(f"- 정보 주제 중 최근 이슈와 연결 없음(일반론으로 탈락): {', '.join(pool_no)}")
