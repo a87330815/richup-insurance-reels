@@ -1,0 +1,26 @@
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'laptop ai assistant office night' → OK unsplash / Unsplash / Chirayu Trivedi
+  [사진] 02 'insurance documents laptop analysis' → OK unsplash / Unsplash / Microsoft Copilot
+  [사진] 03 'handshake consultation office' → OK unsplash / Unsplash / Amari Shutters
+  [사진] 04 'smartphone video editing desk' → OK unsplash / Unsplash / Josh Miller
+  [사진] 05 'team working together modern office' → OK unsplash / Unsplash / Rodrigo Rodrigues | WOLF Λ R T
+  [사진] 06 '도구는 AI, 판단은 설계사' → OK naver / Naver 이미지 검색 / 통화 끊기자 "판단력 흐린 XX" 고객에 폭언한 보험설계사
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 7.4초  이 릴스, AI 직원이 만들었습니다. GA들이 AI 상…
+  [TTS elevenlabs] 2/6 11.0초  GA 현장에 AI가 들어왔습니다. 기존 계약 분석, 필…
+  [TTS elevenlabs] 3/6 11.1초  그래도 권유 책임은 설계사. 현행 보험업법상 AI는 설…
+  [TTS elevenlabs] 4/6 11.3초  리치업지점은 이렇게 씁니다. AI 에이전트가 매일 GA…
+  [TTS elevenlabs] 5/6 8.4초  혼자 하긴 어렵습니다. 설계사 지원서와 고객 상담 DB…
+  [TTS elevenlabs] 6/6 7.2초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 56초
+만든 파일:
+  contentagent/out/richup/2026-12-05_AI직원이만든릴스/cards/01.png
+  contentagent/out/richup/2026-12-05_AI직원이만든릴스/cards/02.png
+  contentagent/out/richup/2026-12-05_AI직원이만든릴스/cards/03.png
+  contentagent/out/richup/2026-12-05_AI직원이만든릴스/cards/04.png
+  contentagent/out/richup/2026-12-05_AI직원이만든릴스/cards/05.png
+  contentagent/out/richup/2026-12-05_AI직원이만든릴스/cards/06.png
+  contentagent/out/richup/2026-12-05_AI직원이만든릴스/reel.mp4
+  contentagent/out/richup/2026-12-05_AI직원이만든릴스/caption.txt
