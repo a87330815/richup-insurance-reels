@@ -100,7 +100,7 @@ class EngineTest(unittest.TestCase):
         cfg = accounts.load("richup")
         with tempfile.TemporaryDirectory() as d:
             made = render.render(sample(), cfg, d, reel=False)
-            self.assertEqual(len(list(Path(d, "cards").glob("*.png"))), len(sample()["slides"]) + 3)  # + 지점 안내 장면
+            self.assertEqual(len(list(Path(d, "cards").glob("*.png"))), len(sample()["slides"]) + 2)  # 표지 + 본문 + 지점 안내 (한 줄 정리 생략)
             self.assertTrue(any(str(m).endswith("caption.txt") for m in made))
 
 
@@ -115,7 +115,7 @@ def test_narration_and_remote_request(tmp_path):
     src = Path(__file__).resolve().parents[1] / "agents/content/examples/richup/script.json"
     script = _j.loads(src.read_text(encoding="utf-8"))
     lines = _v.narration(script, cfg)
-    assert len(lines) == len(script["slides"]) + 3  # + 지점 안내(promo) 한 줄
+    assert len(lines) == len(script["slides"]) + 2  # 표지 + 본문 + 지점 안내 (한 줄 정리 생략)
     assert "리치업지점" in lines[-1]
     d = tmp_path / "2026-11-25_테스트"; d.mkdir()
     (d / "script.json").write_bytes(src.read_bytes())

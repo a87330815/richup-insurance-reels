@@ -178,15 +178,22 @@ def draw_promo(p, total, photo=None):
     return im
 
 
+def summary_scene(cfg):
+    """계정 파일 "summary_scene": false 면 '한 줄 정리' 장면을 빼서 릴스를 짧게 만듭니다(기본 true)."""
+    return cfg.get("summary_scene", True) is not False
+
+
 def frames(script, cfg, kind, photos=None):
     p = Painter(cfg, kind)
     promo = bool(cfg.get("promo"))
-    total = len(script["slides"]) + 2 + promo
+    end = summary_scene(cfg)
+    total = len(script["slides"]) + 1 + end + promo
     n_end = len(script["slides"]) + 2
     ph = list(photos or []) + [None] * total
     out = [draw_cover(p, script, total, ph[0])]
     out += [draw_slide(p, script, i, sl, total, ph[i]) for i, sl in enumerate(script["slides"], 1)]
-    out.append(draw_end(p, script, total, ph[n_end - 1]))
+    if end:
+        out.append(draw_end(p, script, total, ph[n_end - 1]))
     if promo:
         out.append(draw_promo(p, total, None))
     return out

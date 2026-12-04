@@ -80,6 +80,15 @@ jobs:
           FLAGS="--photos"; [ "$VOICE" = "true" ] && FLAGS="$FLAGS --require-voice"
           python -u -m contentagent --account "$ACCOUNT" render "$D/script.json" $FLAGS 2>&1 | tee "$D/render.log"
 
+      - name: 네이버 뉴스 소재 모으기 (실패해도 렌더는 계속)
+        continue-on-error: true
+        env:
+          ACCOUNT: ${{ inputs.account }}
+          FOLDER: ${{ inputs.folder }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: python -u -m contentagent.news "$ACCOUNT" "contentagent/out/$ACCOUNT/$FOLDER/news.json" --days 21
+
       - name: 결과 올리기 (contentagent-out 브랜치)
         if: always()
         env:

@@ -17,7 +17,8 @@ def narration(script, cfg):
     """카드 순서(표지, 슬라이드들, 마무리)와 같은 순서의 읽을 문장 목록."""
     lines = [f"{script['title']}. {script.get('hook', '')}".strip()]
     lines += [f"{s['head']}. {s['body']}" for s in script["slides"]]
-    lines.append(f"{script.get('summary', script['title'])}. {cfg['cta']}")
+    if cfg.get("summary_scene", True) is not False:
+        lines.append(f"{script.get('summary', script['title'])}. {cfg['cta']}")
     if (cfg.get("promo") or {}).get("narration"):
         lines.append(cfg["promo"]["narration"])
     return [ln.replace("…", ".").replace("·", ", ") for ln in lines]

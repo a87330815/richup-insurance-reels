@@ -140,10 +140,12 @@
     "city office building",
     "desk documents laptop"
   ],
+  "summary_scene": false,
+  "_summary_scene_메모": "한 줄 정리 장면 생략 — 표지+본문 4장+모집 안내 = 6장면, 45~60초 목표 (지점장 요청 2026-12-04)",
   "voice": {
-    "_설명": "비우면 저장소 Secrets 의 ELEVENLABS_VOICE_ID(Borungza Hwang, 경상도 억양 — 대표 선택 2026-11-24) 사용. 표준어가 필요하면 s07IwTCOrCDCaETjUVjx(Hyunbin). ElevenLabs 실패 시 edge_voice 로 대체. speed 는 말 빠르기(1.0 기본, 최대 1.2) — 대표 요청으로 1.15(2026-11-25)",
+    "_설명": "비우면 저장소 Secrets 의 ELEVENLABS_VOICE_ID(Borungza Hwang, 경상도 억양 — 대표 선택 2026-11-24) 사용. 표준어가 필요하면 s07IwTCOrCDCaETjUVjx(Hyunbin). ElevenLabs 실패 시 edge_voice 로 대체. speed 는 말 빠르기(1.0 기본, 최대 1.2) — 대표 요청으로 1.15(2026-11-25) → 지점장 요청으로 1.2 최대(2026-12-04)",
     "elevenlabs_voice_id": "",
-    "speed": 1.15,
+    "speed": 1.2,
     "edge_voice": "ko-KR-SunHiNeural",
     "edge_rate": "+20%"
   },
