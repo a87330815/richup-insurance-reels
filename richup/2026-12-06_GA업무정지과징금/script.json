@@ -1,15 +1,15 @@
 {
  "series": "속보 · 11월 24일 금융위 입법예고",
- "title": "GA 업무정지, 과징금으로 바뀝니다",
- "hook": "회사 잘못에 내 영업까지 멈추는 일, 줄어듭니다",
- "photo": "office team meeting",
- "photo_kr": "사무실 회의 테이블",
+ "title": "회사 잘못에 내 영업까지 멈춘다? 3월부터 바뀝니다",
+ "hook": "GA 업무정지 땐 위반과 무관한 설계사도 신규 영업이 막혔습니다",
+ "photo": "shocked businessman office",
+ "photo_kr": "충격받은 직장인 사무실",
  "slides": [
   {
    "head": "지금은 GA가 멈추면 다 멈춥니다",
    "body": "GA가 업무정지를 받으면 위반과 무관한 설계사도 그 기간 신규 영업을 못 합니다. 2020년엔 8천여 명이 막힐 뻔했습니다.",
-   "photo": "dark empty office",
-   "photo_kr": "불 꺼진 사무실"
+   "photo": "office worker despair desk",
+   "photo_kr": "좌절한 직장인 책상"
   },
   {
    "head": "가담 150명 이하면 과징금",
@@ -39,6 +39,7 @@
   "#과징금",
   "#보험사기",
   "#법규변경",
+  "#굿리치",
   "#리치업지점"
  ],
  "sources": [
