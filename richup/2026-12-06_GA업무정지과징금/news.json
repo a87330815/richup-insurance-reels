@@ -1,0 +1,17 @@
+{
+ "made": "2026-12-04T07:49:36.384269+00:00",
+ "days": 21,
+ "log": [
+  "[뉴스] 'GA 설계사' 실패: hub: HTTP Error 401: Unauthorized / dev: HTTP Error 401: Unauthorized",
+  "[뉴스] '법인보험대리점' 실패: hub: HTTP Error 401: Unauthorized / dev: HTTP Error 401: Unauthorized",
+  "[뉴스] '보험설계사 제재' 실패: hub: HTTP Error 401: Unauthorized / dev: HTTP Error 401: Unauthorized",
+  "[뉴스] '보험 판매수수료' 실패: hub: HTTP Error 401: Unauthorized / dev: HTTP Error 401: Unauthorized",
+  "[뉴스] '보험업감독규정 개정' 실패: hub: HTTP Error 401: Unauthorized / dev: HTTP Error 401: Unauthorized",
+  "[뉴스] '금감원 보험 제재' 실패: hub: HTTP Error 401: Unauthorized / dev: HTTP Error 401: Unauthorized",
+  "[뉴스] '보험 판매중지' 실패: hub: HTTP Error 401: Unauthorized / dev: HTTP Error 401: Unauthorized",
+  "[뉴스] '보험 절판' 실패: hub: HTTP Error 401: Unauthorized / dev: HTTP Error 401: Unauthorized",
+  "[뉴스] 'GA 시책' 실패: hub: HTTP Error 401: Unauthorized / dev: HTTP Error 401: Unauthorized",
+  "[뉴스] '보험 모집질서' 실패: hub: HTTP Error 401: Unauthorized / dev: HTTP Error 401: Unauthorized"
+ ],
+ "items": []
+}
