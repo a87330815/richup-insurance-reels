@@ -26,9 +26,11 @@ on:
         description: "실제 게시 (끄면 업로드·처리까지만)"
         type: boolean
         default: false
-  schedule:
-    - cron: "52 9 * * *"
-    - cron: "33 10 * * *"
+  # 자동 게시 전부 중지 (지점장 지시 2026-12-04 23:35 KST). 승인한 폴더만 수동 실행으로 게시.
+  # 다시 켜려면 아래 세 줄 주석을 풀고, 계정 status 를 auto_publish 로 바꾸고, GitHub 에서 이 워크플로를 enable.
+  # schedule:
+  #   - cron: "52 9 * * *"
+  #   - cron: "33 10 * * *"
 
 permissions:
   contents: write
