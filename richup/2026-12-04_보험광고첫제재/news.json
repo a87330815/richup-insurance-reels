@@ -1,5 +1,5 @@
 {
- "made": "2026-12-04T07:59:06.008734+00:00",
+ "made": "2026-12-04T08:01:04.747896+00:00",
  "days": 21,
  "log": [
   "[뉴스] 'GA 설계사' → 30건 (hub)",
@@ -33,18 +33,18 @@
   {
    "date": "2026-12-04 16:24",
    "query": "법인보험대리점",
-   "title": "푸본현대생명, 양성종양·용종부터 항암치료까지…‘100세까지 암케어보...",
-   "desc": "푸본현대생명은 지난 2019년 방카슈랑스(BA) 영업을 재개한 데 이어 2021년 법인보험대리점(GA) 영업을 다시 시작했다. 이번에는 TM 채널에 암 관련 보장을 강화한 상품을 추가했다. 푸본현대생명 관계자는 “고객에게... ",
-   "url": "https://www.fntimes.com/html/view.php?ud=202612041606504461ed56b8e1f8_18",
-   "naver": "https://www.fntimes.com/html/view.php?ud=202612041606504461ed56b8e1f8_18"
-  },
-  {
-   "date": "2026-12-04 16:24",
-   "query": "법인보험대리점",
    "title": "[단독] 한화생명, 보험개발원 출신 '정책통' 임원 영입…'보험손익·CSM ...",
    "desc": "그동안 한화생명은 자회사형 법인보험대리점(GA)인 한화생명금융서비스를 앞세워 공격적으로 시장 점유율을 확대해왔다. 이제는 영업 규모 확대뿐 아니라 신계약의 수익성과 계약 유지율까지 종합적으로 관리할 내부... ",
    "url": "https://news.mtn.co.kr/article/2026120416131363112",
    "naver": "https://news.mtn.co.kr/article/2026120416131363112"
+  },
+  {
+   "date": "2026-12-04 16:24",
+   "query": "법인보험대리점",
+   "title": "푸본현대생명, 양성종양·용종부터 항암치료까지…‘100세까지 암케어보...",
+   "desc": "푸본현대생명은 지난 2019년 방카슈랑스(BA) 영업을 재개한 데 이어 2021년 법인보험대리점(GA) 영업을 다시 시작했다. 이번에는 TM 채널에 암 관련 보장을 강화한 상품을 추가했다. 푸본현대생명 관계자는 “고객에게... ",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612041606504461ed56b8e1f8_18",
+   "naver": "https://www.fntimes.com/html/view.php?ud=202612041606504461ed56b8e1f8_18"
   },
   {
    "date": "2026-12-04 16:21",
@@ -801,18 +801,18 @@
   {
    "date": "2026-12-02 09:48",
    "query": "보험 판매수수료",
-   "title": "수수료 규제 앞둔 연말, 절판 경쟁 심화하나",
-   "desc": "내년 신계약부터는 판매수수료 분급제 시행과 지급 한도 규제 강화가 맞물리면서 보험사와 모집조직의 신계약 확보 유인이 더욱 커질 것으로 예상된다. ◇ 연간 영업목표 달성 위한 막바지 경쟁 2일 보험업계에 따르면... ",
-   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110782",
-   "naver": "http://www.fins.co.kr/news/articleView.html?idxno=110782"
-  },
-  {
-   "date": "2026-12-02 09:48",
-   "query": "보험 판매수수료",
    "title": "인카금융서비스, 심두섭 각자대표 선임…영업 책임경영 강화",
    "desc": "[사진: 인카금융서비스] 인카금융서비스가 보험 판매수수료 4년 분급제 시행에 대응하기 위해 경영진 인사와 조직개편을 단행했다. 영업 현장의 책임경영을 강화하고 은퇴·상속·증여 등 종합자산관리 역량을 확대하는 데... ",
    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719854",
    "naver": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719854"
+  },
+  {
+   "date": "2026-12-02 09:48",
+   "query": "보험 판매수수료",
+   "title": "수수료 규제 앞둔 연말, 절판 경쟁 심화하나",
+   "desc": "내년 신계약부터는 판매수수료 분급제 시행과 지급 한도 규제 강화가 맞물리면서 보험사와 모집조직의 신계약 확보 유인이 더욱 커질 것으로 예상된다. ◇ 연간 영업목표 달성 위한 막바지 경쟁 2일 보험업계에 따르면... ",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110782",
+   "naver": "http://www.fins.co.kr/news/articleView.html?idxno=110782"
   },
   {
    "date": "2026-12-02 09:26",
@@ -1241,18 +1241,18 @@
   {
    "date": "2026-11-30 00:02",
    "query": "보험업감독규정 개정",
-   "title": "보험판매전문회사 도입 놓고 당국·GA 견해차… 책임 강화 해법은",
-   "desc": "금융감독원(금감원)은 GA의 책임성을 강화하기 위한 보험업법 개정안 조문화 작업을 지원하고 있다. GA... 법률 개정 이후 위임사항에 따라 시행령과 감독규정을 순차적으로 정비할 계획이라고 밝혔다. 보험판매전문회사... ",
-   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94088",
-   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94088"
-  },
-  {
-   "date": "2026-11-30 00:02",
-   "query": "보험업감독규정 개정",
    "title": "GA 영업정지 대신 과징금… '무관한 설계사' 피해 줄인다",
    "desc": "관리·감독 책임과 제재 실효성을 확보하기 위한 취지다. 금융위원회가 입법예고와 규정변경예고를 통해 공개한 보험업법 시행령과 금융기관검사및제재에관한규정(검사제재규정) 개정안에는 GA와 보험중개사의... ",
    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94047",
    "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94047"
+  },
+  {
+   "date": "2026-11-30 00:02",
+   "query": "보험업감독규정 개정",
+   "title": "보험판매전문회사 도입 놓고 당국·GA 견해차… 책임 강화 해법은",
+   "desc": "금융감독원(금감원)은 GA의 책임성을 강화하기 위한 보험업법 개정안 조문화 작업을 지원하고 있다. GA... 법률 개정 이후 위임사항에 따라 시행령과 감독규정을 순차적으로 정비할 계획이라고 밝혔다. 보험판매전문회사... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94088",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94088"
   },
   {
    "date": "2026-11-29 21:16",
