@@ -31,9 +31,10 @@ from .accounts import KST
 DEFAULTS = {
     "required": False,       # True 면 대본(script.json)에 topic_review 기록이 없을 때 렌더를 막음
     "max_age_days": 14,      # 발표일이 이보다 오래되면 탈락
-    "min_score": 5,          # 통과 점수
+    "min_score": 6,          # 통과 점수
     "min_impact": 2,         # 설계사 직접 영향도 최소값
     "ai_max_age_days": 30,   # AI 활용형은 도구·사례 소개라 기준을 조금 넓게
+    "ai_min_score": 5,       # AI 활용형은 화제성 기사 수가 적어 통과 점수를 1 낮춤
     "knowhow_max_age_days": 60,  # 영업 노하우 참고 자료는 60일(2개월) 이내 (지점장 2026-12-04)
 }
 TYPES = ("뉴스형", "이슈성 정보형", "AI 활용형", "영업 노하우형", "지점 AI 사례형")
@@ -42,7 +43,7 @@ TYPES = ("뉴스형", "이슈성 정보형", "AI 활용형", "영업 노하우�
 IMPACT = [
     ("제재·처분", 3, r"제재|과징금|과태료|업무\s*정지|영업\s*정지|등록\s*취소|기관\s*경고|징계|검사\s*결과|적발|중징계|부당\s*영업|철퇴"),
     ("수수료·시책", 3, r"수수료|1200\s*%|천이백|분급|선지급|시책|정착\s*지원금|정착지원|환수|수당|판매\s*보수"),
-    ("법규·감독규정", 3, r"보험업법|감독\s*규정|시행령|시행\s*세칙|모범\s*규준|입법\s*예고|개정안|법\s*개정|규제\s*강화|규제|가이드\s*라인|제도\s*개선|시행\s*예정|시행된다|본격\s*시행"),
+    ("법규·감독규정", 3, r"보험업법|감독\s*규정|시행령|시행\s*세칙|모범\s*규준|입법\s*예고|개정안|법\s*개정|규제\s*강화|추가\s*규제|수수료\s*규제|룰\s*변경|가이드\s*라인|제도\s*개선|시행\s*예정|시행된다|본격\s*시행"),
     ("판매중지·상품개정", 3, r"판매\s*중지|판매\s*중단|판매\s*종료|절판|예정\s*이율|보험료\s*(인상|인하|오른|내린)|한도\s*(축소|하향|제한)|단종|상품\s*개정|개정\s*상품|무\s*·?\s*저해지|저해지|단기납"),
     ("모집질서·불완전판매", 3, r"승환|경유\s*계약|불완전\s*판매|설명\s*의무|특별\s*이익|모집\s*질서|내부\s*통제|완전\s*판매|명의\s*대여|작성\s*계약|허위\s*계약|부당\s*모집|비교\s*공시|판매\s*수수료\s*공시"),
     ("GA업계·채널", 2, r"\bGA\b|GA\s|GA[가-힣]|법인\s*보험\s*대리점|보험\s*대리점|대리점\s*협회|제판\s*분리|자회사형|판매\s*채널|스카우트|리크루팅|설계사\s*(이동|이탈|수|증가|감소|영입)|대형\s*GA|초대형"),
@@ -50,20 +51,21 @@ IMPACT = [
 ]
 # 설계사가 독자라는 신호
 AUDIENCE = r"설계사|\bGA\b|GA\s|GA[가-힣]|대리점|모집인|모집|판매\s*채널|영업\s*현장|FC|RC|판매\s*조직|보험\s*영업"
-INSURANCE = r"보험|GA|설계사|금감원|금융감독원|금융위"
+INSURANCE = r"보험|GA|설계사|생명|라이프|손보|화재|해상|대리점|모집"
 
 # 무조건 탈락 — (사유, 정규식)
 REJECT = [
     ("소비자용 주제(청구법·꿀팁·가입 요령)", r"청구\s*(방법|하는\s*법|요령|팁)|보험금\s*(잘|제대로|빠르게)\s*받|꿀팁|알아\s*두면|가입\s*(요령|전\s*꼭|팁)|소비자\s*(유의|경보|주의보)|똑똑한\s*보험|보험\s*리모델링\s*팁|보험료\s*아끼|내\s*보험\s*찾"),
     ("용어 풀이·교과서 일반론", r"용어\s*(정리|풀이|설명)|뜻(은|이란)|이란\s*무엇|란\?|총\s*정리|A\s*to\s*Z|기초\s*상식|알기\s*쉽게|한눈에\s*보는\s*보험|보험의\s*기본"),
-    ("홍보·사회공헌·행사성 기사", r"사회\s*공헌|봉사|기부|후원|나눔|ESG|캠페인|이벤트|기념식|시상식|홍보\s*대사|협약식|MOU|업무\s*협약|임직원"),
+    ("홍보·사회공헌·행사성 기사", r"사회\s*공헌|봉사|기부|후원|나눔|ESG|캠페인|이벤트|기념식|시상식|홍보\s*대사|협약식|MOU|업무\s*협약|임직원|개최|행사|의\s*날|출범식|발대식|선포"),
+    ("여러 소식 모음 기사(브리핑·이모저모)", r"브리핑|이모저모|\bPick\b|모음|오늘의\s*[가-힣]*\s*소식|外|단신|이슈\s*체크|주간\s*[가-힣]*\s*동향"),
     ("주가·실적·인사 기사", r"주가|목표\s*주가|배당|시가\s*총액|증권사\s*리포트|인사\b|부고|선임|취임|승진|신년사"),
     ("설계사와 무관한 일반 사고·생활 기사", r"교통\s*사고\s*(현장|발생)|화재\s*발생|날씨|여행자\s*보험\s*추천|펫\s*보험\s*추천"),
 ]
 
 # AI 활용형
 AI = r"\bAI\b|인공\s*지능|챗\s*GPT|ChatGPT|생성형|GPT|클로드|Claude|제미나이|Gemini|에이전트|LLM|자동화"
-AI_TASK = (r"보장\s*분석|증권\s*분석|상담\s*(준비|기록|요약)|TA|스크립트|거절\s*처리|고객\s*관리|안내\s*문자|"
+AI_TASK = (r"롤\s*플레잉|코칭|실전\s*교육|보험\s*상담|상담\s*활용|보장\s*분석|증권\s*분석|상담\s*(준비|기록|요약)|TA|스크립트|거절\s*처리|고객\s*관리|안내\s*문자|"
            r"문자\s*작성|콘텐츠|카드\s*뉴스|릴스|청약\s*서류|설계\s*(지원|비교)|비교\s*설명|녹취|요약|DB|가망\s*고객|활동\s*관리|판매\s*지원\s*(툴|도구|앱)")
 AI_VAGUE = r"AI\s*시대|미래|전망|혁신|패러다임|디지털\s*전환|대체될|사라질|일자리|위협"
 
@@ -93,13 +95,16 @@ def cluster(items):
     groups = []
     for it in items:
         tok = _tokens(it["title"])
+        full = tok | _tokens(it.get("desc", ""))
         for g in groups:
             inter = len(tok & g["tok"])
-            if inter >= 3 or (tok and inter / len(tok | g["tok"]) >= 0.34):
+            finter = len(full & g["full"])
+            if inter >= 3 or (tok and inter / len(tok | g["tok"]) >= 0.34) or (inter >= 2 and finter >= 6):
+                g["full"] |= full
                 g["items"].append(it); g["tok"] |= tok
                 break
         else:
-            groups.append({"tok": set(tok), "items": [it]})
+            groups.append({"tok": set(tok), "full": set(full), "items": [it]})
     return [g["items"] for g in groups]
 
 
@@ -132,20 +137,21 @@ def score_cluster(arts, cfg, now, series=None):
         m = re.search(pat, head["title"], re.I)
         if m:
             rejects.append(f"{why}: '{m.group(0)}'")
-    if not re.search(INSURANCE, text, re.I):
+    if not re.search(INSURANCE, titles, re.I):
         rejects.append("보험 업계와 무관")
 
     # 3) 설계사 직접 영향도
-    cats = [(n, w) for n, w, pat in IMPACT if re.search(pat, text, re.I)]
+    # 영향도·독자 판단은 제목 기준(요약문에만 스친 단어로 점수 받는 것 방지)
+    cats = [(n, w) for n, w, pat in IMPACT if re.search(pat, titles, re.I)]
     impact = max((w for _, w in cats), default=0) + (1 if len(cats) >= 2 else 0)
     if cats:
         reasons.append(f"설계사 영향 +{impact}: " + "·".join(n for n, _ in cats))
-    audience = bool(re.search(AUDIENCE, text, re.I))
+    audience = bool(re.search(AUDIENCE, titles, re.I))
     if audience:
         reasons.append("설계사·GA 직접 언급")
 
     if is_ai:
-        task = re.search(AI_TASK, text, re.I)
+        task = re.search(AI_TASK, titles, re.I) or re.search(AI_TASK, text, re.I)
         vague = re.search(AI_VAGUE, head["title"], re.I)
         if not task:
             rejects.append("AI 일반론 — 설계사 업무에 바로 쓰는 구체적 활용법이 없음")
@@ -176,25 +182,42 @@ def score_cluster(arts, cfg, now, series=None):
         score += 1
         reasons.append("오늘 시리즈와 맞음 +1")
 
-    passed = not rejects and score >= c["min_score"]
+    need = c["ai_min_score"] if is_ai else c["min_score"]
+    passed = not rejects and score >= need
     if not rejects and not passed:
-        rejects.append(f"점수 부족({score} < {c['min_score']})")
+        rejects.append(f"점수 부족({score} < {need})")
     return {"type": typ, "headline": head["title"], "first_date": f"{first:%Y-%m-%d}" if first else "",
             "latest_date": head.get("date", "")[:10], "articles": n, "categories": [n for n, _ in cats],
             "score": score, "passed": passed, "reasons": reasons, "rejects": rejects,
             "urls": [a.get("url") for a in arts[:3]], "titles": [a["title"] for a in arts[:5]]}
 
 
+# 정보 주제 ↔ 뉴스 연결 판단에서 빼는 흔한 낱말(이것만 겹쳐서는 '같은 이슈'가 아님)
+POOL_STOP = set("GA 공시 범위 상담 보험료 등록 변경 비율 영향 흐름 시장 영업 금지 제공 교육 이수 플랫폼 비교 추천 "
+                "설계사 보험설계사 관리 강화 사례 규제 의무 제재 재편 계약 판매 수수료 상품 니즈 환기 타이밍 유형별 대응 "
+                "체크리스트 자격시험 준법감시 내부통제".split())
+
+
+def _ptokens(text):
+    out = set()
+    for w in re.findall(r"[0-9A-Za-z가-힣%]{2,}", text):
+        w = re.sub(r"(과|와|의|을|를|은|는|이|가|에|로)$", "", w)
+        if len(w) >= 2 and w not in STOP and w not in POOL_STOP:
+            out.add(w)
+    return out
+
+
 def link_pool(cfg, passed):
-    """topic_pool 의 정보 주제 중, 통과한 최근 뉴스와 연결되는 것만 '이슈성 정보형'으로 통과."""
+    """topic_pool 의 정보 주제 중, 통과한 최근 뉴스와 연결되는 것만 '이슈성 정보형'으로 통과.
+    연결 = 흔하지 않은 낱말이 2개 이상 겹치거나, 숫자 들어간 고유 낱말(예: 1200%룰)이 겹침."""
     out = []
     for topic in cfg.get("topic_pool", []):
-        tok = {t for t in _tokens(topic) if len(t) >= 2}
+        tok = _ptokens(topic)
         hits = []
         for p in passed:
             ptxt = " ".join(p["titles"])
-            common = [t for t in tok if t in ptxt or t.rstrip("과와의") in ptxt]
-            if common:
+            common = [t for t in tok if t in ptxt]
+            if len(common) >= 2 or any(re.search(r"\d", t) for t in common):
                 hits.append((p["id"], common))
         out.append({"type": "이슈성 정보형", "topic": topic, "passed": bool(hits),
                     "linked": [{"id": i, "words": w} for i, w in hits][:3],
