@@ -1,0 +1,45 @@
+[
+ {
+  "page": "https://unsplash.com/photos/person-working-on-laptop-at-night-with-city-view-g_ra59rIXDk",
+  "query": "laptop ai assistant office night",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1758773263238-1989d0cc788c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bGFwdG9wJTIwYWklMjBhc3Npc3RhbnQlMjBvZmZpY2UlMjBuaWdodHxlbnwxfDF8fHwxNzk2Mzk0OTg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / Chirayu Trivedi"
+ },
+ {
+  "page": "https://unsplash.com/photos/womens-black-crew-neck-shirt-PnUYkTFkOD0",
+  "query": "professional training session",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1571732154690-f6d1c3e5178a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8cHJvZmVzc2lvbmFsJTIwdHJhaW5pbmclMjBzZXNzaW9ufGVufDF8MXx8fDE3OTYzOTU2NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / ŞULE MAKAROĞLU"
+ },
+ {
+  "page": "https://unsplash.com/photos/gray-and-black-glass-building-under-blue-sky-during-daytime-ebX48-W5fMU",
+  "query": "city office building",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1602150137620-510810591dff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8Y2l0eSUyMG9mZmljZSUyMGJ1aWxkaW5nfGVufDF8MXx8fDE3OTYzOTU2NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / Gary Ellis"
+ },
+ {
+  "page": "https://unsplash.com/photos/macbook-pro-dIMJWLx1YbE",
+  "query": "desk documents laptop",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1535957998253-26ae1ef29506?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8ZGVzayUyMGRvY3VtZW50cyUyMGxhcHRvcHxlbnwxfDF8fHwxNzk2Mzk1NjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / Olena Bohovyk"
+ },
+ {
+  "page": "https://unsplash.com/photos/black-flat-screen-tv-on-black-wooden-tv-rack-3nSnUNGTUqo",
+  "query": "business seminar room",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1625249927451-ba4973d5b222?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8YnVzaW5lc3MlMjBzZW1pbmFyJTIwcm9vbXxlbnwxfDF8fHwxNzk2Mzk1NjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / PHC Software"
+ },
+ {
+  "page": "http://imgnews.naver.net/image/052/2026/02/05/202602050903244334_d_20260205090623565.jpg",
+  "query": "도구는 AI, 판단은 설계사",
+  "source": "naver",
+  "url": "http://imgnews.naver.net/image/052/2026/02/05/202602050903244334_d_20260205090623565.jpg",
+  "credit": "Naver 이미지 검색 / 통화 끊기자 \"판단력 흐린 XX\" 고객에 폭언한 보험설계사",
+  "title": "통화 끊기자 \"판단력 흐린 XX\" 고객에 폭언한 보험설계사"
+ }
+]
