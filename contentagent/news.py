@@ -1,6 +1,6 @@
 """(계정 공통) 네이버 뉴스 검색으로 최근 소재 모으기.
 
-키: 사진 검색과 같은 NAVER_CLIENT_ID / NAVER_CLIENT_SECRET (GitHub Secrets).
+키: 뉴스 전용 NAVER_NEWS_CLIENT_ID / NAVER_NEWS_CLIENT_SECRET (GitHub Secrets). 없으면 사진용 NAVER_CLIENT_ID / NAVER_CLIENT_SECRET.
   1) NAVER API HUB(네이버 클라우드) 뉴스 엔드포인트 → 2) 네이버 개발자센터 검색 API 순서로 시도합니다.
 계정 파일 "news_queries" 로 키워드를 바꿀 수 있습니다. 결과는 최신순, 최근 days 일만 남깁니다.
 
@@ -28,7 +28,9 @@ def _call(url, headers):
 
 
 def search(q, display=30):
-    cid, sec = os.environ.get("NAVER_CLIENT_ID", "").strip(), os.environ.get("NAVER_CLIENT_SECRET", "").strip()
+    # 뉴스 전용 키(NAVER_NEWS_*)가 있으면 그걸, 없으면 사진용 키를 씁니다.
+    cid = (os.environ.get("NAVER_NEWS_CLIENT_ID") or os.environ.get("NAVER_CLIENT_ID") or "").strip()
+    sec = (os.environ.get("NAVER_NEWS_CLIENT_SECRET") or os.environ.get("NAVER_CLIENT_SECRET") or "").strip()
     if not (cid and sec):
         raise RuntimeError("NAVER_CLIENT_ID/SECRET 없음")
     qs = urllib.parse.urlencode({"query": q, "display": display, "sort": "date"})

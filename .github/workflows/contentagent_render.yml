@@ -87,6 +87,8 @@ jobs:
           FOLDER: ${{ inputs.folder }}
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          NAVER_NEWS_CLIENT_ID: ${{ secrets.NAVER_NEWS_CLIENT_ID }}
+          NAVER_NEWS_CLIENT_SECRET: ${{ secrets.NAVER_NEWS_CLIENT_SECRET }}
         run: python -u -m contentagent.news "$ACCOUNT" "contentagent/out/$ACCOUNT/$FOLDER/news.json" --days 21
 
       - name: 결과 올리기 (contentagent-out 브랜치)
