@@ -1,5 +1,5 @@
 {
- "made": "2026-12-04T10:55:01.121464+00:00",
+ "made": "2026-12-04T10:59:57.176117+00:00",
  "days": 21,
  "log": [
   "[뉴스] 'GA 설계사' → 30건 (hub)",
@@ -14,6 +14,14 @@
   "[뉴스] '보험 모집질서' → 30건 (hub)"
  ],
  "items": [
+  {
+   "date": "2026-12-04 19:56",
+   "query": "금감원 보험 제재",
+   "title": "삼성생명 등 즉시연금 분쟁 8년 만에 종결…670억원 보상·상생기금",
+   "desc": "금감원이 제재 대신 자율보상 방식을 택한 것은 보험사에 과징금을 부과하더라도 대법원 판결에 따라 가입자들이 추가 보험금을 돌려받기는 어렵다는 점을 고려한 것으로 풀이된다. 보험사들이 과징금 부과에 불복해... ",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2123482",
+   "naver": "http://www.4th.kr/news/articleView.html?idxno=2123482"
+  },
   {
    "date": "2026-12-04 19:41",
    "query": "금감원 보험 제재",
@@ -649,18 +657,18 @@
   {
    "date": "2026-12-02 17:38",
    "query": "보험 판매수수료",
-   "title": "심두섭 인카금융서비스 부회장 승진…조직개편 및 정기 인사",
-   "desc": "℃  인카금융서비스가 보험 판매수수료 4년 분급제 시행에 대비해 경영진 개편과 조직 신설을 단행했다. 개편은 판매수수료 체계 변화 등 금융시장 환경 변화에 대응해 내실 있는 성장을 꾀하기 위한 것이다. 영업 현장의... ",
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905356",
-   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=905356"
-  },
-  {
-   "date": "2026-12-02 17:38",
-   "query": "보험 판매수수료",
    "title": "규제 빗장 풀리자…카드슈랑스서 존재감 키우는 외국계 보험사",
    "desc": "카드슈랑스는 카드사가 보험사와 제휴해 보험상품을 판매하고 모집수수료를 받는 사업이다. 금융당국은 지난 4월 카드사의 특정 보험사 상품 판매 비중 상한을 기존 50%에서 75%로 완화했다. 다만 계열 보험사 상품에... ",
    "url": "https://www.edaily.co.kr/News/Read?newsId=04132806645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "naver": "https://n.news.naver.com/mnews/article/018/0006419162?sid=101"
+  },
+  {
+   "date": "2026-12-02 17:38",
+   "query": "보험 판매수수료",
+   "title": "심두섭 인카금융서비스 부회장 승진…조직개편 및 정기 인사",
+   "desc": "℃  인카금융서비스가 보험 판매수수료 4년 분급제 시행에 대비해 경영진 개편과 조직 신설을 단행했다. 개편은 판매수수료 체계 변화 등 금융시장 환경 변화에 대응해 내실 있는 성장을 꾀하기 위한 것이다. 영업 현장의... ",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905356",
+   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=905356"
   },
   {
    "date": "2026-12-02 17:28",
@@ -873,16 +881,8 @@
   {
    "date": "2026-12-02 09:48",
    "query": "보험 판매수수료",
-   "title": "인카금융서비스, 심두섭 각자대표 선임…영업 책임경영 강화",
-   "desc": "[사진: 인카금융서비스] 인카금융서비스가 보험 판매수수료 4년 분급제 시행에 대응하기 위해 경영진 인사와 조직개편을 단행했다. 영업 현장의 책임경영을 강화하고 은퇴·상속·증여 등 종합자산관리 역량을 확대하는 데... ",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719854",
-   "naver": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719854"
-  },
-  {
-   "date": "2026-12-02 09:48",
-   "query": "보험 절판",
    "title": "수수료 규제 앞둔 연말, 절판 경쟁 심화하나",
-   "desc": "보험업계가 연말 영업 목표 달성을 위한 막바지 실적 확보 경쟁에 돌입하면서 절판마케팅이 심화할 것으로 보인다. 일반적으로 12월은 보험사들이 연간 실적을 끌어올리기 위해 상품 경쟁력을 강화하고, 판매 유인책이... ",
+   "desc": "내년 신계약부터는 판매수수료 분급제 시행과 지급 한도 규제 강화가 맞물리면서 보험사와 모집조직의 신계약 확보 유인이 더욱 커질 것으로 예상된다. ◇ 연간 영업목표 달성 위한 막바지 경쟁 2일 보험업계에 따르면... ",
    "url": "http://www.fins.co.kr/news/articleView.html?idxno=110782",
    "naver": "http://www.fins.co.kr/news/articleView.html?idxno=110782"
   },
@@ -1409,18 +1409,18 @@
   {
    "date": "2026-11-26 16:00",
    "query": "보험업감독규정 개정",
-   "title": "보험사가 비용 높여도 판매수수료 못 늘린다…내년 1월부터 상한 강화",
-   "desc": "금융위는 행정지도를 우선 시행하면서 보험업감독규정 개정도 추진한다. 보험사가 상품 기초서류에 명시한 지급 기준을 수익성 분석과 실제 수수료 지급 과정에서도 지키는지 점검하고, 한도를 우회하는 지급 행위에도... ",
-   "url": "https://www.thepublic.kr/news/articleView.html?idxno=328624",
-   "naver": "https://www.thepublic.kr/news/articleView.html?idxno=328624"
-  },
-  {
-   "date": "2026-11-26 16:00",
-   "query": "보험업감독규정 개정",
    "title": "보험 판매수수료 한도·공시 규제 강화…소비자 보험료 부담 낮춘다",
    "desc": "당국은 24일 보험업계 간담회에서 이 같은 점검 결과를 공유하고 행정지도 시행과 함께 보험업감독규정 개정을 병행 추진하기로 했다. 사업비 집행 규제는 내년 1월 1일, 사업비 공시 확대는 준비기간을 고려해 2월 1일... ",
    "url": "https://www.globalepic.co.kr/view.php?ud=2026112615554436577cc35ccc5c_29",
    "naver": "https://www.globalepic.co.kr/view.php?ud=2026112615554436577cc35ccc5c_29"
+  },
+  {
+   "date": "2026-11-26 16:00",
+   "query": "보험업감독규정 개정",
+   "title": "보험사가 비용 높여도 판매수수료 못 늘린다…내년 1월부터 상한 강화",
+   "desc": "금융위는 행정지도를 우선 시행하면서 보험업감독규정 개정도 추진한다. 보험사가 상품 기초서류에 명시한 지급 기준을 수익성 분석과 실제 수수료 지급 과정에서도 지키는지 점검하고, 한도를 우회하는 지급 행위에도... ",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=328624",
+   "naver": "https://www.thepublic.kr/news/articleView.html?idxno=328624"
   },
   {
    "date": "2026-11-26 15:50",
@@ -1505,18 +1505,18 @@
   {
    "date": "2026-11-26 14:00",
    "query": "보험업감독규정 개정",
-   "title": "보험 판매수수료 지급한도 도입…내년부터 계약체결비용 공시도 확대",
-   "desc": "금융당국은 행정지도의 실효성을 확보하기 위해 보험업감독규정 개정도 추진한다. 아울러 보험사가 수수료 지급기준을 기초서류에 적절히 반영하고 있는지, 실제 사업비를 규정에 맞게 집행하는지 지속적으로 점검할... ",
-   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250508",
-   "naver": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250508"
-  },
-  {
-   "date": "2026-11-26 14:00",
-   "query": "보험업감독규정 개정",
    "title": "금융당국, 보험 판매수수료 '우회 확대' 정조준... 지급한도 대폭 강화",
    "desc": "금융당국은 \"이번 조치를 통해 업계가 수수료 중심의 출혈 영업에서 벗어나 보험료 인하와 보장 강화 등 상품 본연의 경쟁력을 키울 것\"이라며 \"향후 보험업감독규정 개정을 추진하는 한편, 사업비 집행 현황을 상시... ",
    "url": "https://www.joongangenews.com/news/articleView.html?idxno=566850",
    "naver": "https://www.joongangenews.com/news/articleView.html?idxno=566850"
+  },
+  {
+   "date": "2026-11-26 14:00",
+   "query": "보험업감독규정 개정",
+   "title": "보험 판매수수료 지급한도 도입…내년부터 계약체결비용 공시도 확대",
+   "desc": "금융당국은 행정지도의 실효성을 확보하기 위해 보험업감독규정 개정도 추진한다. 아울러 보험사가 수수료 지급기준을 기초서류에 적절히 반영하고 있는지, 실제 사업비를 규정에 맞게 집행하는지 지속적으로 점검할... ",
+   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250508",
+   "naver": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250508"
   },
   {
    "date": "2026-11-26 12:56",
