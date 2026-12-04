@@ -175,10 +175,12 @@ def draw_promo(p, total, photo=None):
     if p.c.get("promo_bg"):
         # 아래 띠: 흰 바탕에 브랜드색 글씨로 지원 방법을 크게
         d.rectangle((0, p.bottom - 290, p.W, p.bottom - 130), fill=ink)
-    items = [("tag", pr.get("tag") or p.cfg["brand"], 44, None, 0, 50, None),
-             ("text", pr["title"], 88, ink, 1.22, 44, 3),
-             ("bar", None, 0, None, 0, 50, None)]
-    items += [("text", ln, 48, ink, 1.45, 22, 3) for ln in pr.get("lines", [])]
+    items = [("text", pr["wordmark"], 150, ink, 1.1, 30, 1)] if pr.get("wordmark") else []
+    big = not pr.get("wordmark")
+    items += [("tag", pr.get("tag") or p.cfg["brand"], 44, None, 0, 50 if big else 36, None),
+             ("text", pr["title"], 88 if big else 76, ink, 1.22, 44 if big else 32, 3),
+             ("bar", None, 0, None, 0, 50 if big else 36, None)]
+    items += [("text", ln, 48 if big else 44, ink, 1.4, 22 if big else 14, 3) for ln in pr.get("lines", [])]
     if pr.get("action") and not p.c.get("promo_bg"):
         items.append(("text", pr["action"], 52, p.c["accent"], 1.35, 0, 2))
     stack(p, d, items, tag_fill=ink if p.c.get("promo_bg") else None, tag_ink=bg if p.c.get("promo_bg") else None,
