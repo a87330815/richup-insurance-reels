@@ -60,9 +60,9 @@ class RichupComplianceTest(unittest.TestCase):
     def test_sample_passes(self):
         self.assertFalse(compliance.has_block(compliance.check(sample(), self.cfg)))
 
-    def test_company_name_blocked(self):
-        self.assertTrue(self.blocked(caption="굿리치 리치업지점이 알려드립니다"))
-        self.assertTrue(self.blocked(hashtags=["#GoodRich"]))
+    def test_company_name_allowed(self):
+        # 2026-12-04 지점장 지시: '굿리치 리치업지점' 표기 허용
+        self.assertFalse(self.blocked(caption="굿리치 리치업지점이 알려드립니다"))
 
     def test_insurance_claims_blocked(self):
         for t in ["실손은 무조건 보장됩니다", "최저 보험료 비교", "지금 해지하고 갈아타세요",
@@ -83,7 +83,7 @@ class EngineTest(unittest.TestCase):
         cfg = accounts.load("richup")
         p = draft.build_prompt("1200%룰", "사실", cfg, "법·규정·수수료 변경 체크")
         self.assertIn("리치업지점", p)
-        self.assertIn("굿리치", p)  # 금지 규칙 문장으로 들어감
+        self.assertIn("굿리치", p)  # 지점 표기 규칙 문장으로 들어감
         self.assertIn("법·규정·수수료 변경 체크", p)
         self.assertIn("설계사", p)
 
