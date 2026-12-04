@@ -92,7 +92,7 @@ class EngineTest(unittest.TestCase):
         cap = render.caption_text(sample(), cfg)
         for phrase in cfg["required_caption"] + [cfg["disclaimer"]]:
             self.assertIn(phrase, cap)
-        self.assertIn("합류·교육 문의", cap)
+        self.assertIn("합류 지원", cap)
         self.assertNotIn("richup-survey", cap)
         self.assertLess(len(cap), 2200)
 
