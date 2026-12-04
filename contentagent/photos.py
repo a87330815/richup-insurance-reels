@@ -76,7 +76,8 @@ def queries_kr(script, cfg):
     pages = ([script.get("photo_kr") or script.get("title", "")]
              + [s.get("photo_kr") or s.get("head", "") for s in script["slides"]]
              + [script.get("end_photo_kr") or script.get("summary") or script.get("title", "")])
-    return [(q or "").strip() for q in pages]
+    # photo_kr 를 "-" 로 두면 그 장면은 네이버를 건너뛰고 Unsplash(영문 photo)로 찾습니다.
+    return ["" if (q or "").strip() == "-" else (q or "").strip() for q in pages]
 
 
 def fetch(script, cfg, outdir):
