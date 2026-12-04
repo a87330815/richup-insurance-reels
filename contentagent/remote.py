@@ -25,6 +25,13 @@ def request(account, script_path):
                       ensure_ascii=False, indent=1)
 
 
+def request_topics(account, folder):
+    """주제 검수만(렌더 없음): 네이버 뉴스 수집 → topics.md. 결과는 contentagent-out 의 <계정>/<folder>/."""
+    return json.dumps({"workflow_id": WORKFLOW, "ref": "main",
+                       "inputs": {"account": account, "folder": folder, "script_b64": "", "topics_only": True}},
+                      ensure_ascii=False, indent=1)
+
+
 def _git(*a, cwd="."):
     return subprocess.run(["git", *a], cwd=cwd, capture_output=True, text=True)
 

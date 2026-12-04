@@ -3,6 +3,8 @@
   python -m contentagent accounts                                 계정 목록
   python -m contentagent new <계정id>                              새 계정 파일 만들기(_template.json 복사)
   python -m contentagent --account richup plan                    오늘(KST) 시리즈·주제 후보·납품 폴더
+  python -m contentagent --account richup topics <news.json> [--out 폴더] [--date YYYY-MM-DD]
+                                                                  주제 검수: 후보 점수화·탈락 사유 → topics.md (통과 0건이면 종료코드 2)
   python -m contentagent --account richup prompt "<주제>" facts.txt   대본 지시문 출력 (API 불필요)
   python -m contentagent --account richup import 답변.txt <결과폴더>     붙여 넣은 답변 → script.json
   python -m contentagent --account richup draft "<주제>" facts.txt <결과폴더>   OpenAI API로 대본
@@ -10,6 +12,7 @@
   python -m contentagent --account richup render <script.json> [--no-reel] [--photos] [--voice] [--require-voice]
                                                                   검수 → 카드·릴스·캡션 (사진·음성은 인터넷 되는 곳에서)
   python -m contentagent --account richup remote <script.json>     GitHub Actions 렌더(사진+음성) 요청 내용 출력
+  python -m contentagent --account richup remote-topics <폴더이름>     주제 검수(뉴스 수집+topics.md) Actions 요청 내용 출력
   python -m contentagent --account richup fetch <결과폴더> [--wait 900]   Actions 결과(contentagent-out 브랜치) 받아오기
 
 공통 옵션: --series "<시리즈 이름>" (없으면 오늘 요일 시리즈)
@@ -78,6 +81,7 @@ def main(argv=None):
     require_voice = _flag(args, "--require-voice")
     wait = int(_opt(args, "--wait", "0"))
     date = _opt(args, "--date")
+    out_dir = _opt(args, "--out")
     if not args:
         sys.exit(__doc__)
     cmd, rest = args[0], args[1:]
@@ -97,6 +101,9 @@ def main(argv=None):
         series = p["series"]["name"] if p["series"] else None
     if cmd == "plan":
         print(_plan_text(cfg, date))
+    elif cmd == "topics" and len(rest) == 1:
+        from . import topics
+        sys.exit(topics.main(account, rest[0], _opt(rest, "--out") if "--out" in rest else out_dir, date))
     elif cmd == "prompt" and len(rest) == 2:
         print(draft.build_prompt(rest[0], Path(rest[1]).read_text(encoding="utf-8"), cfg, series))
     elif cmd == "import" and len(rest) == 2:
@@ -123,6 +130,9 @@ def main(argv=None):
     elif cmd == "remote" and len(rest) == 1:
         from . import remote
         print(remote.request(account, Path(rest[0])))
+    elif cmd == "remote-topics" and len(rest) == 1:
+        from . import remote
+        print(remote.request_topics(account, rest[0]))
     elif cmd == "fetch" and len(rest) == 1:
         from . import remote
         sys.exit(0 if remote.fetch(account, Path(rest[0]), wait) else 1)

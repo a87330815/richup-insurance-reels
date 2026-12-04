@@ -11,7 +11,11 @@ SAMPLE = ROOT / "agents/content/examples/richup/script.json"
 
 
 def sample():
-    return json.loads(SAMPLE.read_text(encoding="utf-8"))
+    s = json.loads(SAMPLE.read_text(encoding="utf-8"))
+    # 주제 검수 기록(2026-12-04~ richup 필수). 날짜는 오늘로.
+    s["topic_review"] = {"type": "뉴스형", "id": "N1", "date": datetime.now(accounts.KST).strftime("%Y-%m-%d"),
+                         "reasons": ["최신성 +3", "설계사 영향 +3: 제재·처분"]}
+    return s
 
 
 class AccountsTest(unittest.TestCase):
@@ -60,9 +64,9 @@ class RichupComplianceTest(unittest.TestCase):
     def test_sample_passes(self):
         self.assertFalse(compliance.has_block(compliance.check(sample(), self.cfg)))
 
-    def test_company_name_blocked(self):
-        self.assertTrue(self.blocked(caption="굿리치 리치업지점이 알려드립니다"))
-        self.assertTrue(self.blocked(hashtags=["#GoodRich"]))
+    def test_company_name_allowed(self):
+        # 2026-12-04 지점장 지시: '굿리치 리치업지점' 표기 허용
+        self.assertFalse(self.blocked(caption="굿리치 리치업지점이 알려드립니다"))
 
     def test_insurance_claims_blocked(self):
         for t in ["실손은 무조건 보장됩니다", "최저 보험료 비교", "지금 해지하고 갈아타세요",
@@ -83,7 +87,7 @@ class EngineTest(unittest.TestCase):
         cfg = accounts.load("richup")
         p = draft.build_prompt("1200%룰", "사실", cfg, "법·규정·수수료 변경 체크")
         self.assertIn("리치업지점", p)
-        self.assertIn("굿리치", p)  # 금지 규칙 문장으로 들어감
+        self.assertIn("굿리치", p)  # 지점 표기 규칙 문장으로 들어감
         self.assertIn("법·규정·수수료 변경 체크", p)
         self.assertIn("설계사", p)
 
@@ -92,7 +96,7 @@ class EngineTest(unittest.TestCase):
         cap = render.caption_text(sample(), cfg)
         for phrase in cfg["required_caption"] + [cfg["disclaimer"]]:
             self.assertIn(phrase, cap)
-        self.assertIn("합류·교육 문의", cap)
+        self.assertIn("합류 지원", cap)
         self.assertNotIn("richup-survey", cap)
         self.assertLess(len(cap), 2200)
 
@@ -100,7 +104,7 @@ class EngineTest(unittest.TestCase):
         cfg = accounts.load("richup")
         with tempfile.TemporaryDirectory() as d:
             made = render.render(sample(), cfg, d, reel=False)
-            self.assertEqual(len(list(Path(d, "cards").glob("*.png"))), len(sample()["slides"]) + 3)  # + 지점 안내 장면
+            self.assertEqual(len(list(Path(d, "cards").glob("*.png"))), len(sample()["slides"]) + 2)  # 표지 + 본문 + 지점 안내 (한 줄 정리 생략)
             self.assertTrue(any(str(m).endswith("caption.txt") for m in made))
 
 
@@ -115,7 +119,7 @@ def test_narration_and_remote_request(tmp_path):
     src = Path(__file__).resolve().parents[1] / "agents/content/examples/richup/script.json"
     script = _j.loads(src.read_text(encoding="utf-8"))
     lines = _v.narration(script, cfg)
-    assert len(lines) == len(script["slides"]) + 3  # + 지점 안내(promo) 한 줄
+    assert len(lines) == len(script["slides"]) + 2  # 표지 + 본문 + 지점 안내 (한 줄 정리 생략)
     assert "리치업지점" in lines[-1]
     d = tmp_path / "2026-11-25_테스트"; d.mkdir()
     (d / "script.json").write_bytes(src.read_bytes())
