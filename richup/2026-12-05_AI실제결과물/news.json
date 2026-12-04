@@ -1,5 +1,5 @@
 {
- "made": "2026-12-04T14:48:27.450758+00:00",
+ "made": "2026-12-04T14:51:31.586583+00:00",
  "days": 21,
  "log": [
   "[뉴스] 'GA 설계사' → 30건 (hub)",
@@ -166,18 +166,18 @@
   {
    "date": "2026-12-04 16:24",
    "query": "법인보험대리점",
-   "title": "[단독] 한화생명, 보험개발원 출신 '정책통' 임원 영입…'보험손익·CSM ...",
-   "desc": "그동안 한화생명은 자회사형 법인보험대리점(GA)인 한화생명금융서비스를 앞세워 공격적으로 시장 점유율을 확대해왔다. 이제는 영업 규모 확대뿐 아니라 신계약의 수익성과 계약 유지율까지 종합적으로 관리할 내부... ",
-   "url": "https://news.mtn.co.kr/article/2026120416131363112",
-   "naver": "https://news.mtn.co.kr/article/2026120416131363112"
-  },
-  {
-   "date": "2026-12-04 16:24",
-   "query": "법인보험대리점",
    "title": "푸본현대생명, 양성종양·용종부터 항암치료까지…‘100세까지 암케어보...",
    "desc": "푸본현대생명은 지난 2019년 방카슈랑스(BA) 영업을 재개한 데 이어 2021년 법인보험대리점(GA) 영업을 다시 시작했다. 이번에는 TM 채널에 암 관련 보장을 강화한 상품을 추가했다. 푸본현대생명 관계자는 “고객에게... ",
    "url": "https://www.fntimes.com/html/view.php?ud=202612041606504461ed56b8e1f8_18",
    "naver": "https://www.fntimes.com/html/view.php?ud=202612041606504461ed56b8e1f8_18"
+  },
+  {
+   "date": "2026-12-04 16:24",
+   "query": "법인보험대리점",
+   "title": "[단독] 한화생명, 보험개발원 출신 '정책통' 임원 영입…'보험손익·CSM ...",
+   "desc": "그동안 한화생명은 자회사형 법인보험대리점(GA)인 한화생명금융서비스를 앞세워 공격적으로 시장 점유율을 확대해왔다. 이제는 영업 규모 확대뿐 아니라 신계약의 수익성과 계약 유지율까지 종합적으로 관리할 내부... ",
+   "url": "https://news.mtn.co.kr/article/2026120416131363112",
+   "naver": "https://news.mtn.co.kr/article/2026120416131363112"
   },
   {
    "date": "2026-12-04 16:21",
@@ -974,18 +974,18 @@
   {
    "date": "2026-12-02 20:18",
    "query": "보험 영업 AI",
-   "title": "하나금융, 배성완 하나손보 사장 등 7개 계열사 CEO 연임 추천",
-   "desc": "배성완 하나손해보험 사장은 장기보험 상품군 확대와 영업 경쟁력 강화 성과를 인정받았다. 손익 개선을... 박근영 하나금융티아이 사장은 그룹 IT 서비스의 안정적인 운영과 인공지능(AI)·디지털 자산을 활용한 금융 혁신... ",
-   "url": "http://www.press9.kr/news/articleView.html?idxno=87502",
-   "naver": "http://www.press9.kr/news/articleView.html?idxno=87502"
-  },
-  {
-   "date": "2026-12-02 20:18",
-   "query": "보험 영업 AI",
    "title": "하나은행장에 강성묵·하나카드 오정택…7개 계열사 CEO 연임",
    "desc": "장기보험 상품군 확대와 영업 경쟁력 개선, 손해율 안정화 등 수익성 회복을 위한 경영 성과를 인정받아 연임 후보에 올랐다. 박근영 하나금융티아이 사장은 그룹 정보기술(IT) 인프라의 안정적인 운영과 AI·디지털자산을... ",
    "url": "http://www.4th.kr/news/articleView.html?idxno=2123264",
    "naver": "http://www.4th.kr/news/articleView.html?idxno=2123264"
+  },
+  {
+   "date": "2026-12-02 20:18",
+   "query": "보험 영업 AI",
+   "title": "하나금융, 배성완 하나손보 사장 등 7개 계열사 CEO 연임 추천",
+   "desc": "배성완 하나손해보험 사장은 장기보험 상품군 확대와 영업 경쟁력 강화 성과를 인정받았다. 손익 개선을... 박근영 하나금융티아이 사장은 그룹 IT 서비스의 안정적인 운영과 인공지능(AI)·디지털 자산을 활용한 금융 혁신... ",
+   "url": "http://www.press9.kr/news/articleView.html?idxno=87502",
+   "naver": "http://www.press9.kr/news/articleView.html?idxno=87502"
   },
   {
    "date": "2026-12-02 20:10",
@@ -1038,18 +1038,18 @@
   {
    "date": "2026-12-02 17:38",
    "query": "보험 판매수수료",
-   "title": "심두섭 인카금융서비스 부회장 승진…조직개편 및 정기 인사",
-   "desc": "℃  인카금융서비스가 보험 판매수수료 4년 분급제 시행에 대비해 경영진 개편과 조직 신설을 단행했다. 개편은 판매수수료 체계 변화 등 금융시장 환경 변화에 대응해 내실 있는 성장을 꾀하기 위한 것이다. 영업 현장의... ",
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905356",
-   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=905356"
-  },
-  {
-   "date": "2026-12-02 17:38",
-   "query": "보험 판매수수료",
    "title": "규제 빗장 풀리자…카드슈랑스서 존재감 키우는 외국계 보험사",
    "desc": "카드슈랑스는 카드사가 보험사와 제휴해 보험상품을 판매하고 모집수수료를 받는 사업이다. 금융당국은 지난 4월 카드사의 특정 보험사 상품 판매 비중 상한을 기존 50%에서 75%로 완화했다. 다만 계열 보험사 상품에... ",
    "url": "https://www.edaily.co.kr/News/Read?newsId=04132806645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "naver": "https://n.news.naver.com/mnews/article/018/0006419162?sid=101"
+  },
+  {
+   "date": "2026-12-02 17:38",
+   "query": "보험 판매수수료",
+   "title": "심두섭 인카금융서비스 부회장 승진…조직개편 및 정기 인사",
+   "desc": "℃  인카금융서비스가 보험 판매수수료 4년 분급제 시행에 대비해 경영진 개편과 조직 신설을 단행했다. 개편은 판매수수료 체계 변화 등 금융시장 환경 변화에 대응해 내실 있는 성장을 꾀하기 위한 것이다. 영업 현장의... ",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905356",
+   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=905356"
   },
   {
    "date": "2026-12-02 17:28",
@@ -1982,18 +1982,18 @@
   {
    "date": "2026-11-30 00:02",
    "query": "보험업감독규정 개정",
-   "title": "보험판매전문회사 도입 놓고 당국·GA 견해차… 책임 강화 해법은",
-   "desc": "금융감독원(금감원)은 GA의 책임성을 강화하기 위한 보험업법 개정안 조문화 작업을 지원하고 있다. GA... 법률 개정 이후 위임사항에 따라 시행령과 감독규정을 순차적으로 정비할 계획이라고 밝혔다. 보험판매전문회사... ",
-   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94088",
-   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94088"
-  },
-  {
-   "date": "2026-11-30 00:02",
-   "query": "보험업감독규정 개정",
    "title": "GA 영업정지 대신 과징금… '무관한 설계사' 피해 줄인다",
    "desc": "관리·감독 책임과 제재 실효성을 확보하기 위한 취지다. 금융위원회가 입법예고와 규정변경예고를 통해 공개한 보험업법 시행령과 금융기관검사및제재에관한규정(검사제재규정) 개정안에는 GA와 보험중개사의... ",
    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94047",
    "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94047"
+  },
+  {
+   "date": "2026-11-30 00:02",
+   "query": "보험업감독규정 개정",
+   "title": "보험판매전문회사 도입 놓고 당국·GA 견해차… 책임 강화 해법은",
+   "desc": "금융감독원(금감원)은 GA의 책임성을 강화하기 위한 보험업법 개정안 조문화 작업을 지원하고 있다. GA... 법률 개정 이후 위임사항에 따라 시행령과 감독규정을 순차적으로 정비할 계획이라고 밝혔다. 보험판매전문회사... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94088",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94088"
   },
   {
    "date": "2026-11-30 00:02",
@@ -2046,10 +2046,10 @@
   {
    "date": "2026-11-29 12:00",
    "query": "보험 영업 AI",
-   "title": "ELS 원금손실부터 PB 실적주의까지 점검…금감원, 소비자 보호 고삐",
-   "desc": "금감원은 금융업권과 공동으로 태스크포스(TF)를 구성해 PB 영업 가이드라인을 마련하는 방안을 검토한다. 내년에도 지속적으로 관리할 위험요인으로는 ▲인공지능(AI) 기반 사이버 위협 ▲빚투(빚내서 투자) ▲법인보험... ",
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904755",
-   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=904755"
+   "title": "금융시장 변동성 커지자…금감원 \"ELS 특정종목 쏠리면 분산발행 지도\"",
+   "desc": "내년에도 지속될 위험요인으로 인공지능(AI) 기반 사이버 위협·'빚투'(빚내서 투자)·법인보험대리점(GA) 소속... 이에 협의회는 모집인이 고객을 찾아가 실손보험 전환할인 상품 영업을 하는 아웃바운드(Outbound) 영업 금지... ",
+   "url": "https://view.asiae.co.kr/article/2026112717491107933",
+   "naver": "https://n.news.naver.com/mnews/article/277/0005849194?sid=101"
   },
   {
    "date": "2026-11-27 18:02",
@@ -2150,18 +2150,18 @@
   {
    "date": "2026-11-26 16:00",
    "query": "보험업감독규정 개정",
-   "title": "보험사가 비용 높여도 판매수수료 못 늘린다…내년 1월부터 상한 강화",
-   "desc": "금융위는 행정지도를 우선 시행하면서 보험업감독규정 개정도 추진한다. 보험사가 상품 기초서류에 명시한 지급 기준을 수익성 분석과 실제 수수료 지급 과정에서도 지키는지 점검하고, 한도를 우회하는 지급 행위에도... ",
-   "url": "https://www.thepublic.kr/news/articleView.html?idxno=328624",
-   "naver": "https://www.thepublic.kr/news/articleView.html?idxno=328624"
-  },
-  {
-   "date": "2026-11-26 16:00",
-   "query": "보험업감독규정 개정",
    "title": "보험 판매수수료 한도·공시 규제 강화…소비자 보험료 부담 낮춘다",
    "desc": "당국은 24일 보험업계 간담회에서 이 같은 점검 결과를 공유하고 행정지도 시행과 함께 보험업감독규정 개정을 병행 추진하기로 했다. 사업비 집행 규제는 내년 1월 1일, 사업비 공시 확대는 준비기간을 고려해 2월 1일... ",
    "url": "https://www.globalepic.co.kr/view.php?ud=2026112615554436577cc35ccc5c_29",
    "naver": "https://www.globalepic.co.kr/view.php?ud=2026112615554436577cc35ccc5c_29"
+  },
+  {
+   "date": "2026-11-26 16:00",
+   "query": "보험업감독규정 개정",
+   "title": "보험사가 비용 높여도 판매수수료 못 늘린다…내년 1월부터 상한 강화",
+   "desc": "금융위는 행정지도를 우선 시행하면서 보험업감독규정 개정도 추진한다. 보험사가 상품 기초서류에 명시한 지급 기준을 수익성 분석과 실제 수수료 지급 과정에서도 지키는지 점검하고, 한도를 우회하는 지급 행위에도... ",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=328624",
+   "naver": "https://www.thepublic.kr/news/articleView.html?idxno=328624"
   },
   {
    "date": "2026-11-26 15:50",
@@ -2246,18 +2246,18 @@
   {
    "date": "2026-11-26 14:00",
    "query": "보험업감독규정 개정",
-   "title": "보험 판매수수료 지급한도 도입…내년부터 계약체결비용 공시도 확대",
-   "desc": "금융당국은 행정지도의 실효성을 확보하기 위해 보험업감독규정 개정도 추진한다. 아울러 보험사가 수수료 지급기준을 기초서류에 적절히 반영하고 있는지, 실제 사업비를 규정에 맞게 집행하는지 지속적으로 점검할... ",
-   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250508",
-   "naver": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250508"
-  },
-  {
-   "date": "2026-11-26 14:00",
-   "query": "보험업감독규정 개정",
    "title": "금융당국, 보험 판매수수료 '우회 확대' 정조준... 지급한도 대폭 강화",
    "desc": "금융당국은 \"이번 조치를 통해 업계가 수수료 중심의 출혈 영업에서 벗어나 보험료 인하와 보장 강화 등 상품 본연의 경쟁력을 키울 것\"이라며 \"향후 보험업감독규정 개정을 추진하는 한편, 사업비 집행 현황을 상시... ",
    "url": "https://www.joongangenews.com/news/articleView.html?idxno=566850",
    "naver": "https://www.joongangenews.com/news/articleView.html?idxno=566850"
+  },
+  {
+   "date": "2026-11-26 14:00",
+   "query": "보험업감독규정 개정",
+   "title": "보험 판매수수료 지급한도 도입…내년부터 계약체결비용 공시도 확대",
+   "desc": "금융당국은 행정지도의 실효성을 확보하기 위해 보험업감독규정 개정도 추진한다. 아울러 보험사가 수수료 지급기준을 기초서류에 적절히 반영하고 있는지, 실제 사업비를 규정에 맞게 집행하는지 지속적으로 점검할... ",
+   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250508",
+   "naver": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250508"
   },
   {
    "date": "2026-11-26 12:56",
