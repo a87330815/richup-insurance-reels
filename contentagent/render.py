@@ -235,6 +235,8 @@ def frames(script, cfg, kind, photos=None):
     total = len(script["slides"]) + 1 + end + promo
     n_end = len(script["slides"]) + 2
     ph = list(photos or []) + [None] * total
+    if script.get("cover_image") and _screen_path(script["cover_image"]):  # 지점 실제 사진을 표지로
+        ph[0] = _screen_path(script["cover_image"])
     out = [draw_cover(p, script, total, ph[0])]
     out += [draw_screen(p, script, i, sl, total) if sl.get("screen") and _screen_path(sl["screen"])
             else draw_slide(p, script, i, sl, total, ph[i]) for i, sl in enumerate(script["slides"], 1)]
