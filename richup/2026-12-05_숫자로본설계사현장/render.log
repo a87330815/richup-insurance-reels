@@ -1,0 +1,34 @@
+[확인] slide4.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 '사무실 책상 아침 햇살' → OK naver / Naver 이미지 검색 / 아침햇살한의원
+  [사진] 02 '도심 출근길 사람들' → OK naver / Naver 이미지 검색 / 도시 사람들 사진 | Unsplash에서 무료 이미지 다운로드
+  [사진] 03 '빈 사무실 의자' → OK naver / Naver 이미지 검색 / 데스크탑 컴퓨터와 빈 의자가 있는 사무실 스톡 벡터(로열티 프리) 252
+  [사진] 04 '달력 넘기기' → OK naver / Naver 이미지 검색 / 북유럽 스타일 크리에이티브 페이지 넘기기 책상 달력, 보기, 영어, 가정
+  [사진] 05 '서류 서명 펜' → OK naver / Naver 이미지 검색 / 중성펜 볼펜 샤피 펜심 시험 클릭식 서명 대학생 검정 서류작업 : 무리엘
+  [사진] 06 '책상 위 전화' → OK naver / Naver 이미지 검색 / 🌟탁상전화: 책상 따위의 위에 놓아 마음대로 옮길 수 있는 전화기. - 
+  [사진] 07 '계산기 노트' → OK naver / Naver 이미지 검색 / 노트 계산기 회사 태양광 휴대용 전자 독특한 튼튼한 캐릭터 학생용 디자인
+  [사진] 08 '도시 일출' → OK naver / Naver 이미지 검색 / 실루엣, 일출, 저녁, 저녁 빛, 저녁 스카이 라인, 주황색 하늘, 크레
+  [TTS] ElevenLabs 빠르기 1.15
+  [TTS elevenlabs] 1/9 7.8초  숫자로 본 설계사 현장, 유지율이 답입니다. 1년 뒤에…
+  [TTS elevenlabs] 2/9 10.3초  설계사 71만 2천 명. 금감원이 발표한 2025년 보…
+  [TTS elevenlabs] 3/9 9.8초  1년 뒤 남는 비율 51.4%. 신규 등록 전속 설계사…
+  [TTS elevenlabs] 4/9 11.9초  계약 유지율은 갈수록 떨어집니다. 13회차 87.9%,…
+  [TTS elevenlabs] 5/9 10.3초  불완전판매비율 0.022%. 품질보증해지, 민원해지, …
+  [TTS elevenlabs] 6/9 9.1초  현장에서 할 일 1: 첫 달 연락. 청약 뒤 첫 달 안…
+  [TTS elevenlabs] 7/9 11.3초  현장에서 할 일 2: 납입 여력 점검. 보험료는 고객 …
+  [TTS elevenlabs] 8/9 5.8초  오래 남는 설계사는 오래 남는 계약을 만듭니다. 동료 …
+  [TTS elevenlabs] 9/9 6.3초  리치업지점은 함께 성장할 설계사를 찾습니다. 합류와 교…
+배경 사진 8/8장 (출처 photos/credits.json)
+음성: elevenlabs, 총 82초
+만든 파일:
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/cards/01.png
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/cards/02.png
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/cards/03.png
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/cards/04.png
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/cards/05.png
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/cards/06.png
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/cards/07.png
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/cards/08.png
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/cards/09.png
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/reel.mp4
+  contentagent/out/richup/2026-12-05_숫자로본설계사현장/caption.txt
