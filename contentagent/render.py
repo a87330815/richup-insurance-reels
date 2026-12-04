@@ -19,8 +19,8 @@ def find_font(cfg):
     raise SystemExit("한글 글꼴을 찾지 못했습니다. accounts/_defaults.json(또는 계정 파일)의 font_paths 에 글꼴 파일 경로를 넣으십시오.")
 
 
-def with_photo(base, photo, bg_hex):
-    """사진을 꽉 차게 자르고, 글씨가 읽히도록 브랜드 배경색으로 덮습니다(위 55% → 아래 88%)."""
+def with_photo(base, photo, bg_hex, cover=(140, 225)):
+    """사진을 꽉 차게 자르고, 글씨가 읽히도록 브랜드 배경색으로 덮습니다(cover=(위, 아래) 덮는 정도 0~255)."""
     W, H = base.size
     ph = Image.open(photo).convert("RGB")
     s = max(W / ph.width, H / ph.height)
@@ -28,7 +28,8 @@ def with_photo(base, photo, bg_hex):
     l, t = (ph.width - W) // 2, (ph.height - H) // 2
     ph = ph.crop((l, t, l + W, t + H))
     mask = Image.linear_gradient("L").resize((W, H))  # 위 0 → 아래 255
-    mask = mask.point(lambda v: int(140 + v * (225 - 140) / 255))
+    a, b = cover
+    mask = mask.point(lambda v: int(a + v * (b - a) / 255))
     return Image.composite(base, ph, mask)
 
 
@@ -45,10 +46,12 @@ class Painter:
     def font(self, size):
         return ImageFont.truetype(self.font_path, size)
 
-    def new(self, photo=None):
-        im = Image.new("RGB", (self.W, self.H), self.c["bg"])
+    def new(self, photo=None, bg=None):
+        bg = bg or self.c["bg"]
+        im = Image.new("RGB", (self.W, self.H), bg)
         if photo:
-            im = with_photo(im, photo, self.c["bg"])
+            cov = self.c.get("photo_cover") or (140, 225)
+            im = with_photo(im, photo, bg, tuple(cov))
         return im, ImageDraw.Draw(im)
 
     def wrap(self, d, text, font, width):
@@ -82,20 +85,20 @@ class Painter:
             y += int(size * gap)
         return y
 
-    def tag(self, d, xy, text, size=40):
+    def tag(self, d, xy, text, size=40, fill=None, ink=None):
         f = self.font(size)
         w = d.textlength(text, font=f)
         x, y = xy
-        d.rounded_rectangle((x, y, x + w + 48, y + size + 30), radius=16, fill=self.c["accent"])
-        d.text((x + 24, y + 12), text, font=f, fill=self.c["bg"])
+        d.rounded_rectangle((x, y, x + w + 48, y + size + 30), radius=16, fill=fill or self.c["accent"])
+        d.text((x + 24, y + 12), text, font=f, fill=ink or self.c.get("tag_text") or self.c["bg"])
         return y + size + 30
 
-    def footer(self, d, page, total, source_line):
+    def footer(self, d, page, total, source_line, brand_fill=None, sub_fill=None):
         f = self.font(30)
         y = self.bottom - 40
-        d.text((self.pad, y), self.cfg["brand"], font=self.font(34), fill=self.c["accent"])
+        d.text((self.pad, y), self.cfg["brand"], font=self.font(34), fill=brand_fill or self.c["accent"])
         pg = f"{page}/{total}"
-        d.text((self.W - self.pad - d.textlength(pg, font=f), y + 2), pg, font=f, fill=self.c["sub"])
+        d.text((self.W - self.pad - d.textlength(pg, font=f), y + 2), pg, font=f, fill=sub_fill or self.c["sub"])
         if source_line:
             self.block(d, (self.pad, y - 56), source_line, 26, self.c["sub"], self.W - 2 * self.pad, max_lines=1)
 
@@ -106,7 +109,7 @@ def source_line(script):
     return f"출처: {s['name']} ({s['date']}){more}"
 
 
-def stack(p, d, items):
+def stack(p, d, items, tag_fill=None, tag_ink=None, bar_fill=None, bot=None):
     """items = [(종류, 값, 크기, 색, 줄간격, 뒤여백, 최대줄)] 를 세로 가운데(약간 위)에 배치."""
     w = p.W - 2 * p.pad
     def height(it):
@@ -116,13 +119,13 @@ def stack(p, d, items):
         n = len(p.wrap(d, val, p.font(size), w))
         return int(size * gap) * (min(n, mx) if mx else n) + after
     total = sum(height(it) for it in items)
-    avail_top, avail_bot = p.top, p.bottom - 140
+    avail_top, avail_bot = p.top, bot or (p.bottom - 140)
     y = avail_top + max(0, int((avail_bot - avail_top - total) * 0.42))
     for it in items:
         kind, val, size, color, gap, after, mx = it
-        if kind == "tag": y = p.tag(d, (p.pad, y), val, size) + after
+        if kind == "tag": y = p.tag(d, (p.pad, y), val, size, fill=tag_fill, ink=tag_ink) + after
         elif kind == "bar":
-            d.rectangle((p.pad, y, p.pad + 120, y + 10), fill=p.c["accent"]); y += 10 + after
+            d.rectangle((p.pad, y, p.pad + 120, y + 10), fill=bar_fill or p.c["accent"]); y += 10 + after
         else: y = p.block(d, (p.pad, y), val, size, color, w, gap=gap, max_lines=mx) + after
     return y
 
@@ -162,19 +165,29 @@ def draw_end(p, script, total, photo=None):
 
 
 def draw_promo(p, total, photo=None):
-    """계정 안내(지점 소개·신청 방법) 장면. 계정 파일 "promo" 가 있을 때 맨 끝에 붙습니다."""
+    """계정 안내(지점 소개·신청 방법) 장면. 계정 파일 "promo" 가 있을 때 맨 끝에 붙습니다.
+    colors.promo_bg / promo_text 가 있으면 그 색 바탕(예: 브랜드 오렌지 + 흰 글씨)으로 그립니다."""
     pr = p.cfg["promo"]
-    im, d = p.new(photo)
+    bg = p.c.get("promo_bg") or p.c["bg"]
+    ink = p.c.get("promo_text") or p.c["text"]
+    hi = p.c.get("promo_accent") or (ink if p.c.get("promo_bg") else p.c["accent"])
+    im, d = p.new(photo, bg=bg)
+    if p.c.get("promo_bg"):
+        # 아래 띠: 흰 바탕에 브랜드색 글씨로 지원 방법을 크게
+        d.rectangle((0, p.bottom - 290, p.W, p.bottom - 130), fill=ink)
     items = [("tag", pr.get("tag") or p.cfg["brand"], 44, None, 0, 50, None),
-             ("text", pr["title"], 84, p.c["text"], 1.22, 44, 3),
+             ("text", pr["title"], 88, ink, 1.22, 44, 3),
              ("bar", None, 0, None, 0, 50, None)]
-    items += [("text", ln, 48, p.c["text"], 1.45, 22, 3) for ln in pr.get("lines", [])]
-    if pr.get("action"):
+    items += [("text", ln, 48, ink, 1.45, 22, 3) for ln in pr.get("lines", [])]
+    if pr.get("action") and not p.c.get("promo_bg"):
         items.append(("text", pr["action"], 52, p.c["accent"], 1.35, 0, 2))
-    stack(p, d, items)
+    stack(p, d, items, tag_fill=ink if p.c.get("promo_bg") else None, tag_ink=bg if p.c.get("promo_bg") else None,
+          bar_fill=hi, bot=(p.bottom - 330) if p.c.get("promo_bg") else None)
+    if pr.get("action") and p.c.get("promo_bg"):
+        p.block(d, (p.pad, p.bottom - 245), pr["action"], 56, bg, p.W - 2 * p.pad, gap=1.3, max_lines=2)
     if pr.get("note"):
-        p.block(d, (p.pad, p.bottom - 150), pr["note"], 28, p.c["sub"], p.W - 2 * p.pad, max_lines=3)
-    p.footer(d, total, total, None)
+        p.block(d, (p.pad, p.bottom - 100), pr["note"], 28, ink, p.W - 2 * p.pad, max_lines=2)
+    p.footer(d, total, total, None, brand_fill=ink, sub_fill=ink)
     return im
 
 
