@@ -1,0 +1,28 @@
+[확인] slide2.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] caption: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'empty office desks chairs' → OK unsplash / Unsplash / Jose Losada
+  [사진] 02 'official letter document desk' → OK unsplash / Unsplash / Leon Seibert
+  [사진] 03 'money envelope hand' → OK unsplash / Unsplash / Omid Armin
+  [사진] 04 'moving boxes office' → OK unsplash / Unsplash / Brandable Box
+  [사진] 05 'meeting room conference table' → OK unsplash / Unsplash / Mindspace Studio
+  [사진] 06 '리베이트는 GA 전체를 멈춘다' → OK naver / Naver 이미지 검색 / 법인보험 리베이트 732억…GA 모집수당 '줄줄'
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 7.0초  설계사 6천 명, 영업이 멈출 수 있습니다. 초대형 G…
+  [TTS elevenlabs] 2/6 8.5초  등록취소 사전통지. 금감원이 업계 11위 초대형 GA에…
+  [TTS elevenlabs] 3/6 10.2초  사유는 리베이트 732억. 법인 대표 505명에게 경영…
+  [TTS elevenlabs] 4/6 9.1초  무관한 설계사도 옮겨야. 등록취소가 확정되면 영업이 멈…
+  [TTS elevenlabs] 5/6 8.5초  아직 확정은 아닙니다. 제재심의위원회와 금융위원회 의결…
+  [TTS elevenlabs] 6/6 7.9초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 51초
+만든 파일:
+  contentagent/out/richup/2026-12-05_GA6천명등록취소/cards/01.png
+  contentagent/out/richup/2026-12-05_GA6천명등록취소/cards/02.png
+  contentagent/out/richup/2026-12-05_GA6천명등록취소/cards/03.png
+  contentagent/out/richup/2026-12-05_GA6천명등록취소/cards/04.png
+  contentagent/out/richup/2026-12-05_GA6천명등록취소/cards/05.png
+  contentagent/out/richup/2026-12-05_GA6천명등록취소/cards/06.png
+  contentagent/out/richup/2026-12-05_GA6천명등록취소/reel.mp4
+  contentagent/out/richup/2026-12-05_GA6천명등록취소/caption.txt
