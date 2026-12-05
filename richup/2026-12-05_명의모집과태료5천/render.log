@@ -1,0 +1,29 @@
+[확인] slide2.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] caption: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'judge gavel desk' → OK unsplash / Unsplash / Wesley Tingey
+  [사진] unsplash 'stack of files office' 결과 없음
+  [사진] 02 'stack of files office' → OK openverse / flickr (PDM)
+  [사진] 03 'name tag badge' → OK unsplash / Unsplash / Jelly Marketing
+  [사진] 04 'comparing documents' → OK unsplash / Unsplash / Leon Seibert
+  [사진] 05 'warning sign' → OK unsplash / Unsplash / Muhammad Daudy
+  [사진] 06 '명의와 비교 안내, 둘 다 기록이 남는다' → OK naver / Naver 이미지 검색 / 또 하나의 불명예 기록  ‘대장암 세계 1위’
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 6.4초  남의 이름으로 83건, 과태료 5천만원. 대형 GA 전…
+  [TTS elevenlabs] 2/6 11.3초  14명 한꺼번에 제재. 대형 GA 전, 현직 설계사 1…
+  [TTS elevenlabs] 3/6 10.2초  남의 이름으로 83건. 본인이 모집한 계약 83건을 다…
+  [TTS elevenlabs] 4/6 8.5초  비교 안내 빠지면 부당승환. 새 계약 5건을 받으면서 …
+  [TTS elevenlabs] 5/6 10.5초  과태료가 무거워졌습니다. 2020~2023년 공개 사례…
+  [TTS elevenlabs] 6/6 7.3초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 54초
+만든 파일:
+  contentagent/out/richup/2026-12-05_명의모집과태료5천/cards/01.png
+  contentagent/out/richup/2026-12-05_명의모집과태료5천/cards/02.png
+  contentagent/out/richup/2026-12-05_명의모집과태료5천/cards/03.png
+  contentagent/out/richup/2026-12-05_명의모집과태료5천/cards/04.png
+  contentagent/out/richup/2026-12-05_명의모집과태료5천/cards/05.png
+  contentagent/out/richup/2026-12-05_명의모집과태료5천/cards/06.png
+  contentagent/out/richup/2026-12-05_명의모집과태료5천/reel.mp4
+  contentagent/out/richup/2026-12-05_명의모집과태료5천/caption.txt
