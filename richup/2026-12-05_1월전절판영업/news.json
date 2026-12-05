@@ -1,5 +1,5 @@
 {
- "made": "2026-12-05T00:23:47.583119+00:00",
+ "made": "2026-12-05T01:22:19.239361+00:00",
  "days": 21,
  "log": [
   "[뉴스] 'GA 설계사' → 30건 (hub)",
@@ -19,6 +19,22 @@
   "[뉴스] 'GA AI' → 30건 (hub)"
  ],
  "items": [
+  {
+   "date": "2026-12-05 10:01",
+   "query": "보험 판매수수료",
+   "title": "강남에 집 두 채 있어도 불안하다…25년 재무설계사가 말하는 돈의 역설...",
+   "desc": "물가상승과 세금·건강보험료, 배우자 사망 이후 달라지는 생활비와 연금 수령액도 함께 고려해야 한다고... 상담료와 상품 판매 수수료 등 보수 구조를 밝히는지도 중요한 판단 기준이다. 최 회장이 독자들에게 전한 마지막... ",
+   "url": "https://www.donga.com/news/Economy/article/all/20261204/135112778/2",
+   "naver": "https://n.news.naver.com/mnews/article/020/0003767622?sid=101"
+  },
+  {
+   "date": "2026-12-05 10:00",
+   "query": "GA AI",
+   "title": "안과 신약 경쟁의 새 판…반복 주사 줄이고 시각 기능 회복까지",
+   "desc": "항체의약품이 주도해 온 시장에 유전자치료제와 경구용 표적치료제가 가세하고, 인공지능(AI)을 활용한... 건성 황반변성의 진행된 형태인 지도모양위축(GA)을 대상으로 한 임상 2상 개발전략도 소개한다. 기존... ",
+   "url": "https://www.medipana.com/news/articleView.html?idxno=423445",
+   "naver": "https://www.medipana.com/news/articleView.html?idxno=423445"
+  },
   {
    "date": "2026-12-05 09:18",
    "query": "GA AI",
@@ -892,14 +908,6 @@
    "naver": "https://www.kfenews.co.kr/news/articleView.html?idxno=669274"
   },
   {
-   "date": "2026-12-03 10:50",
-   "query": "GA AI",
-   "title": "[인사] NH농협금융",
-   "desc": "농협금융은 \"이번 인사는 급변하는 금융환경 속에서 AI 전환(AX)과 디지털 혁신을 가속화하고, 생산적 금융을... 농협생명 GA사업부장) ▲ 장 재 영 (前 농협은행 전남본부장) □ 농협손해보험 ◆ 부사장 ▲ 이 수 철 (前... ",
-   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141646",
-   "naver": "http://www.newslock.co.kr/news/articleView.html?idxno=141646"
-  },
-  {
    "date": "2026-12-03 10:48",
    "query": "보험 판매수수료",
    "title": "수수료 규제 강화…GA 운영 형태별 경영 부담은",
@@ -1322,14 +1330,6 @@
    "desc": "이번 조직개편을 계기로 보험 판매수수료 분급체계에 맞춰 영업지원 시스템을 고도화하는 한편 금융소비자 보호를 최우선 과제로 삼고 내부통제 강화와 완전판매 문화 정착에 만전을 기할 방침이다. 아울러 인카금융은... ",
    "url": "http://www.segyebiz.com/newsView/20261202507537?OutUrl=naver",
    "naver": "http://www.segyebiz.com/newsView/20261202507537?OutUrl=naver"
-  },
-  {
-   "date": "2026-12-02 10:46",
-   "query": "보험 판매수수료",
-   "title": "[워런 버핏 별세] ESG 외치지 않았지만 지속가능한 기업에 투자한 현인",
-   "desc": "그는 이를 보험과 철도, 에너지, 제조업, 유통업 등을 아우르는 세계적인 복합기업으로 성장시켰다. 버크셔... 매매수수료, 금융상품 판매 실적에 매몰돼 있지 않은가. ESG 투자라는 이름을 내건 금융상품은 많아졌지만... ",
-   "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17618",
-   "naver": "https://www.esgeconomy.com/news/articleView.html?idxno=17618"
   },
   {
    "date": "2026-12-02 10:22",
