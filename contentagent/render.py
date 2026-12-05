@@ -151,6 +151,36 @@ def draw_slide(p, script, i, sl, total, photo=None):
     return im
 
 
+def _screen_path(rel):
+    q = Path(rel)
+    if not q.is_absolute() and not q.exists():
+        q = Path(__file__).resolve().parent.parent / rel
+    return q if q.exists() else None
+
+
+def draw_screen(p, script, i, sl, total):
+    """실제 결과물 화면 장면: 제목 → 'AI가 만든 실제 결과물' 표시 → 화면 캡처(테두리·그림자) → 짧은 설명.
+    대본 slides[].screen = 저장소 안 이미지 경로(예: assets/showcase/ppt.png), screen_label 로 표시 문구 변경."""
+    im, d = p.new(None)
+    w = p.W - 2 * p.pad
+    y = p.top - 60
+    y = p.block(d, (p.pad, y), f"{i:02d}", 56, p.c["accent"], w, max_lines=1) + 16
+    y = p.block(d, (p.pad, y), sl["head"], 76, p.c["accent"], w, gap=1.2, max_lines=2) + 28
+    y = p.tag(d, (p.pad, y), sl.get("screen_label") or "AI가 만든 실제 결과물", 38) + 26
+    body_h = 54 * 1.45 * min(3, len(p.wrap(d, sl["body"], p.font(54), w)))
+    box_bot = p.bottom - 120 - int(body_h) - 40
+    sh = Image.open(_screen_path(sl["screen"])).convert("RGB")
+    s = min(w / sh.width, (box_bot - y) / sh.height)
+    sh = sh.resize((max(1, int(sh.width * s)), max(1, int(sh.height * s))), Image.LANCZOS)
+    x = (p.W - sh.width) // 2
+    d.rounded_rectangle((x + 10, y + 14, x + sh.width + 14, y + sh.height + 18), 22, fill="#D9D9D9")
+    im.paste(sh, (x, y))
+    d.rounded_rectangle((x - 3, y - 3, x + sh.width + 3, y + sh.height + 3), 18, outline=p.c["accent"], width=6)
+    p.block(d, (p.pad, y + sh.height + 44), sl["body"], 54, p.c["text"], w, gap=1.45, max_lines=3)
+    p.footer(d, i + 1, total, source_line(script))
+    return im
+
+
 def draw_end(p, script, total, photo=None):
     im, d = p.new(photo)
     items = [("tag", "한 줄 정리", 44, None, 0, 50, None),
@@ -205,8 +235,11 @@ def frames(script, cfg, kind, photos=None):
     total = len(script["slides"]) + 1 + end + promo
     n_end = len(script["slides"]) + 2
     ph = list(photos or []) + [None] * total
+    if script.get("cover_image") and _screen_path(script["cover_image"]):  # 지점 실제 사진을 표지로
+        ph[0] = _screen_path(script["cover_image"])
     out = [draw_cover(p, script, total, ph[0])]
-    out += [draw_slide(p, script, i, sl, total, ph[i]) for i, sl in enumerate(script["slides"], 1)]
+    out += [draw_screen(p, script, i, sl, total) if sl.get("screen") and _screen_path(sl["screen"])
+            else draw_slide(p, script, i, sl, total, ph[i]) for i, sl in enumerate(script["slides"], 1)]
     if end:
         out.append(draw_end(p, script, total, ph[n_end - 1]))
     if promo:

@@ -62,7 +62,7 @@ def build_prompt(topic, facts, cfg, series=None):
                           "summary": "", "caption": "", "hashtags": ["#"],
                           "sources": [{"name": "", "date": "YYYY-MM-DD", "url": ""}],
                           "topic_review": {"type": "뉴스형 | 이슈성 정보형 | AI 활용형 | 영업 노하우형 | 지점 AI 사례형",
-                                           "id": "topics.md 의 id", "date": "근거 소식 발표일 YYYY-MM-DD",
+                                           "id": "topics.md 의 id", "headline": "근거 기사 제목(중복 방지 기록용)", "date": "근거 소식 발표일 YYYY-MM-DD",
                                            "reasons": ["topics.md 의 통과 사유 그대로"],
                                            "linked_news": "(이슈성 정보형만) 연결된 기사 제목 (YYYY-MM-DD)",
                                            "references": "(영업 노하우형만) [{name, date, url}] 60일 이내 자료",
