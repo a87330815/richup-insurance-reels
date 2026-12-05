@@ -99,3 +99,28 @@ class TopicGateTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HistoryTest(unittest.TestCase):
+    def setUp(self):
+        from contentagent import history
+        self.h = history
+        self.made = [history._entry("2026-12-05_GA등록취소", {
+            "title": "설계사 6천 명, 영업이 멈출 수 있습니다", "hook": "초대형 GA 등록취소 사전통지",
+            "sources": [{"name": "a", "date": "2026-12-02", "url": "https://example.com/news/1"}],
+            "topic_review": {"headline": "한국보험금융, 설계사 6000명 '등록취소' 위기"}})]
+
+    def test_same_story_other_title(self):
+        self.assertIsNotNone(self.h.match("6000명급 한국보험금융 등록취소 위기…판도 바뀌나", [], self.made, min_common=3))
+
+    def test_same_url(self):
+        self.assertIsNotNone(self.h.match("전혀 다른 제목", ["https://example.com/news/1"], self.made))
+
+    def test_different_story(self):
+        self.assertIsNone(self.h.match("1월 보험료 인상 앞두고 절판 영업", [], self.made, min_common=3))
+
+    def test_review_rejects_made(self):
+        rv = topics.review({"items": [art("한국보험금융 설계사 6000명 등록취소 위기, GA 재편", 1)]},
+                           accounts.load("richup"), NOW, made=self.made)
+        self.assertEqual(rv["passed_news"], 0)
+        self.assertTrue(any("이미 만든" in x for x in rv["news"][0]["rejects"]))
