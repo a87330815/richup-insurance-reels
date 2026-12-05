@@ -1,0 +1,6 @@
+계정 17841453286591100 / 형식 reel / 게시 / 2026-12-05_1월전절판영업
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=None → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 reel.mp4 (4.4MB) → 컨테이너 18026692562776220
+처리 완료: 18026692562776220
+게시 완료: {"media_id": "18132853202482260", "permalink": "https://www.instagram.com/reel/DgjF1I1A5tz/", "format": "reel", "published_at_kst": "2026-12-05 10:24"}
