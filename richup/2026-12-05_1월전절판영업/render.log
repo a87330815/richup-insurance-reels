@@ -1,0 +1,30 @@
+[확인] slide2.head: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slide2.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] caption: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] hashtags: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'calendar december deadline' → OK unsplash / Unsplash / Maddi Bazzocco
+  [사진] 02 'hospital corridor' → OK unsplash / Unsplash / Miguel Ausejo
+  [사진] 03 'calculator documents' → OK unsplash / Unsplash / Kelly Sikkema
+  [사진] 04 'phone call pressure' → OK unsplash / Unsplash / Alexander Andrews
+  [사진] 05 'signing contract careful' → OK unsplash / Unsplash / Leon Seibert
+  [사진] 06 '서두른 계약은 해지로 돌아온다' → OK naver / Naver 이미지 검색 / 계약, 해지하시죠
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 6.7초  '이번 달이 마지막' 멘트, 괜찮을까요?. 1월 보험료…
+  [TTS elevenlabs] 2/6 9.6초  1월 무엇이 바뀌나. 심뇌혈관, 1~5종 수술비 등 주…
+  [TTS elevenlabs] 3/6 10.0초  수수료 상한도 1월부터. 같은 1월부터 계약체결비용을 …
+  [TTS elevenlabs] 4/6 8.0초  현장은 서두르는 영업. 이달이 가입 적기라며 재촉하는 …
+  [TTS elevenlabs] 5/6 8.5초  남는 건 유지율입니다. 급하게 받은 계약은 해지와 민원…
+  [TTS elevenlabs] 6/6 7.4초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 50초
+만든 파일:
+  contentagent/out/richup/2026-12-05_1월전절판영업/cards/01.png
+  contentagent/out/richup/2026-12-05_1월전절판영업/cards/02.png
+  contentagent/out/richup/2026-12-05_1월전절판영업/cards/03.png
+  contentagent/out/richup/2026-12-05_1월전절판영업/cards/04.png
+  contentagent/out/richup/2026-12-05_1월전절판영업/cards/05.png
+  contentagent/out/richup/2026-12-05_1월전절판영업/cards/06.png
+  contentagent/out/richup/2026-12-05_1월전절판영업/reel.mp4
+  contentagent/out/richup/2026-12-05_1월전절판영업/caption.txt
