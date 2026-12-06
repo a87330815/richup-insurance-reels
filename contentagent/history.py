@@ -23,6 +23,8 @@ def _tok(text):
     from .topics import _ptokens
     out = set()
     for t in _ptokens(text):
+        if re.search(r"(니다|세요|까요|부터|에서|으로)$", t):  # 서술어·조사 붙은 낱말은 사안 구분에 안 씀
+            continue
         m = re.match(r"^(\d[\d,.]*[가-힣%]?)", t)
         out.add(m.group(1) if m else t)
     return out
