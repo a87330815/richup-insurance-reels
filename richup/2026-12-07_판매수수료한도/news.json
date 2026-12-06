@@ -1,5 +1,5 @@
 {
- "made": "2026-12-06T23:23:51.739440+00:00",
+ "made": "2026-12-06T23:26:34.220083+00:00",
  "days": 21,
  "log": [
   "[뉴스] 'GA 설계사' → 30건 (hub)",
@@ -102,14 +102,6 @@
   {
    "date": "2026-12-07 00:02",
    "query": "GA 설계사",
-   "title": "GA협회 판전사 드라이브…금융당국 1200%룰·분급제 우선 [금융당국 GA 정...",
-   "desc": "GA는 전속 설계사 시장을 넘어 보험 시장 절반 이상을 차지할 정도로 성장했다. 금융당국은 GA의 내부 통제와 소비자 보호 체계가 미흡하다고 판단해 1200%룰, 내부통제 실태 평가, 설계사 스카우트 정착지원금 운영... ",
-   "url": "https://www.fntimes.com/html/view.php?ud=20261204235106819dd55077bc2_18",
-   "naver": "https://www.fntimes.com/html/view.php?ud=20261204235106819dd55077bc2_18"
-  },
-  {
-   "date": "2026-12-07 00:02",
-   "query": "GA 설계사",
    "title": "제도 정착하기 전 또 규제… GA 업계 \"시장 혼란 가중\"",
    "desc": "올해 7월 GA 소속 설계사에게 1200%룰(Rule)이 확대 적용된 데 이어 2027년 1월부터 판매수수료 분급제가 시행될 예정이다. 여기에 금융당국이 판매수수료 지급한도 설정과 공시규제 강화까지 추진하면서 GA의 경영환경과... ",
    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94154",
@@ -117,11 +109,11 @@
   },
   {
    "date": "2026-12-07 00:02",
-   "query": "법인보험대리점",
-   "title": "일본보험업계, 고객 중심으로 사업모델 전환 과제",
-   "desc": "최근 제도 개편의 배경으로 보험금 부당청구와 보험료 담합 행위를 꼽으며 보험사의 법인보험대리점(GA) 관리·감독 기능 미흡과 정책성 보유주식, 편의 제공 등으로 인한 경쟁 질서 왜곡을 주요 문제로 지적했다. 그는... ",
-   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94131",
-   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94131"
+   "query": "GA 설계사",
+   "title": "GA협회 판전사 드라이브…금융당국 1200%룰·분급제 우선 [금융당국 GA 정...",
+   "desc": "GA는 전속 설계사 시장을 넘어 보험 시장 절반 이상을 차지할 정도로 성장했다. 금융당국은 GA의 내부 통제와 소비자 보호 체계가 미흡하다고 판단해 1200%룰, 내부통제 실태 평가, 설계사 스카우트 정착지원금 운영... ",
+   "url": "https://www.fntimes.com/html/view.php?ud=20261204235106819dd55077bc2_18",
+   "naver": "https://www.fntimes.com/html/view.php?ud=20261204235106819dd55077bc2_18"
   },
   {
    "date": "2026-12-07 00:02",
@@ -130,6 +122,14 @@
    "desc": "원수보험사에서 오랫동안 영업조직을 관리하다가, 퇴직 후 법인보험대리점(GA) 관리자로 옮기는 경우가 대표적이다. 원수사에서는 일원화된 영업정책과 교육·지원체계를 바탕으로 조직을 운영한다. 반면 GA는 여러... ",
    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94134",
    "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94134"
+  },
+  {
+   "date": "2026-12-07 00:02",
+   "query": "법인보험대리점",
+   "title": "일본보험업계, 고객 중심으로 사업모델 전환 과제",
+   "desc": "최근 제도 개편의 배경으로 보험금 부당청구와 보험료 담합 행위를 꼽으며 보험사의 법인보험대리점(GA) 관리·감독 기능 미흡과 정책성 보유주식, 편의 제공 등으로 인한 경쟁 질서 왜곡을 주요 문제로 지적했다. 그는... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94131",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94131"
   },
   {
    "date": "2026-12-07 00:02",
@@ -2150,18 +2150,18 @@
   {
    "date": "2026-11-26 16:00",
    "query": "보험업감독규정 개정",
-   "title": "보험사가 비용 높여도 판매수수료 못 늘린다…내년 1월부터 상한 강화",
-   "desc": "금융위는 행정지도를 우선 시행하면서 보험업감독규정 개정도 추진한다. 보험사가 상품 기초서류에 명시한 지급 기준을 수익성 분석과 실제 수수료 지급 과정에서도 지키는지 점검하고, 한도를 우회하는 지급 행위에도... ",
-   "url": "https://www.thepublic.kr/news/articleView.html?idxno=328624",
-   "naver": "https://www.thepublic.kr/news/articleView.html?idxno=328624"
-  },
-  {
-   "date": "2026-11-26 16:00",
-   "query": "보험업감독규정 개정",
    "title": "보험 판매수수료 한도·공시 규제 강화…소비자 보험료 부담 낮춘다",
    "desc": "당국은 24일 보험업계 간담회에서 이 같은 점검 결과를 공유하고 행정지도 시행과 함께 보험업감독규정 개정을 병행 추진하기로 했다. 사업비 집행 규제는 내년 1월 1일, 사업비 공시 확대는 준비기간을 고려해 2월 1일... ",
    "url": "https://www.globalepic.co.kr/view.php?ud=2026112615554436577cc35ccc5c_29",
    "naver": "https://www.globalepic.co.kr/view.php?ud=2026112615554436577cc35ccc5c_29"
+  },
+  {
+   "date": "2026-11-26 16:00",
+   "query": "보험업감독규정 개정",
+   "title": "보험사가 비용 높여도 판매수수료 못 늘린다…내년 1월부터 상한 강화",
+   "desc": "금융위는 행정지도를 우선 시행하면서 보험업감독규정 개정도 추진한다. 보험사가 상품 기초서류에 명시한 지급 기준을 수익성 분석과 실제 수수료 지급 과정에서도 지키는지 점검하고, 한도를 우회하는 지급 행위에도... ",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=328624",
+   "naver": "https://www.thepublic.kr/news/articleView.html?idxno=328624"
   },
   {
    "date": "2026-11-26 15:50",

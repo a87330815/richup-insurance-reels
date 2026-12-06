@@ -1,5 +1,5 @@
 {
- "made": "2026-12-07T08:23:51.803586+09:00",
+ "made": "2026-12-07T08:26:34.283151+09:00",
  "criteria": {
   "required": true,
   "max_age_days": 14,
@@ -2077,30 +2077,6 @@
   },
   {
    "type": "뉴스형",
-   "headline": "일본보험업계, 고객 중심으로 사업모델 전환 과제",
-   "first_date": "2026-12-07",
-   "latest_date": "2026-12-07",
-   "articles": 1,
-   "categories": [],
-   "score": 3,
-   "passed": false,
-   "reasons": [
-    "최신성 +3: 최근 보도 2026-12-07 (0일 전)"
-   ],
-   "rejects": [
-    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
-    "설계사가 '내 얘기'로 느낄 연결고리 없음"
-   ],
-   "urls": [
-    "https://www.insnews.co.kr/news/articleView.html?idxno=94131"
-   ],
-   "titles": [
-    "일본보험업계, 고객 중심으로 사업모델 전환 과제"
-   ],
-   "id": "N74"
-  },
-  {
-   "type": "뉴스형",
    "headline": "[이종범의 60+Life story] 중년기 재취업, 새 직장 적응이 어려운 이유",
    "first_date": "2026-12-07",
    "latest_date": "2026-12-07",
@@ -2121,6 +2097,30 @@
    ],
    "titles": [
     "[이종범의 60+Life story] 중년기 재취업, 새 직장 적응이 어려운 이유"
+   ],
+   "id": "N74"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "일본보험업계, 고객 중심으로 사업모델 전환 과제",
+   "first_date": "2026-12-07",
+   "latest_date": "2026-12-07",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-07 (0일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.insnews.co.kr/news/articleView.html?idxno=94131"
+   ],
+   "titles": [
+    "일본보험업계, 고객 중심으로 사업모델 전환 과제"
    ],
    "id": "N75"
   },

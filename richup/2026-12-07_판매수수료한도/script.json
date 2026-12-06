@@ -8,14 +8,14 @@
   {
    "head": "금융위 행정지도 발표",
    "body": "금융위원회가 11월 26일, 보험 판매수수료에 지급 한도를 두는 행정지도를 발표했습니다. 내년 1월 1일 체결 계약부터 적용됩니다.",
-   "photo": "government document stamp",
-   "photo_kr": "공문서 도장"
+   "photo": "modern government building exterior",
+   "photo_kr": "-"
   },
   {
    "head": "한도는 두 금액 중 낮은 쪽",
    "body": "선지급수수료와 유지관리수수료 각각을 계약체결비용과 표준해약공제액 가운데 낮은 금액 안에서만 줄 수 있습니다. 종신보험은 공제액의 1.4배까지 특례가 있습니다.",
-   "photo": "scale balance coins",
-   "photo_kr": "저울 동전"
+   "photo": "brass balance scale",
+   "photo_kr": "-"
   },
   {
    "head": "넘친 부분은 못 씁니다",
@@ -32,8 +32,8 @@
   {
    "head": "현장에서 볼 것",
    "body": "협회 측은 설계사 소득이 8에서 10퍼센트가량 더 줄 수 있다고 봅니다. 수수료보다 보험료와 보장으로 상품을 고르는 흐름이 커질 수 있습니다.",
-   "photo": "notebook planning pen",
-   "photo_kr": "노트 계획 펜"
+   "photo": "empty notebook pen desk",
+   "photo_kr": "-"
   }
  ],
  "summary": "1월부터 수수료는 두 금액 중 낮은 쪽까지",
@@ -50,9 +50,21 @@
   "#리치업지점"
  ],
  "sources": [
-  {"name": "뉴시스 '수수료 분급 앞두고 또 규제…GA업계, 비대위 구성해 반발'", "date": "2026-12-03", "url": "https://www.newsis.com/view/NISX20261203_0003894110"},
-  {"name": "한스경제 '분급제 한달 앞 룰 변경…GA업계, 비대위 띄워 추가규제 저지'", "date": "2026-12-04", "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890446"},
-  {"name": "뉴스투데이 '보험 판매수수료 한도에 해약공제액 잣대'", "date": "2026-11-30", "url": "https://www.news2day.co.kr/article/20261127500348"}
+  {
+   "name": "뉴시스 '수수료 분급 앞두고 또 규제…GA업계, 비대위 구성해 반발'",
+   "date": "2026-12-03",
+   "url": "https://www.newsis.com/view/NISX20261203_0003894110"
+  },
+  {
+   "name": "한스경제 '분급제 한달 앞 룰 변경…GA업계, 비대위 띄워 추가규제 저지'",
+   "date": "2026-12-04",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890446"
+  },
+  {
+   "name": "뉴스투데이 '보험 판매수수료 한도에 해약공제액 잣대'",
+   "date": "2026-11-30",
+   "url": "https://www.news2day.co.kr/article/20261127500348"
+  }
  ],
  "topic_review": {
   "type": "뉴스형",
