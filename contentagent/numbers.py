@@ -21,6 +21,8 @@ def _comma_plain(s):
         d, after = m.group(1), s[m.end():m.end() + 1]
         if d.startswith("0") or after in ("년", "-", "/") or (after == "." and len(d) == 4):
             return d
+        if len(d) == 4 and 1900 <= int(d) <= 2100 and after not in "명건원만억개곳배%":
+            return d  # 연도(2026 GA 경영전략)
         return f"{int(d):,}"
     return _NUM.sub(rep, s)
 

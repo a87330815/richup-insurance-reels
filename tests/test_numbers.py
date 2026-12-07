@@ -6,7 +6,8 @@ class NumberRuleTest(unittest.TestCase):
     def test_comma(self):
         self.assertEqual(comma("1억7660만원, 6억6040만원"), "1억 7,660만원, 6억 6,040만원")
         self.assertEqual(comma("설계사 6000명"), "설계사 6,000명")
-        for keep in ("2026년 12월", "1200%룰", "2026.12.02", "010-1234-5678", "#설계사2026",
+        self.assertEqual(comma("2000명, 1500건"), "2,000명, 1,500건")
+        for keep in ("2026년 12월", "[2026 GA 경영전략]", "1200%룰", "2026.12.02", "010-1234-5678", "#설계사2026",
                      "https://n.news.naver.com/article/0012345678"):
             self.assertEqual(comma(keep), keep)
 
