@@ -1,0 +1,6 @@
+계정 17841453286591100 / 형식 reel / 게시 / 2026-12-05_명의모집과태료5천
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=None → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 reel.mp4 (5.4MB) → 컨테이너 18027166871776220
+처리 완료: 18027166871776220
+게시 완료: {"media_id": "18000856314021377", "permalink": "https://www.instagram.com/reel/DgoT-Yhyc2_/", "format": "reel", "published_at_kst": "2026-12-07 11:04"}
