@@ -37,7 +37,7 @@ DEFAULTS = {
     "ai_min_score": 5,       # AI 활용형은 화제성 기사 수가 적어 통과 점수를 1 낮춤
     "knowhow_max_age_days": 60,  # 영업 노하우 참고 자료는 60일(2개월) 이내 (지점장 2026-12-04)
 }
-TYPES = ("뉴스형", "이슈성 정보형", "AI 활용형", "영업 노하우형", "지점 AI 사례형")
+TYPES = ("뉴스형", "이슈성 정보형", "AI 활용형", "영업 노하우형", "지점 AI 사례형", "지점 리쿠르팅형")
 
 # 설계사 실무가 바뀌는 소식 — (이름, 가중치, 정규식)
 IMPACT = [
@@ -312,6 +312,19 @@ def gate(script, cfg, now=None):
         if tr.get("practice") not in names:
             out.append(("block", "topic_review.practice",
                         "지점이 실제로 하고 있는 AI 업무(계정 파일 branch_ai_practices 의 name)만 소재로 씁니다."))
+        return out
+
+    if typ == "지점 리쿠르팅형":
+        # 지점장이 지시한 모집 릴스. 지원 항목은 계정 promo.support(지점장 확정)만, 회사 관련 사실은 공개 자료(이름·날짜·주소)로만.
+        allowed = set((cfg.get("promo") or {}).get("support", []))
+        bad = [x for x in tr.get("support", []) if x not in allowed]
+        if not tr.get("support"):
+            out.append(("block", "topic_review.support", "합류 후 지원 항목(promo.support 중에서)을 적으십시오."))
+        if bad:
+            out.append(("block", "topic_review.support", f"지점장이 확정하지 않은 지원 항목: {', '.join(bad)}"))
+        for r in tr.get("references") or []:
+            if not (_date(r.get("date", "")) and r.get("url")):
+                out.append(("block", "topic_review.references", f"'{r.get('name', '')}' — 회사 관련 사실은 날짜·주소가 있는 공개 자료로만"))
         return out
 
     if typ == "영업 노하우형":

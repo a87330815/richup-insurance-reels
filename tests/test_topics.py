@@ -136,3 +136,14 @@ class RemakeTest(unittest.TestCase):
         self.assertTrue(history.check_script(sc, made))  # 사유 없으면 막음
         sc["topic_review"]["remake_reason"] = "지점장 다시 만들기 지시"
         self.assertEqual(history.check_script(sc, made), [])
+
+
+class RecruitGateTest(unittest.TestCase):
+    def test_recruit_support_must_be_confirmed(self):
+        from contentagent import topics
+        cfg = {"promo": {"support": ["선배 현장 동행", "멘토 배정"]}}
+        ok = {"topic_review": {"type": "지점 리쿠르팅형", "reasons": ["지점장 지시"], "support": ["멘토 배정"],
+                               "references": [{"name": "기사", "date": "2026-04-20", "url": "https://x.kr/1"}]}}
+        self.assertEqual(topics.gate(ok, cfg), [])
+        bad = {"topic_review": {"type": "지점 리쿠르팅형", "reasons": ["x"], "support": ["정착지원금 지급"]}}
+        self.assertTrue(any(l == "block" for l, _, _ in topics.gate(bad, cfg)))
