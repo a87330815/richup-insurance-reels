@@ -89,7 +89,7 @@ def entries(account, ref=REF, local=True, extra_dirs=None):
 
 GENERIC = set("고객 기존 내용 청구 위반 확정 지급 이후 1월 1일 1월부터 4년 법률 보험계약 보험금 체계 현장 설계사에게 "
               "설계사들 이번 올해 내년 연말 연초 나눠 첫해 소속 대표 회사 업계 GA업계 보험업계 금융당국 당국 위기 "
-              "2026 2025 2026년 AI 피해 영향 우려 강화 확대 축소 방안 논의 결정 발표 공개 보도 기준 시행령 개정안 보험업법".split())
+              "2026 2025 2026년 AI 피해 영향 우려 강화 확대 축소 방안 논의 결정 발표 공개 보도 기준 시행령 개정안 보험업법 이제 지금 리치업지점 굿리치 리치업 김해1호지점 실제".split())
 
 
 def match(text, urls, made, exclude=None, min_common=MIN_COMMON):
@@ -114,6 +114,13 @@ def check_script(script, made, folder=None):
     """대본이 이미 만든 소재와 같은 사안이면 block. [(level, where, msg)]"""
     tr = script.get("topic_review") or {}
     text = " ".join([script.get("title", ""), script.get("hook", ""), tr.get("headline", ""), tr.get("linked_news", "")])
+    # 지점장이 특정 편을 '다시 만들라'고 지시한 경우만: topic_review.remake_of = 그 결과폴더, remake_reason = 지시 내용
+    redo = tr.get("remake_of")
+    if redo:
+        if not tr.get("remake_reason"):
+            return [("block", "topic_review", "remake_of 를 쓰려면 remake_reason(지점장 지시 내용)을 적으십시오.")]
+        redo = [redo] if isinstance(redo, str) else list(redo)
+        made = [e for e in made if e.get("folder") not in redo]
     m = match(text, [s.get("url") for s in script.get("sources", [])], made, exclude=folder, min_common=3)
     if m:
         e, why = m

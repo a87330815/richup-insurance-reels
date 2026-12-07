@@ -124,3 +124,15 @@ class HistoryTest(unittest.TestCase):
                            accounts.load("richup"), NOW, made=self.made)
         self.assertEqual(rv["passed_news"], 0)
         self.assertTrue(any("이미 만든" in x for x in rv["news"][0]["rejects"]))
+
+
+class RemakeTest(unittest.TestCase):
+    def test_remake_of_skips_only_named_folder(self):
+        from contentagent import history
+        made = [{"folder": "old", "title": "상담 DB 자동 배정", "tokens": history._tok("상담 DB 자동 배정 응답 실제"), "urls": [], "published": ""}]
+        sc = {"title": "상담 DB 자동 배정", "hook": "응답 실제", "sources": [], "topic_review": {"headline": "상담 DB 자동 배정 응답 실제"}}
+        self.assertTrue(history.check_script(sc, made))
+        sc["topic_review"]["remake_of"] = "old"
+        self.assertTrue(history.check_script(sc, made))  # 사유 없으면 막음
+        sc["topic_review"]["remake_reason"] = "지점장 다시 만들기 지시"
+        self.assertEqual(history.check_script(sc, made), [])
