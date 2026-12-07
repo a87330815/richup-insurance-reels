@@ -1,0 +1,29 @@
+[확인] slide5.body: '상품명' — 특정 상품·보험료 예시 — 상품 광고로 분류되면 협회 심의필 필요
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'smartphone video recording' → OK unsplash / Unsplash / charlesdeluvio
+  [사진] 02 'gavel wooden desk' → OK unsplash / Unsplash / Wesley Tingey
+  [사진] 03 'checklist clipboard pen' → OK unsplash / Unsplash / Eco Warrior Princess
+  [사진] 04 'empty office chair' → OK unsplash / Unsplash / EFFYDESK
+  [사진] 05 'laptop camera microphone' → OK unsplash / Unsplash / giuse
+  [사진] 06 'notebook checklist desk' → OK unsplash / Unsplash / Justin Morgan
+  [사진] 07 'office window morning' → OK unsplash / Unsplash / Dheeraj M
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/7 7.5초  보험 유튜브, 첫 제재 나왔습니다. 정보 영상이라도 상…
+  [TTS elevenlabs] 2/7 12.0초  금소법 첫 보험광고 제재. 금융위원회가 11월 30일 …
+  [TTS elevenlabs] 3/7 9.8초  무엇이 문제였나. 상품설명서와 약관을 읽어보라는 안내가…
+  [TTS elevenlabs] 4/7 9.6초  설계사 본인도 처분. 소속 설계사에게는 과태료나 업무정…
+  [TTS elevenlabs] 5/7 11.2초  상담 연결이면 광고. 정보 영상처럼 보여도 상담 연락처…
+  [TTS elevenlabs] 6/7 10.5초  올리기 전 확인할 것. 준법감시인 사전심의, 필요하면 …
+  [TTS elevenlabs] 7/7 7.3초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 7/7장 (출처 photos/credits.json)
+음성: elevenlabs, 총 68초
+만든 파일:
+  contentagent/out/richup/2026-12-08_유튜브보험광고제재/cards/01.png
+  contentagent/out/richup/2026-12-08_유튜브보험광고제재/cards/02.png
+  contentagent/out/richup/2026-12-08_유튜브보험광고제재/cards/03.png
+  contentagent/out/richup/2026-12-08_유튜브보험광고제재/cards/04.png
+  contentagent/out/richup/2026-12-08_유튜브보험광고제재/cards/05.png
+  contentagent/out/richup/2026-12-08_유튜브보험광고제재/cards/06.png
+  contentagent/out/richup/2026-12-08_유튜브보험광고제재/cards/07.png
+  contentagent/out/richup/2026-12-08_유튜브보험광고제재/reel.mp4
+  contentagent/out/richup/2026-12-08_유튜브보험광고제재/caption.txt
