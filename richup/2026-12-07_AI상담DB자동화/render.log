@@ -1,0 +1,38 @@
+[확인] title: '보장점검' — 소비자 대상 문구 — 이 계정은 설계사 대상입니다
+[확인] slide1.body: '보장점검' — 소비자 대상 문구 — 이 계정은 설계사 대상입니다
+[확인] caption: '보장점검' — 소비자 대상 문구 — 이 계정은 설계사 대상입니다
+[확인] hashtags: '보장점검' — 소비자 대상 문구 — 이 계정은 설계사 대상입니다
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'smartphone online form hand' → OK unsplash / Unsplash / Darya Ezerskaya
+  [사진] unsplash '-' 결과 없음
+  [사진] openverse '-' 결과 없음
+  [사진] 02 '-' → OK unsplash / Unsplash / ŞULE MAKAROĞLU
+  [사진] unsplash '-' 결과 없음
+  [사진] openverse '-' 결과 없음
+  [사진] 03 '-' → OK unsplash / Unsplash / Gary Ellis
+  [사진] unsplash '-' 결과 없음
+  [사진] openverse '-' 결과 없음
+  [사진] 04 '-' → OK unsplash / Unsplash / Olena Bohovyk
+  [사진] unsplash '-' 결과 없음
+  [사진] openverse '-' 결과 없음
+  [사진] 05 '-' → OK unsplash / Unsplash / PHC Software
+  [사진] 06 '받아 적는 시간 대신 상담 준비' → OK naver / Naver 이미지 검색 / 새학기, 첫 상담 새학기, 첫 상담 
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 6.8초  보장점검 고객 정보, 이제 받아 적지 않습니다. 리치업…
+  [TTS elevenlabs] 2/6 7.7초  링크 하나 보내면 끝. 고객에게 설문 링크를 보내면 휴…
+  [TTS elevenlabs] 3/6 6.0초  상담 정보는 고객이 직접. 월 보험료, 관심 분야, 통…
+  [TTS elevenlabs] 4/6 7.4초  응답은 바로 상담 DB로. 답이 들어오면 시트에 한 줄…
+  [TTS elevenlabs] 5/6 7.9초  전화 걸기 전에 이미 압니다. 언제 걸지, 보험료는 얼…
+  [TTS elevenlabs] 6/6 7.2초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 43초
+만든 파일:
+  contentagent/out/richup/2026-12-07_AI상담DB자동화/cards/01.png
+  contentagent/out/richup/2026-12-07_AI상담DB자동화/cards/02.png
+  contentagent/out/richup/2026-12-07_AI상담DB자동화/cards/03.png
+  contentagent/out/richup/2026-12-07_AI상담DB자동화/cards/04.png
+  contentagent/out/richup/2026-12-07_AI상담DB자동화/cards/05.png
+  contentagent/out/richup/2026-12-07_AI상담DB자동화/cards/06.png
+  contentagent/out/richup/2026-12-07_AI상담DB자동화/reel.mp4
+  contentagent/out/richup/2026-12-07_AI상담DB자동화/caption.txt
