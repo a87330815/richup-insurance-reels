@@ -2,5 +2,36 @@
 [확인] slide3.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
 [확인] caption: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
 [확인] slides: 본문 카드 4장 — 5~7장 권장
-[수정필요] topic_review: 이미 만든 소재와 같은 사안 — 2026-12-07_AI상담DB자동화 '보장점검 고객 정보, 이제 받아 적지 않습니다'(겹치는 낱말 과정, 그대, 수집, 자동). 다른 소재를 고르십시오.
-[수정필요] 항목을 고친 뒤 다시 실행하십시오. 렌더링하지 않았습니다.
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'newspaper stack morning desk' → OK unsplash / Unsplash / Mr Cup / Fabien Barral
+  [사진] unsplash '-' 결과 없음
+  [사진] openverse '-' 결과 없음
+  [사진] 02 '-' → OK unsplash / Unsplash / ŞULE MAKAROĞLU
+  [사진] unsplash '-' 결과 없음
+  [사진] openverse '-' 결과 없음
+  [사진] 03 '-' → OK unsplash / Unsplash / Gary Ellis
+  [사진] unsplash '-' 결과 없음
+  [사진] openverse '-' 결과 없음
+  [사진] 04 '-' → OK unsplash / Unsplash / Olena Bohovyk
+  [사진] unsplash '-' 결과 없음
+  [사진] openverse '-' 결과 없음
+  [사진] 05 '-' → OK unsplash / Unsplash / PHC Software
+  [사진] 06 '중요한 규정 변경을 놓치지 않게' → OK naver / Naver 이미지 검색 / 예방규정(제정, 변경)제출서 > 별표·서식 | 법제처 국가법령정보센터
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 9.3초  업계 뉴스 이백구십육 건, AI가 스물일곱 개만 골랐습…
+  [TTS elevenlabs] 2/6 7.5초  이백구십육 건을 모아 백팔십이 개로. 네이버 뉴스에서 …
+  [TTS elevenlabs] 3/6 8.3초  설계사와 무관하면 탈락. 인사, 주가 기사, 보험과 무…
+  [TTS elevenlabs] 4/6 9.7초  남은 건 점수로 줄 세우기. 최신성, 수수료, 제재, …
+  [TTS elevenlabs] 5/6 7.3초  통과한 소식만 릴스로. 이렇게 고른 소식으로 이 계정 …
+  [TTS elevenlabs] 6/6 7.4초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 49초
+만든 파일:
+  contentagent/out/richup/2026-12-07_AI뉴스검수/cards/01.png
+  contentagent/out/richup/2026-12-07_AI뉴스검수/cards/02.png
+  contentagent/out/richup/2026-12-07_AI뉴스검수/cards/03.png
+  contentagent/out/richup/2026-12-07_AI뉴스검수/cards/04.png
+  contentagent/out/richup/2026-12-07_AI뉴스검수/cards/05.png
+  contentagent/out/richup/2026-12-07_AI뉴스검수/cards/06.png
+  contentagent/out/richup/2026-12-07_AI뉴스검수/reel.mp4
+  contentagent/out/richup/2026-12-07_AI뉴스검수/caption.txt
