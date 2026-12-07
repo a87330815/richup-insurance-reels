@@ -21,7 +21,8 @@ def narration(script, cfg):
         lines.append(f"{script.get('summary', script['title'])}. {cfg['cta']}")
     if (cfg.get("promo") or {}).get("narration"):
         lines.append(cfg["promo"]["narration"])
-    return [ln.replace("…", ".").replace("·", ", ") for ln in lines]
+    from .numbers import speech  # 숫자는 한글 읽기로(1억 7,660만원 → 일억 칠천육백육십만 원)
+    return [speech(ln.replace("…", ".").replace("·", ", ")) for ln in lines]
 
 
 def _vcfg(cfg):

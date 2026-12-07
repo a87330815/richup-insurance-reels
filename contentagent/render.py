@@ -311,6 +311,8 @@ def render(script, cfg, outdir, reel=True, photos=False, voice=False, require_vo
             raise SystemExit(f"음성을 만들지 못했습니다: {engine}")
         else:
             notes.append(f"음성 없음(무음 릴스): {engine}")
+    from .numbers import display_script, comma
+    script = display_script(script)  # 화면·캡션 숫자는 천 단위 쉼표(지점장 지시 2026-12-07)
     for n, im in enumerate(frames(script, cfg, "card", ph), 1):
         f = outdir / "cards" / f"{n:02d}.png"; im.save(f); made.append(f)
     if reel:
@@ -320,7 +322,7 @@ def render(script, cfg, outdir, reel=True, photos=False, voice=False, require_vo
             f = outdir / "reel_frames" / f"{n:02d}.png"; im.save(f); rf.append(f)
         mp4 = make_reel(rf, outdir / "reel.mp4", cfg["reel_seconds_per_slide"], clips)
         if mp4: made.append(mp4)
-    (outdir / "caption.txt").write_text(caption_text(script, cfg), encoding="utf-8")
+    (outdir / "caption.txt").write_text(comma(caption_text(script, cfg)), encoding="utf-8")
     made.append(outdir / "caption.txt")
     for n in notes:
         print(n)

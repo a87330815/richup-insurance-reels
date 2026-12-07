@@ -42,6 +42,11 @@ WebSearch 는 `sources_priority` 순서로 사실 확인에 씁니다. 언론 �
 `python3 -m contentagent --account $ACCOUNT prompt "주제" <facts.txt>` 가 출력하는 지시문(계정 규칙 포함)과 JSON 형식 그대로,
 **직접** 같은 폴더에 `script.json` 을 씁니다(API 호출 없음). 예: `agents/content/examples/richup/script.json`
 
+## 4-1. 숫자 표기 (지점장 지시 2026-12-07, 엔진이 자동 처리)
+- 화면 글자·캡션: 천 단위 쉼표(1억 7,660만원, 6,000명). 연도·날짜·URL·1200%룰은 그대로.
+- 음성: 숫자를 한글 읽기로 바꿔 TTS 에 넘김(일억 칠천육백육십만 원, 열네 명). contentagent/numbers.py.
+- 대본에는 숫자를 평소대로 쓰면 됩니다. 음성 미리듣기에서 어색하게 읽히는 숫자가 있으면 numbers.py 규칙을 고칩니다.
+
 ## 5. 검수·제작
 `python3 -m contentagent --account $ACCOUNT render <폴더>/script.json`
 - `[수정필요]` 가 나오면 고쳐서 다시 실행합니다. 세 번 고쳐도 안 되면 주제를 바꿉니다.
