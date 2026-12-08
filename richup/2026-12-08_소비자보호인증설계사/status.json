@@ -1,8 +1,9 @@
 {
  "ok": true,
- "run_id": "48003001085",
+ "run_id": "48003494786",
  "notes": [
-  "배경 사진 7/7장 (출처 photos/credits.json)",
-  "음성: elevenlabs, 총 66초"
+  "[확인] slides: 본문 카드 4장 — 5~7장 권장",
+  "배경 사진 6/6장 (출처 photos/credits.json)",
+  "음성: elevenlabs, 총 47초"
  ]
 }
