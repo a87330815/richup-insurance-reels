@@ -147,3 +147,49 @@ class RecruitGateTest(unittest.TestCase):
         self.assertEqual(topics.gate(ok, cfg), [])
         bad = {"topic_review": {"type": "지점 리쿠르팅형", "reasons": ["x"], "support": ["정착지원금 지급"]}}
         self.assertTrue(any(l == "block" for l, _, _ in topics.gate(bad, cfg)))
+
+
+class FollowUpDupTest(unittest.TestCase):
+    """12/8 지점장 지적: 12/4 '보험광고 첫 제재'와 12/8 '유튜브 보험광고 제재'가 같은 금융위 11/30 발표인데 통과됐음."""
+
+    def setUp(self):
+        from contentagent import history
+        self.h = history
+        self.made = [history._entry("2026-12-04_보험광고첫제재", {
+            "title": "이거 모르고 유튜브 올리면 과태료", "hook": "설계사도 과태료 대상",
+            "slides": [{"head": "금소법 첫 보험광고 제재", "body": "금융위원회·금융감독원이 11월 30일 유튜브 업무광고 위반 대리점·설계사·유튜버를 제재했습니다."}],
+            "caption": "금융소비자보호법 시행 이후 처음으로 보험 업무광고 제재가 나왔습니다 (금융위·금감원 11월 30일 발표).",
+            "sources": [{"name": "토요경제", "date": "2026-11-30", "url": "https://example.com/a/1"}]})]
+        self.cfg = accounts.load("richup")
+
+    def test_follow_up_report_same_event(self):
+        m = self.h.match("유튜브 보험 영업광고도 금소법 적용… 소비자보호 책임 확인", ["https://other.example/x"], self.made,
+                         min_common=3, dates={"2026-11-30", "2026-12-07"})
+        self.assertIsNotNone(m)
+
+    def test_script_follow_up_blocked(self):
+        sc = {"title": "보험 유튜브, 첫 제재 나왔습니다", "hook": "정보 영상이라도 상담 연락처를 걸면 광고입니다",
+              "slides": [{"head": "금소법 첫 보험광고 제재", "body": "금융위원회가 11월 30일 유튜브 보험 광고를 한 GA를 제재했습니다."}],
+              "sources": [{"name": "한국보험신문", "date": "2026-12-07", "url": "https://other.example/y"}],
+              "topic_review": {"headline": "유튜브 보험 영업광고도 금소법 적용"}}
+        self.assertTrue(self.h.check_script(sc, self.made, cfg=self.cfg))
+
+    def test_issue_family(self):
+        fams = self.h.families(self.cfg)
+        from datetime import date
+        self.assertIsNotNone(self.h.match("온라인 보험 영업 경고등···GA 내부통제 시험대", [], self.made, min_common=3,
+                                          fams=fams, fam_text="온라인 보험 영업 경고등 유튜브 보험 업무광고 규정 위반",
+                                          today=date(2026, 12, 8)))
+        # 묶음 기간(cooldown_days)이 지나면 다시 다룰 수 있음
+        self.assertIsNone(self.h.match("온라인 보험 영업 경고등···GA 내부통제 시험대", [], self.made, min_common=3,
+                                       fams=fams, fam_text="온라인 보험 영업 경고등 유튜브 보험 업무광고 규정 위반",
+                                       today=date(2027, 2, 1)))
+
+    def test_unrelated_passes(self):
+        self.assertIsNone(self.h.match("보험GA협회·손해사정사회, 소비자보호인증설계사 1기 70명 확정", [], self.made,
+                                       min_common=3, dates={"2026-12-02"}, fams=self.h.families(self.cfg)))
+
+    def test_dates_parse(self):
+        from datetime import date
+        self.assertEqual(self.h._dates("금융위 11월 30일 발표, 보도 12-07, 2026.12.01", date(2026, 12, 8)),
+                         {"2026-11-30", "2026-12-07", "2026-12-01"})

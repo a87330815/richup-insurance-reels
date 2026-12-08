@@ -6,6 +6,7 @@
   python -m contentagent --account richup topics <news.json> [--out 폴더] [--date YYYY-MM-DD]
                                                                   주제 검수: 후보 점수화·탈락 사유 → topics.md (통과 0건이면 종료코드 2)
   python -m contentagent --account richup made [--out 파일]          이미 만든 소재 기록(중복 방지용)
+  python -m contentagent --account richup dups [--out 폴더]          만든 소재끼리 중복 묶음 점검(_dups.md)
   python -m contentagent --account richup prompt "<주제>" facts.txt   대본 지시문 출력 (API 불필요)
   python -m contentagent --account richup import 답변.txt <결과폴더>     붙여 넣은 답변 → script.json
   python -m contentagent --account richup draft "<주제>" facts.txt <결과폴더>   OpenAI API로 대본
@@ -52,7 +53,7 @@ def _dup(account, script_path):
     except Exception as e:
         return [("warn", "topic_review", f"만든 소재 기록을 못 읽어 중복 확인을 건너뜀: {e}")]
     script = json.loads(Path(script_path).read_text(encoding="utf-8"))
-    return history.check_script(script, made, folder=Path(script_path).parent.name)
+    return history.check_script(script, made, folder=Path(script_path).parent.name, cfg=accounts.load(account))
 
 
 def _plan_text(cfg, date=None):
@@ -126,6 +127,9 @@ def main(argv=None):
     elif cmd == "made":
         from . import history
         sys.exit(history.main(account, out_dir))
+    elif cmd == "dups":
+        from . import history
+        sys.exit(history.dups(account, out_dir))
     elif cmd == "check" and len(rest) == 1:
         res = compliance.check(json.loads(Path(rest[0]).read_text(encoding="utf-8")), cfg) + _dup(account, Path(rest[0]))
         print(compliance.format_results(res))

@@ -175,7 +175,10 @@ def score_cluster(arts, cfg, now, series=None, made=None):
     # 3-1) 이미 만든 소재와 같은 사안이면 탈락(게시 여부 무관)
     if made:
         from . import history
-        m = history.match(titles, [a.get("url") for a in arts], made, min_common=3)
+        ds = {f"{d:%Y-%m-%d}" for d in dates} | history._dates(text, now.date() if now else None)
+        m = history.match(titles, [a.get("url") for a in arts], made, min_common=3, dates=ds,
+                          title=head["title"], fams=history.families(cfg),
+                          fam_text=titles + " " + " ".join(a.get("desc", "") for a in arts[:3]), today=now.date() if now else None)
         if m:
             rejects.append(f"이미 만든 소재: {m[0]['folder']} '{m[0]['title']}' ({m[1]})")
 
