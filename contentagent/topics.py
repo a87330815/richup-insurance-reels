@@ -37,7 +37,7 @@ DEFAULTS = {
     "ai_min_score": 5,       # AI 활용형은 화제성 기사 수가 적어 통과 점수를 1 낮춤
     "knowhow_max_age_days": 60,  # 영업 노하우 참고 자료는 60일(2개월) 이내 (지점장 2026-12-04)
 }
-TYPES = ("뉴스형", "이슈성 정보형", "AI 활용형", "영업 노하우형", "지점 AI 사례형")
+TYPES = ("뉴스형", "이슈성 정보형", "AI 활용형", "영업 노하우형", "지점 AI 사례형", "지점 리쿠르팅형")
 
 # 설계사 실무가 바뀌는 소식 — (이름, 가중치, 정규식)
 IMPACT = [
@@ -108,7 +108,7 @@ def cluster(items):
     return [g["items"] for g in groups]
 
 
-def score_cluster(arts, cfg, now, series=None):
+def score_cluster(arts, cfg, now, series=None, made=None):
     c = _cfg(cfg)
     head = arts[0]  # 최신순 정렬된 입력 가정 → 맨 앞이 최신 기사
     text = " ".join(a["title"] + " " + a.get("desc", "") for a in arts)
@@ -172,6 +172,16 @@ def score_cluster(arts, cfg, now, series=None):
             rejects.append("설계사가 '내 얘기'로 느낄 연결고리 없음")
     score += impact
 
+    # 3-1) 이미 만든 소재와 같은 사안이면 탈락(게시 여부 무관)
+    if made:
+        from . import history
+        ds = {f"{d:%Y-%m-%d}" for d in dates} | history._dates(text, now.date() if now else None)
+        m = history.match(titles, [a.get("url") for a in arts], made, min_common=3, dates=ds,
+                          title=head["title"], fams=history.families(cfg),
+                          fam_text=titles + " " + " ".join(a.get("desc", "") for a in arts[:3]), today=now.date() if now else None)
+        if m:
+            rejects.append(f"이미 만든 소재: {m[0]['folder']} '{m[0]['title']}' ({m[1]})")
+
     # 4) 화제성(여러 매체가 다룸)
     n = len(arts)
     buzz = 2 if n >= 6 else 1 if n >= 3 else 0
@@ -229,10 +239,10 @@ def link_pool(cfg, passed):
     return out
 
 
-def review(news, cfg, now=None, series=None):
+def review(news, cfg, now=None, series=None, made=None):
     now = now or datetime.now(KST)
     items = sorted(news.get("items", []), key=lambda x: x.get("date", ""), reverse=True)
-    res = [score_cluster(g, cfg, now, series) for g in cluster(items)]
+    res = [score_cluster(g, cfg, now, series, made) for g in cluster(items)]
     res.sort(key=lambda r: (r["passed"], r["score"], r["latest_date"]), reverse=True)
     for i, r in enumerate(res, 1):
         r["id"] = f"N{i}"
@@ -249,7 +259,7 @@ def review(news, cfg, now=None, series=None):
 def to_markdown(rv):
     L = [f"# 주제 검수 ({rv['made'][:16]} KST)",
          f"기사 {rv['news_count']}건 → 소식 {len(rv['news'])}개로 묶음. 통과: 뉴스·AI {rv['passed_news']}개, "
-         f"이슈성 정보형 {rv['passed_pool']}개.", ""]
+         f"이슈성 정보형 {rv['passed_pool']}개. (이미 만든 소재 {rv.get('made_count', 0)}건과 대조)", ""]
     ok = [r for r in rv["news"] if r["passed"]]
     L.append("## 통과 (점수순)")
     if not ok:
@@ -307,6 +317,19 @@ def gate(script, cfg, now=None):
                         "지점이 실제로 하고 있는 AI 업무(계정 파일 branch_ai_practices 의 name)만 소재로 씁니다."))
         return out
 
+    if typ == "지점 리쿠르팅형":
+        # 지점장이 지시한 모집 릴스. 지원 항목은 계정 promo.support(지점장 확정)만, 회사 관련 사실은 공개 자료(이름·날짜·주소)로만.
+        allowed = set((cfg.get("promo") or {}).get("support", []))
+        bad = [x for x in tr.get("support", []) if x not in allowed]
+        if not tr.get("support"):
+            out.append(("block", "topic_review.support", "합류 후 지원 항목(promo.support 중에서)을 적으십시오."))
+        if bad:
+            out.append(("block", "topic_review.support", f"지점장이 확정하지 않은 지원 항목: {', '.join(bad)}"))
+        for r in tr.get("references") or []:
+            if not (_date(r.get("date", "")) and r.get("url")):
+                out.append(("block", "topic_review.references", f"'{r.get('name', '')}' — 회사 관련 사실은 날짜·주소가 있는 공개 자료로만"))
+        return out
+
     if typ == "영업 노하우형":
         lim = c["knowhow_max_age_days"]
         refs = tr.get("references") or []
@@ -335,7 +358,13 @@ def main(account, news_path, outdir=None, date=None):
     cfg = accounts.load(account)
     now = datetime.strptime(date, "%Y-%m-%d").replace(hour=9, tzinfo=KST) if date else None
     series = accounts.plan(cfg, now)["series"]
-    rv = review(json.loads(Path(news_path).read_text(encoding="utf-8")), cfg, now, series)
+    from . import history
+    try:
+        made = history.entries(account)
+    except Exception as e:  # git 이 없는 곳 등
+        print("만든 소재 기록을 못 읽음:", e); made = []
+    rv = review(json.loads(Path(news_path).read_text(encoding="utf-8")), cfg, now, series, made)
+    rv["made_count"] = len(made)
     out = Path(outdir or Path(news_path).parent)
     out.mkdir(parents=True, exist_ok=True)
     (out / "topics.json").write_text(json.dumps(rv, ensure_ascii=False, indent=1), encoding="utf-8")

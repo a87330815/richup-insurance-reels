@@ -10,8 +10,11 @@
 - 계정 파일의 `writing_rules`, `rule_presets`, `banned_names`, `status` 를 읽습니다. `status` 가 `draft_only` 면 게시하지 않습니다. `auto_publish` 면 이 단계(제작·납품)는 그대로 하고, 게시는 `contentagent_publish.yml` 이 `schedule.post_times_kst` 에 contentagent-out 의 오늘 폴더를 올립니다.
   `approval_required`(richup, 2026-12-04~)면 제작·납품까지만 하고 **아무것도 올리지 않습니다.** 6-1 대로 승인 요청을 남기고, 승인받은 폴더만 사람이 수동 실행으로 게시합니다.
 
-## 1. 지난 주제 확인
-드라이브 납품 폴더(`delivery.drive_folder_id`)의 하위 폴더 이름(`YYYY-MM-DD_주제`)을 보고 최근 14일 주제와 겹치지 않게 합니다.
+## 1. 이미 만든 소재 확인 (중복 금지, 지점장 지시 2026-12-05)
+`python3 -m contentagent --account $ACCOUNT made` 로 이미 만든 소재 목록(contentagent-out 결과폴더 + 계정 `history_dirs`)을 봅니다.
+**게시 여부와 상관없이 이미 만든 사안은 다시 만들지 않습니다.** `topics` 가 같은 사안 후보를 '이미 만든 소재'로 자동 탈락시키고,
+`check`·`render` 도 같은 사안 대본을 `[수정필요]` 로 막습니다(근거 기사 주소가 같거나 제목의 고유 낱말 3개 이상 겹침).
+대본 `topic_review.headline` 에 근거 기사 제목을 꼭 적습니다(다음 중복 판단에 쓰임).
 
 ## 2. 주제 고르기 — 주제 검수 통과한 것만
 1. 주제 검수 실행(Actions, 네이버 뉴스 API 는 Secrets 가 있는 러너에서만 됨):
@@ -38,6 +41,11 @@ WebSearch 는 `sources_priority` 순서로 사실 확인에 씁니다. 언론 �
 ## 4. 대본
 `python3 -m contentagent --account $ACCOUNT prompt "주제" <facts.txt>` 가 출력하는 지시문(계정 규칙 포함)과 JSON 형식 그대로,
 **직접** 같은 폴더에 `script.json` 을 씁니다(API 호출 없음). 예: `agents/content/examples/richup/script.json`
+
+## 4-1. 숫자 표기 (지점장 지시 2026-12-07, 엔진이 자동 처리)
+- 화면 글자·캡션: 천 단위 쉼표(1억 7,660만원, 6,000명). 연도·날짜·URL·1200%룰은 그대로.
+- 음성: 숫자를 한글 읽기로 바꿔 TTS 에 넘김(일억 칠천육백육십만 원, 열네 명). contentagent/numbers.py.
+- 대본에는 숫자를 평소대로 쓰면 됩니다. 음성 미리듣기에서 어색하게 읽히는 숫자가 있으면 numbers.py 규칙을 고칩니다.
 
 ## 5. 검수·제작
 `python3 -m contentagent --account $ACCOUNT render <폴더>/script.json`

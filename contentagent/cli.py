@@ -5,6 +5,8 @@
   python -m contentagent --account richup plan                    오늘(KST) 시리즈·주제 후보·납품 폴더
   python -m contentagent --account richup topics <news.json> [--out 폴더] [--date YYYY-MM-DD]
                                                                   주제 검수: 후보 점수화·탈락 사유 → topics.md (통과 0건이면 종료코드 2)
+  python -m contentagent --account richup made [--out 파일]          이미 만든 소재 기록(중복 방지용)
+  python -m contentagent --account richup dups [--out 폴더]          만든 소재끼리 중복 묶음 점검(_dups.md)
   python -m contentagent --account richup prompt "<주제>" facts.txt   대본 지시문 출력 (API 불필요)
   python -m contentagent --account richup import 답변.txt <결과폴더>     붙여 넣은 답변 → script.json
   python -m contentagent --account richup draft "<주제>" facts.txt <결과폴더>   OpenAI API로 대본
@@ -41,6 +43,17 @@ def _save_script(script, outdir, cfg):
     f.write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"대본 저장: {f}\n{compliance.format_results(compliance.check(script, cfg))}")
     return f
+
+
+def _dup(account, script_path):
+    """이미 만든 소재와 같은 사안인지(같은 폴더 이름은 제외). 기록을 못 읽으면 경고만."""
+    from . import history
+    try:
+        made = history.entries(account)
+    except Exception as e:
+        return [("warn", "topic_review", f"만든 소재 기록을 못 읽어 중복 확인을 건너뜀: {e}")]
+    script = json.loads(Path(script_path).read_text(encoding="utf-8"))
+    return history.check_script(script, made, folder=Path(script_path).parent.name, cfg=accounts.load(account))
 
 
 def _plan_text(cfg, date=None):
@@ -111,14 +124,20 @@ def main(argv=None):
     elif cmd == "draft" and len(rest) == 3:
         pr = draft.build_prompt(rest[0], Path(rest[1]).read_text(encoding="utf-8"), cfg, series)
         _save_script(draft.draft_openai(pr, cfg), rest[2], cfg)
+    elif cmd == "made":
+        from . import history
+        sys.exit(history.main(account, out_dir))
+    elif cmd == "dups":
+        from . import history
+        sys.exit(history.dups(account, out_dir))
     elif cmd == "check" and len(rest) == 1:
-        res = compliance.check(json.loads(Path(rest[0]).read_text(encoding="utf-8")), cfg)
+        res = compliance.check(json.loads(Path(rest[0]).read_text(encoding="utf-8")), cfg) + _dup(account, Path(rest[0]))
         print(compliance.format_results(res))
         sys.exit(1 if compliance.has_block(res) else 0)
     elif cmd == "render" and len(rest) == 1:
         sf = Path(rest[0])
         script = json.loads(sf.read_text(encoding="utf-8"))
-        res = compliance.check(script, cfg)
+        res = compliance.check(script, cfg) + _dup(account, sf)
         print(compliance.format_results(res))
         if compliance.has_block(res):
             sys.exit("[수정필요] 항목을 고친 뒤 다시 실행하십시오. 렌더링하지 않았습니다.")
