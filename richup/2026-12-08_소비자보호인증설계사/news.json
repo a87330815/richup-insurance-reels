@@ -1,5 +1,5 @@
 {
- "made": "2026-12-08T06:46:03.753063+00:00",
+ "made": "2026-12-08T06:48:52.667213+00:00",
  "days": 21,
  "log": [
   "[뉴스] 'GA 설계사' → 30건 (hub)",
@@ -19,6 +19,14 @@
   "[뉴스] 'GA AI' → 30건 (hub)"
  ],
  "items": [
+  {
+   "date": "2026-12-08 15:47",
+   "query": "법인보험대리점",
+   "title": "'빚으로 덩치불린 보험사 쏚아낸다' 금감원, 올해 결산부터 보험사 공시...",
+   "desc": "퇴직연금유동성비율의 경영실태평가(RAAS) 포함, 기본자본 K-ICS 비율 관리기준, 법인보험대리점(GA) 운영위험 평가제도 등 규제 도입에 맞춰 공시항목도 추가한다. 금감원은 \"보험부채 평가, 주요 위험 등에 관한... ",
+   "url": "https://www.fnnews.com/news/202612081534083098",
+   "naver": "https://n.news.naver.com/mnews/article/014/0005616054?sid=101"
+  },
   {
    "date": "2026-12-08 15:42",
    "query": "보험설계사 AI",
@@ -230,18 +238,18 @@
   {
    "date": "2026-12-08 14:24",
    "query": "법인보험대리점",
-   "title": "보험사 위험관리 공시 강화…자본증권·계리가정 공개 확대",
-   "desc": "내년 6월 기준 공시부터는 기본자본 지급여력비율과 최저이행기준 충족 현황, 퇴직연금유동성비율, 법인보험대리점(GA) 운영위험액 등 신규 감독규제 관련 정보도 공개한다. 생·손보협회는 이달 중 경영공시 시행세칙... ",
-   "url": "https://www.viva100.com/article/20261208500789",
-   "naver": "https://www.viva100.com/article/20261208500789"
-  },
-  {
-   "date": "2026-12-08 14:24",
-   "query": "법인보험대리점",
    "title": "금감원, 보험사 기본자본비율 분기별 공시…금리·주가 충격 영향도 공...",
    "desc": "RAAS 평가에 이미 포함된 퇴직연금유동성비율은 현황과 증감 원인을 공개하고, 일반운영위험액은 대형 법인보험대리점(GA)과 그 외로 나눠 공시한다. GA 운영위험액은 보험업감독업무시행세칙 개정을 마친 뒤 2027년... ",
    "url": "https://www.greened.kr/news/articleView.html?idxno=356764",
    "naver": "https://www.greened.kr/news/articleView.html?idxno=356764"
+  },
+  {
+   "date": "2026-12-08 14:24",
+   "query": "법인보험대리점",
+   "title": "보험사 위험관리 공시 강화…자본증권·계리가정 공개 확대",
+   "desc": "내년 6월 기준 공시부터는 기본자본 지급여력비율과 최저이행기준 충족 현황, 퇴직연금유동성비율, 법인보험대리점(GA) 운영위험액 등 신규 감독규제 관련 정보도 공개한다. 생·손보협회는 이달 중 경영공시 시행세칙... ",
+   "url": "https://www.viva100.com/article/20261208500789",
+   "naver": "https://www.viva100.com/article/20261208500789"
   },
   {
    "date": "2026-12-08 14:16",
@@ -462,18 +470,18 @@
   {
    "date": "2026-12-08 12:02",
    "query": "보험 불완전판매",
-   "title": "올해 결산부터 보험사 ‘금리·주가 충격 성적표’ 깐깐하게 공개한다",
-   "desc": "이 밖에 내년 도입되는 기본자본 지급여력비율과 퇴직연금 유동성 비율 등 새 건전성 규제 이행 현황과 대형 법인보험대리점(GA) 관련 운영 위험액도 별도로 공시해 불완전 판매 관리를 강화한다. 생·손보협회는 이달 중... ",
-   "url": "https://www.chosun.com/economy/stock-finance/2026/12/08/IHATREWYXZGPFPZECH73QQ7OCY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "naver": "https://n.news.naver.com/mnews/article/023/0004014086?sid=101"
-  },
-  {
-   "date": "2026-12-08 12:02",
-   "query": "보험 불완전판매",
    "title": "주가 떨어지면 보험사 건전성은…올해 결산부터 공개",
    "desc": "보험사가 일반운영위험액 가운데 대형 GA 관련 금액을 구분해 공개하는 방식이다. 금감원은 GA 영업행위를 더 면밀히 관리해 불완전판매를 줄이는 효과를 기대하고 있다.",
    "url": "https://www.etnews.com/20261208000057",
    "naver": "https://n.news.naver.com/mnews/article/030/0003494428?sid=101"
+  },
+  {
+   "date": "2026-12-08 12:02",
+   "query": "보험 불완전판매",
+   "title": "올해 결산부터 보험사 ‘금리·주가 충격 성적표’ 깐깐하게 공개한다",
+   "desc": "이 밖에 내년 도입되는 기본자본 지급여력비율과 퇴직연금 유동성 비율 등 새 건전성 규제 이행 현황과 대형 법인보험대리점(GA) 관련 운영 위험액도 별도로 공시해 불완전 판매 관리를 강화한다. 생·손보협회는 이달 중... ",
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/08/IHATREWYXZGPFPZECH73QQ7OCY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "naver": "https://n.news.naver.com/mnews/article/023/0004014086?sid=101"
   },
   {
    "date": "2026-12-08 12:01",
@@ -1110,18 +1118,18 @@
   {
    "date": "2026-12-07 00:02",
    "query": "보험설계사 제재",
-   "title": "유튜브 보험 영업광고도 금소법 적용… 소비자보호 책임 확인",
-   "desc": "제재 대상 GA와 소속 설계사들은 유튜브 보험 업무광고에서 계약 체결 전 금융상품 설명서와 약관을 읽어보도록 권유하는 내용, GA와 보험설계사의 명칭, 준법감시인 등의 사전심의 사실 등 필수 고지사항을 누락했다.... ",
-   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94175",
-   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94175"
-  },
-  {
-   "date": "2026-12-07 00:02",
-   "query": "보험설계사 제재",
    "title": "GA협회 판전사 드라이브…금융당국 1200%룰·분급제 우선 [금융당국 GA 정...",
    "desc": "그리고 보험 설계사와의 불투명한 정상 구매 등 해결해야 될 과제는 여전히 남아 있다\"라며 \"판매 규모는... 보험회사의 GA 관리 책임과 GA 공정의 지점에 대한 통제를 강화를 하고 영업 보증금 제도를 현실화하며 제재... ",
    "url": "https://www.fntimes.com/html/view.php?ud=20261204235106819dd55077bc2_18",
    "naver": "https://www.fntimes.com/html/view.php?ud=20261204235106819dd55077bc2_18"
+  },
+  {
+   "date": "2026-12-07 00:02",
+   "query": "보험설계사 제재",
+   "title": "유튜브 보험 영업광고도 금소법 적용… 소비자보호 책임 확인",
+   "desc": "제재 대상 GA와 소속 설계사들은 유튜브 보험 업무광고에서 계약 체결 전 금융상품 설명서와 약관을 읽어보도록 권유하는 내용, GA와 보험설계사의 명칭, 준법감시인 등의 사전심의 사실 등 필수 고지사항을 누락했다.... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94175",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94175"
   },
   {
    "date": "2026-12-07 00:02",
@@ -2294,18 +2302,18 @@
   {
    "date": "2026-11-26 16:00",
    "query": "보험업감독규정 개정",
-   "title": "보험 판매수수료 한도·공시 규제 강화…소비자 보험료 부담 낮춘다",
-   "desc": "당국은 24일 보험업계 간담회에서 이 같은 점검 결과를 공유하고 행정지도 시행과 함께 보험업감독규정 개정을 병행 추진하기로 했다. 사업비 집행 규제는 내년 1월 1일, 사업비 공시 확대는 준비기간을 고려해 2월 1일... ",
-   "url": "https://www.globalepic.co.kr/view.php?ud=2026112615554436577cc35ccc5c_29",
-   "naver": "https://www.globalepic.co.kr/view.php?ud=2026112615554436577cc35ccc5c_29"
-  },
-  {
-   "date": "2026-11-26 16:00",
-   "query": "보험업감독규정 개정",
    "title": "보험사가 비용 높여도 판매수수료 못 늘린다…내년 1월부터 상한 강화",
    "desc": "금융위는 행정지도를 우선 시행하면서 보험업감독규정 개정도 추진한다. 보험사가 상품 기초서류에 명시한 지급 기준을 수익성 분석과 실제 수수료 지급 과정에서도 지키는지 점검하고, 한도를 우회하는 지급 행위에도... ",
    "url": "https://www.thepublic.kr/news/articleView.html?idxno=328624",
    "naver": "https://www.thepublic.kr/news/articleView.html?idxno=328624"
+  },
+  {
+   "date": "2026-11-26 16:00",
+   "query": "보험업감독규정 개정",
+   "title": "보험 판매수수료 한도·공시 규제 강화…소비자 보험료 부담 낮춘다",
+   "desc": "당국은 24일 보험업계 간담회에서 이 같은 점검 결과를 공유하고 행정지도 시행과 함께 보험업감독규정 개정을 병행 추진하기로 했다. 사업비 집행 규제는 내년 1월 1일, 사업비 공시 확대는 준비기간을 고려해 2월 1일... ",
+   "url": "https://www.globalepic.co.kr/view.php?ud=2026112615554436577cc35ccc5c_29",
+   "naver": "https://www.globalepic.co.kr/view.php?ud=2026112615554436577cc35ccc5c_29"
   },
   {
    "date": "2026-11-26 14:26",
