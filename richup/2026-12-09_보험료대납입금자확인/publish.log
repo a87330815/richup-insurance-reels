@@ -1,0 +1,6 @@
+계정 17841453286591100 / 형식 reel / 게시 / 2026-12-09_보험료대납입금자확인
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=None → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 reel.mp4 (4.4MB) → 컨테이너 18027618770776220
+처리 완료: 18027618770776220
+게시 완료: {"media_id": "18099476246162046", "permalink": "https://www.instagram.com/reel/Dgt2Q-SAsXz/", "format": "reel", "published_at_kst": "2026-12-09 14:40"}
