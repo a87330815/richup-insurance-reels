@@ -1,0 +1,44 @@
+[
+ {
+  "page": "https://unsplash.com/photos/black-framed-magnifying-glass-ZSBFoikEu_Q",
+  "query": "magnifying glass documents",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1568495341369-1066472c7a27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bWFnbmlmeWluZyUyMGdsYXNzJTIwZG9jdW1lbnRzfGVufDF8MXx8fDE3OTY4NTg0OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / Jon Tyson"
+ },
+ {
+  "page": "https://unsplash.com/photos/rows-of-empty-chairs-in-a-large-hall-lOe0QvadnI0",
+  "query": "conference hall seminar",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1764471444363-e6dc0f9773bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8Y29uZmVyZW5jZSUyMGhhbGwlMjBzZW1pbmFyfGVufDF8MXx8fDE3OTY4NTg0OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / Wesley Tingey"
+ },
+ {
+  "page": "https://unsplash.com/photos/a-very-tall-building-with-lots-of-windows-dj5Po8lyc-M",
+  "query": "office building glass",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1690944851207-3f288c8fcd0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8b2ZmaWNlJTIwYnVpbGRpbmclMjBnbGFzc3xlbnwxfDF8fHwxNzk2ODU4NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / Panos Katsigiannis"
+ },
+ {
+  "page": "https://unsplash.com/photos/white-and-black-box-on-black-computer-keyboard-aH86GXe1q7k",
+  "query": "smartphone on desk",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1610994213830-a595c7f26228?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8c21hcnRwaG9uZSUyMG9uJTIwZGVza3xlbnwxfDF8fHwxNzk2ODU4NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / HelpDesk Heroes"
+ },
+ {
+  "page": "https://unsplash.com/photos/black-pen-on-white-notebook-Hx-4TbpsoIw",
+  "query": "notebook checklist desk",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1620275765334-4ed948bb4502?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8bm90ZWJvb2slMjBjaGVja2xpc3QlMjBkZXNrfGVufDF8MXx8fDE3OTY4NTg0OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / Justin Morgan"
+ },
+ {
+  "page": "https://unsplash.com/photos/a-building-with-a-clock-on-the-front-of-it-bgQoii5EJ_g",
+  "query": "office window morning",
+  "source": "unsplash",
+  "url": "https://images.unsplash.com/photo-1733029011375-779496dff067?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTExNjQxfDB8MXxzZWFyY2h8MXx8b2ZmaWNlJTIwd2luZG93JTIwbW9ybmluZ3xlbnwxfDF8fHwxNzk2ODU4NDk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "credit": "Unsplash / Dheeraj M"
+ }
+]
