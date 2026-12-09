@@ -1,0 +1,26 @@
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'bank transfer smartphone hand' → OK unsplash / Unsplash / charlesdeluvio
+  [사진] 02 'official document review desk' → OK unsplash / Unsplash / Leon Seibert
+  [사진] 03 'office team desks computers' → OK unsplash / Unsplash / Annie Spratt
+  [사진] 04 'cash envelope hand' → OK unsplash / Unsplash / Andres Perez
+  [사진] 05 'bank statement magnifying glass' → OK unsplash / Unsplash / Houcine Ncib
+  [사진] 06 '보험료 대납은 특별이익, 기록이 남습니다' → OK naver / Naver 이미지 검색 / 🌟보조장: 부기에서, 주요 장부의 내역을 설명하고, 특정 거래에 대하여 
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 7.2초  고객 보험료 대신 내주기, GA도 확인합니다. 금감원 …
+  [TTS elevenlabs] 2/6 8.5초  금감원 '경영유의' 조치. 금감원이 대형 손보사에 GA…
+  [TTS elevenlabs] 3/6 7.8초  GA만 빠져 있었습니다. 허위계약 방지 대책이 전속 조…
+  [TTS elevenlabs] 4/6 7.6초  노린 건 보험료 대납. 수당이 보험료보다 많으면 설계사…
+  [TTS elevenlabs] 5/6 9.7초  확인 범위가 넓어집니다. 판매자와 실제 입금자가 같은지…
+  [TTS elevenlabs] 6/6 7.8초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 49초
+만든 파일:
+  contentagent/out/richup/2026-12-09_보험료대납입금자확인/cards/01.png
+  contentagent/out/richup/2026-12-09_보험료대납입금자확인/cards/02.png
+  contentagent/out/richup/2026-12-09_보험료대납입금자확인/cards/03.png
+  contentagent/out/richup/2026-12-09_보험료대납입금자확인/cards/04.png
+  contentagent/out/richup/2026-12-09_보험료대납입금자확인/cards/05.png
+  contentagent/out/richup/2026-12-09_보험료대납입금자확인/cards/06.png
+  contentagent/out/richup/2026-12-09_보험료대납입금자확인/reel.mp4
+  contentagent/out/richup/2026-12-09_보험료대납입금자확인/caption.txt
