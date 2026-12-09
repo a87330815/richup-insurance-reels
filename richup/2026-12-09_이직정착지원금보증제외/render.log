@@ -1,0 +1,28 @@
+[확인] slide2.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] caption: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'moving boxes office' → OK unsplash / Unsplash / Brandable Box
+  [사진] 02 'contract signing pen desk' → OK unsplash / Unsplash / Leon Seibert
+  [사진] 03 'insurance document signature' → OK unsplash / Unsplash / Leon Seibert
+  [사진] 04 'calculator money bills' → OK unsplash / Unsplash / FIN
+  [사진] 05 'closed door office hallway' → OK unsplash / Unsplash / Petr
+  [사진] 06 '옮길 땐 지원금보다 정착을 보세요' → OK naver / Naver 이미지 검색 / 1인당 25만원 지원금, 이르면 8월하순 지급
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 7.4초  이직 정착지원금, 내년부터 보증 안 됩니다. GA 옮기…
+  [TTS elevenlabs] 2/6 9.6초  내년부터 보증 제외. 서울보증이 내년부터 경력설계사가 …
+  [TTS elevenlabs] 3/6 8.7초  보증이 왜 필요했나. 정착지원금과 선지급 수수료를 못 …
+  [TTS elevenlabs] 4/6 8.8초  올해만 사백팔십오억 원. 올해 일~팔월 지급보증 보험금…
+  [TTS elevenlabs] 5/6 8.1초  철새 이직에 제동. 반복 이직과 부당승환이 배경입니다.…
+  [TTS elevenlabs] 6/6 7.3초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 50초
+만든 파일:
+  contentagent/out/richup/2026-12-09_이직정착지원금보증제외/cards/01.png
+  contentagent/out/richup/2026-12-09_이직정착지원금보증제외/cards/02.png
+  contentagent/out/richup/2026-12-09_이직정착지원금보증제외/cards/03.png
+  contentagent/out/richup/2026-12-09_이직정착지원금보증제외/cards/04.png
+  contentagent/out/richup/2026-12-09_이직정착지원금보증제외/cards/05.png
+  contentagent/out/richup/2026-12-09_이직정착지원금보증제외/cards/06.png
+  contentagent/out/richup/2026-12-09_이직정착지원금보증제외/reel.mp4
+  contentagent/out/richup/2026-12-09_이직정착지원금보증제외/caption.txt
