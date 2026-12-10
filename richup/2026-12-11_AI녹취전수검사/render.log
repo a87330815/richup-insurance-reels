@@ -1,0 +1,26 @@
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'headset call center' → OK unsplash / Unsplash / Chu CHU
+  [사진] 02 'sound wave audio' → OK unsplash / Unsplash / Logan Voss
+  [사진] 03 'laptop data analysis' → OK unsplash / Unsplash / Adam Nowakowski
+  [사진] 04 'magnifying glass paper' → OK unsplash / Unsplash / Jon Tyson
+  [사진] 05 'notebook checklist desk' → OK unsplash / Unsplash / Justin Morgan
+  [사진] 06 'office window morning' → OK unsplash / Unsplash / Dheeraj M
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 5.2초  보험 상담 녹취, 이제 AI가 전부 듣습니다. 골라 듣…
+  [TTS elevenlabs] 2/6 9.0초  십이월 십 일 공개 사례. 한 생명보험사가 상담 녹취 …
+  [TTS elevenlabs] 3/6 8.9초  어떻게 잡나. 녹취를 글로 바꾼 뒤 대화 흐름을 분석해…
+  [TTS elevenlabs] 4/6 9.1초  표본에서 전수로. 예전엔 일부 통화만 골라 들었지만, …
+  [TTS elevenlabs] 5/6 8.9초  현장 체크. 상품 내용, 보험료, 보장 범위, 지급 제…
+  [TTS elevenlabs] 6/6 7.4초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 48초
+만든 파일:
+  contentagent/out/richup/2026-12-11_AI녹취전수검사/cards/01.png
+  contentagent/out/richup/2026-12-11_AI녹취전수검사/cards/02.png
+  contentagent/out/richup/2026-12-11_AI녹취전수검사/cards/03.png
+  contentagent/out/richup/2026-12-11_AI녹취전수검사/cards/04.png
+  contentagent/out/richup/2026-12-11_AI녹취전수검사/cards/05.png
+  contentagent/out/richup/2026-12-11_AI녹취전수검사/cards/06.png
+  contentagent/out/richup/2026-12-11_AI녹취전수검사/reel.mp4
+  contentagent/out/richup/2026-12-11_AI녹취전수검사/caption.txt
