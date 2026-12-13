@@ -1,5 +1,5 @@
 {
- "made": "2026-12-14T08:23:30.865856+09:00",
+ "made": "2026-12-14T08:26:15.256662+09:00",
  "criteria": {
   "required": true,
   "max_age_days": 14,
@@ -243,32 +243,6 @@
   },
   {
    "type": "뉴스형",
-   "headline": "[2026 소비자보호인증설계사 ― 축사] 보험대리점업계가 추구하는 '소비...",
-   "first_date": "2026-12-14",
-   "latest_date": "2026-12-14",
-   "articles": 1,
-   "categories": [
-    "GA업계·채널"
-   ],
-   "score": 6,
-   "passed": true,
-   "reasons": [
-    "최신성 +3: 최근 보도 2026-12-14 (0일 전)",
-    "설계사 영향 +2: GA업계·채널",
-    "설계사·GA 직접 언급",
-    "오늘 시리즈와 맞음 +1"
-   ],
-   "rejects": [],
-   "urls": [
-    "https://www.insnews.co.kr/news/articleView.html?idxno=94289"
-   ],
-   "titles": [
-    "[2026 소비자보호인증설계사 ― 축사] 보험대리점업계가 추구하는 '소비..."
-   ],
-   "id": "N8"
-  },
-  {
-   "type": "뉴스형",
    "headline": "개인 부담 커진 설계사 DB 영업… GA 중심으로 무게 이동",
    "first_date": "2026-12-14",
    "latest_date": "2026-12-14",
@@ -290,6 +264,32 @@
    ],
    "titles": [
     "개인 부담 커진 설계사 DB 영업… GA 중심으로 무게 이동"
+   ],
+   "id": "N8"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[2026 소비자보호인증설계사 ― 축사] 보험대리점업계가 추구하는 '소비...",
+   "first_date": "2026-12-14",
+   "latest_date": "2026-12-14",
+   "articles": 1,
+   "categories": [
+    "GA업계·채널"
+   ],
+   "score": 6,
+   "passed": true,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-14 (0일 전)",
+    "설계사 영향 +2: GA업계·채널",
+    "설계사·GA 직접 언급",
+    "오늘 시리즈와 맞음 +1"
+   ],
+   "rejects": [],
+   "urls": [
+    "https://www.insnews.co.kr/news/articleView.html?idxno=94289"
+   ],
+   "titles": [
+    "[2026 소비자보호인증설계사 ― 축사] 보험대리점업계가 추구하는 '소비..."
    ],
    "id": "N9"
   },
