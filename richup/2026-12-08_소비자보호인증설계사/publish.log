@@ -1,0 +1,8 @@
+계정 17841453286591100 / 형식 reel / 드라이런(게시 안 함) / 2026-12-08_소비자보호인증설계사
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=application/octet-stream → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v27.0/<id> ct=None → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v23.0/<id> ct=application/octet-stream → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/v23.0/<id> ct=None → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/<id> ct=application/octet-stream → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+  업로드 시도 https://rupload.facebook.com/ig-api-upload/<id> ct=None → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+업로드 실패 HTTP 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
