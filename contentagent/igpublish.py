@@ -42,28 +42,60 @@ def api(method, path, **params):
     return body
 
 
-def upload_video(path, **params):
-    """resumable 컨테이너를 만들고 파일을 직접 올립니다. 컨테이너 id 를 돌려줍니다."""
-    res = api("POST", f"{IG_ID}/media", upload_type="resumable", **params)
-    cid = res["id"]
+def container_status(cid):
+    """업로드가 실패한 컨테이너의 실제 상태·오류 문구 (rupload 의 400 은 내용이 없어서)."""
+    try:
+        return api("GET", cid, fields="status_code,status")
+    except SystemExit as e:
+        return {"조회실패": str(e)}
+
+
+def upload_video(path, attempts=5, **params):
+    """resumable 컨테이너를 만들고 파일을 직접 올립니다. 컨테이너 id 를 돌려줍니다.
+
+    한 번 실패한 컨테이너는 다시 쓰지 않습니다. 실패하면 컨테이너 상태(실제 오류 문구)를 남기고,
+    새 컨테이너로 처음부터 다시 올립니다. 헤더는 Meta 문서대로 Content-Type 없이 보냅니다
+    (12/9·12/13 성공 건도 Content-Type 없는 요청만 통과했습니다).
+    """
     data = Path(path).read_bytes()
-    uris = list(dict.fromkeys([u for u in [res.get("uri"),
-                                           f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}",
-                                           f"https://rupload.facebook.com/ig-api-upload/{cid}"] if u]))
     last = ""
-    for uri in uris:
-        for ctype in ("application/octet-stream", None):
-            h = {"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(data))}
-            if ctype:
-                h["Content-Type"] = ctype
+    for n in range(1, attempts + 1):
+        res = api("POST", f"{IG_ID}/media", upload_type="resumable", **params)
+        cid = res["id"]
+        uri = res.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{VER}/{cid}"
+        h = {"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(data))}
+        t0 = time.time()
+        try:
             r = requests.post(uri, data=data, timeout=300, headers=h)
-            shown = uri.replace(cid, "<id>")
-            print(f"  업로드 시도 {shown} ct={ctype} → HTTP {r.status_code} {scrub(r.text[:160])}")
-            if r.status_code == 200 and r.json().get("success", True):
-                print(f"  올림 {Path(path).name} ({len(data) / 1e6:.1f}MB) → 컨테이너 {cid}")
+            code, text = r.status_code, r.text
+            dbg = {k: v for k, v in r.headers.items() if k.lower() in ("x-fb-debug", "x-fb-trace-id", "x-fb-rev")}
+        except requests.RequestException as e:
+            code, text, dbg = 0, f"{type(e).__name__}: {e}", {}
+        shown = uri.replace(cid, "<id>")
+        print(f"  업로드 {n}/{attempts} {shown} ({len(data) / 1e6:.1f}MB, {time.time() - t0:.0f}초) → HTTP {code} {scrub(text[:200])}")
+        if code == 200:
+            try:
+                ok = r.json().get("success", True)
+            except ValueError:
+                ok = False
+            if ok:
+                print(f"  올림 {Path(path).name} → 컨테이너 {cid}")
                 return cid
-            last = f"HTTP {r.status_code}: {scrub(r.text[:300])}"
+        print(f"    컨테이너 상태: {json.dumps(container_status(cid), ensure_ascii=False)}  {dbg}")
+        last = f"HTTP {code}: {scrub(text[:300])}"
+        if n < attempts:
+            time.sleep(20 * n)
     raise SystemExit(f"업로드 실패 {last}")
+
+
+def diagnose():
+    """게시 전 점검: 토큰·계정·24시간 게시 한도."""
+    for path, kw in ((IG_ID, {"fields": "username,media_count"}),
+                     (f"{IG_ID}/content_publishing_limit", {"fields": "quota_usage,config"})):
+        try:
+            print(f"  점검 {path.replace(IG_ID, '<ig>')}: {json.dumps(api('GET', path, **kw), ensure_ascii=False)}")
+        except SystemExit as e:
+            print(f"  점검 {path.replace(IG_ID, '<ig>')} 실패: {e}")
 
 
 def wait(cid, timeout=600):
@@ -111,6 +143,7 @@ def main(argv=None):
         raise SystemExit(f"캡션이 너무 깁니다({len(caption)}자, 최대 2200)")
     if (folder / "published.json").exists():
         print("이미 게시한 폴더입니다:", (folder / "published.json").read_text(encoding="utf-8")); return 0
+    diagnose()
     print(f"계정 {IG_ID} / 형식 {a.format} / {'게시' if a.publish else '드라이런(게시 안 함)'} / {folder.name}")
     if a.format == "reel":
         cid = upload_video(folder / "reel.mp4", media_type="REELS", caption=caption, share_to_feed="true")
