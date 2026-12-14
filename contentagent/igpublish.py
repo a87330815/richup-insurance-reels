@@ -50,7 +50,7 @@ def container_status(cid):
         return {"조회실패": str(e)}
 
 
-def upload_video(path, attempts=3, **params):
+def upload_video(path, attempts=5, **params):
     """resumable 컨테이너를 만들고 파일을 직접 올립니다. 컨테이너 id 를 돌려줍니다.
 
     한 번 실패한 컨테이너는 다시 쓰지 않습니다. 실패하면 컨테이너 상태(실제 오류 문구)를 남기고,
