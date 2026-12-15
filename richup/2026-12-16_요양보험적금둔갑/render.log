@@ -1,0 +1,26 @@
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'elderly care hands' → OK unsplash / Unsplash / Danie Franco
+  [사진] 02 'newspaper coffee table' → OK unsplash / Unsplash / Ashni
+  [사진] 03 'smartphone message hand' → OK unsplash / Unsplash / charlesdeluvio
+  [사진] 04 'documents on desk' → OK unsplash / Unsplash / Alexander Grey
+  [사진] 05 'notebook checklist desk' → OK unsplash / Unsplash / Justin Morgan
+  [사진] 06 'office window morning' → OK unsplash / Unsplash / Dheeraj M
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 6.5초  요양보험을 적금처럼 파는 현장, 지적 나왔습니다. 보장…
+  [TTS elevenlabs] 2/6 8.1초  십이월 십오 일 보도. 한 대형 생명보험사의 장기요양 …
+  [TTS elevenlabs] 3/6 10.0초  문제의 문구. AI로 만든 홍보물에 십 년 완납 시 백…
+  [TTS elevenlabs] 4/6 10.6초  교육자료까지 유통. 고객에게 보여주면 안 된다고 적힌 …
+  [TTS elevenlabs] 5/6 7.3초  현장 체크. 보장성 상품은 보장성으로 설명하세요. 심의…
+  [TTS elevenlabs] 6/6 7.7초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 50초
+만든 파일:
+  contentagent/out/richup/2026-12-16_요양보험적금둔갑/cards/01.png
+  contentagent/out/richup/2026-12-16_요양보험적금둔갑/cards/02.png
+  contentagent/out/richup/2026-12-16_요양보험적금둔갑/cards/03.png
+  contentagent/out/richup/2026-12-16_요양보험적금둔갑/cards/04.png
+  contentagent/out/richup/2026-12-16_요양보험적금둔갑/cards/05.png
+  contentagent/out/richup/2026-12-16_요양보험적금둔갑/cards/06.png
+  contentagent/out/richup/2026-12-16_요양보험적금둔갑/reel.mp4
+  contentagent/out/richup/2026-12-16_요양보험적금둔갑/caption.txt
