@@ -2,13 +2,10 @@
   점검 <ig>/content_publishing_limit: {"data": [{"quota_usage": 0, "config": {"quota_total": 100, "quota_duration": 86400}}]}
 계정 17841453286591100 / 형식 reel / 게시 / 2026-12-15_미청구실손찾기규정예고
   업로드 1/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (5.4MB, 32초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
-    컨테이너 상태: {"id": "18029230814776220", "status": "Finished: Media has been uploaded and it is ready to be published.", "status_code": "FINISHED"}  {}
+    컨테이너 상태: {"id": "18029232107776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
+    3분 기다려도 처리 중 → 새 컨테이너로 다시 올립니다
   업로드 2/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (5.4MB, 32초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
-    컨테이너 상태: {"id": "18029230865776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
-  업로드 3/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (5.4MB, 32초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
-    컨테이너 상태: {"id": "18029231060776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
-  업로드 4/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (5.4MB, 32초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
-    컨테이너 상태: {"id": "18029231324776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
-  업로드 5/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (5.4MB, 32초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
-    컨테이너 상태: {"id": "18029231864776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
-업로드 실패 HTTP 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+    컨테이너 상태: {"id": "18029233004776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
+    HTTP 400 였지만 컨테이너 처리 완료 → 이 컨테이너로 게시합니다 (18029233004776220)
+처리 완료: 18029233004776220
+게시 완료: {"media_id": "18101815793385712", "permalink": "https://www.instagram.com/reel/Dg_9t86T_kz/", "format": "reel", "published_at_kst": "2026-12-16 15:31"}
