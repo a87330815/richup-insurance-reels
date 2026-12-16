@@ -81,7 +81,19 @@ def upload_video(path, attempts=5, **params):
             if ok:
                 print(f"  올림 {Path(path).name} → 컨테이너 {cid}")
                 return cid
-        print(f"    컨테이너 상태: {json.dumps(container_status(cid), ensure_ascii=False)}  {dbg}")
+        st = container_status(cid)
+        print(f"    컨테이너 상태: {json.dumps(st, ensure_ascii=False)}  {dbg}")
+        # rupload 가 400 을 돌려줘도 서버는 파일을 받아 처리를 이어가는 경우가 있습니다
+        # (12/16: 400 직후 컨테이너가 FINISHED). 처리 중이면 최대 3분 기다려 보고, 끝났으면 그 컨테이너를 씁니다.
+        t1 = time.time()
+        while st.get("status_code") == "IN_PROGRESS" and time.time() - t1 < 180:
+            time.sleep(10)
+            st = container_status(cid)
+        if st.get("status_code") == "FINISHED":
+            print(f"    HTTP {code} 였지만 컨테이너 처리 완료 → 이 컨테이너로 게시합니다 ({cid})")
+            return cid
+        if st.get("status_code") == "IN_PROGRESS":
+            print("    3분 기다려도 처리 중 → 새 컨테이너로 다시 올립니다")
         last = f"HTTP {code}: {scrub(text[:300])}"
         if n < attempts:
             time.sleep(20 * n)
