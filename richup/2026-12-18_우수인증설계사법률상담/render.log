@@ -1,0 +1,29 @@
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] unsplash 'lawyer consultation desk' 결과 없음
+  [사진] openverse 'lawyer consultation desk' 결과 없음
+  [사진] 01 'lawyer consultation desk' → OK unsplash / Unsplash / charlesdeluvio
+  [사진] 02 'handshake business meeting' → OK unsplash / Unsplash / Amari Shutters
+  [사진] 03 'phone call office' → OK unsplash / Unsplash / Lynn Van den Broeck
+  [사진] unsplash 'certificate award desk' 결과 없음
+  [사진] 04 'certificate award desk' → OK openverse / flickr (CC0)
+  [사진] 05 'notebook checklist desk' → OK unsplash / Unsplash / Justin Morgan
+  [사진] 06 'office window morning' → OK unsplash / Unsplash / Dheeraj M
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 5.8초  우수인증설계사, 이제 변호사 상담도 받습니다. 유지율 …
+  [TTS elevenlabs] 2/6 9.4초  십이월 십칠 일 업무협약. 보험GA협회가 법무법인 YK…
+  [TTS elevenlabs] 3/6 11.7초  무엇을 받나. 한 달에 한 번, 최대 육십 분 동안 변…
+  [TTS elevenlabs] 4/6 12.7초  누가 대상인가. 우수인증설계사는 소득, 근속기간, 유지…
+  [TTS elevenlabs] 5/6 7.9초  현장 체크. 유지율과 건전영업 기록이 곧 내 혜택이 됩…
+  [TTS elevenlabs] 6/6 7.7초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 55초
+만든 파일:
+  contentagent/out/richup/2026-12-18_우수인증설계사법률상담/cards/01.png
+  contentagent/out/richup/2026-12-18_우수인증설계사법률상담/cards/02.png
+  contentagent/out/richup/2026-12-18_우수인증설계사법률상담/cards/03.png
+  contentagent/out/richup/2026-12-18_우수인증설계사법률상담/cards/04.png
+  contentagent/out/richup/2026-12-18_우수인증설계사법률상담/cards/05.png
+  contentagent/out/richup/2026-12-18_우수인증설계사법률상담/cards/06.png
+  contentagent/out/richup/2026-12-18_우수인증설계사법률상담/reel.mp4
+  contentagent/out/richup/2026-12-18_우수인증설계사법률상담/caption.txt
