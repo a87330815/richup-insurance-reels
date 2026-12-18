@@ -50,6 +50,22 @@ def container_status(cid):
         return {"조회실패": str(e)}
 
 
+def finished(cids, timeout):
+    """처리 중인 컨테이너들을 timeout 초까지 지켜보다가 FINISHED 가 된 첫 컨테이너 id 를 돌려줍니다."""
+    t0 = time.time()
+    while cids:
+        for c in list(cids):
+            code = container_status(c).get("status_code")
+            if code == "FINISHED":
+                return c
+            if code in ("ERROR", "EXPIRED"):
+                cids.remove(c)
+        if time.time() - t0 >= timeout:
+            return None
+        time.sleep(10)
+    return None
+
+
 def upload_video(path, attempts=5, **params):
     """resumable 컨테이너를 만들고 파일을 직접 올립니다. 컨테이너 id 를 돌려줍니다.
 
@@ -59,6 +75,7 @@ def upload_video(path, attempts=5, **params):
     """
     data = Path(path).read_bytes()
     last = ""
+    pending = []
     for n in range(1, attempts + 1):
         res = api("POST", f"{IG_ID}/media", upload_type="resumable", **params)
         cid = res["id"]
@@ -81,7 +98,20 @@ def upload_video(path, attempts=5, **params):
             if ok:
                 print(f"  올림 {Path(path).name} → 컨테이너 {cid}")
                 return cid
-        print(f"    컨테이너 상태: {json.dumps(container_status(cid), ensure_ascii=False)}  {dbg}")
+        st = container_status(cid)
+        print(f"    컨테이너 상태: {json.dumps(st, ensure_ascii=False)}  {dbg}")
+        # rupload 가 400 을 돌려줘도 서버는 파일을 받아 처리를 이어가는 경우가 있습니다
+        # (12/16: 400 직후 컨테이너가 FINISHED, 12/18: 3분 넘게 IN_PROGRESS).
+        # 처리 중인 컨테이너는 버리지 않고 모아 두었다가, 매 시도 뒤와 마지막에 전부 다시 확인합니다.
+        # 끝난 것 하나만 돌려주므로 게시는 한 번만 됩니다.
+        if st.get("status_code") in ("IN_PROGRESS", "FINISHED"):
+            pending.append(cid)
+        done = finished(pending, 180 if n < attempts else 600)
+        if done:
+            print(f"    HTTP 400 였지만 컨테이너 처리 완료 → 이 컨테이너로 게시합니다 ({done})")
+            return done
+        if pending:
+            print(f"    처리 중인 컨테이너 {len(pending)}개는 계속 지켜보며 새 컨테이너로 다시 올립니다")
         last = f"HTTP {code}: {scrub(text[:300])}"
         if n < attempts:
             time.sleep(20 * n)
