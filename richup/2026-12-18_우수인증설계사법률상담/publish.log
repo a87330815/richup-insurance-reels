@@ -1,0 +1,19 @@
+  점검 <ig>: {"id": "17841453286591100", "media_count": 9, "username": "goodrich_richup"}
+  점검 <ig>/content_publishing_limit: {"data": [{"quota_usage": 0, "config": {"quota_total": 100, "quota_duration": 86400}}]}
+계정 17841453286591100 / 형식 reel / 게시 / 2026-12-18_우수인증설계사법률상담
+  업로드 1/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (4.7MB, 33초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+    컨테이너 상태: {"id": "18029644928776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
+    3분 기다려도 처리 중 → 새 컨테이너로 다시 올립니다
+  업로드 2/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (4.7MB, 33초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+    컨테이너 상태: {"id": "18029645465776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
+    3분 기다려도 처리 중 → 새 컨테이너로 다시 올립니다
+  업로드 3/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (4.7MB, 33초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+    컨테이너 상태: {"id": "18029646008776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
+    3분 기다려도 처리 중 → 새 컨테이너로 다시 올립니다
+  업로드 4/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (4.7MB, 34초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+    컨테이너 상태: {"id": "18029646236776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
+    3분 기다려도 처리 중 → 새 컨테이너로 다시 올립니다
+  업로드 5/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (4.7MB, 35초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+    컨테이너 상태: {"id": "18029647409776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
+    3분 기다려도 처리 중 → 새 컨테이너로 다시 올립니다
+업로드 실패 HTTP 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
