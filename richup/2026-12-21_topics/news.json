@@ -1,5 +1,5 @@
 {
- "made": "2026-12-20T23:29:19.440076+00:00",
+ "made": "2026-12-21T00:00:01.778668+00:00",
  "days": 21,
  "log": [
   "[뉴스] 'GA 설계사' → 30건 (hub)",
@@ -19,6 +19,30 @@
   "[뉴스] 'GA AI' → 30건 (hub)"
  ],
  "items": [
+  {
+   "date": "2026-12-21 08:50",
+   "query": "보험업감독규정 개정",
+   "title": "[심층분석] 현대해상 키 잡은 오너3세 정경선의 과제는?",
+   "desc": "여기에 금융위원회가 지난 11월 보험업감독규정을 개정해 2028년 1월부터 경영실태평가의 금리리스크 계량지표에 듀레이션갭을 반영하기로 하면서 ALM전략실의 역할도 커질 것이라는 관측이다. K-ICS 210.4%·기본자본 81.... ",
+   "url": "https://www.globalepic.co.kr/view.php?ud=2026122108425495197cc35ccc5c_29",
+   "naver": "https://www.globalepic.co.kr/view.php?ud=2026122108425495197cc35ccc5c_29"
+  },
+  {
+   "date": "2026-12-21 08:32",
+   "query": "보험 판매수수료",
+   "title": "[보험사 자본 전략②] 해약환급금 준비금 부담…3분기 만에 15조 증가",
+   "desc": "관리해온 보험사들은 적립에 따른 과세이연 효과가 줄어들면서 법인세를 더 내야 하는 상황이 벌어질 수도 있다. 금융당국은 이와 관련해 법인세 이연 방안도 검토하고 있다. 최근 금융당국이 판매 수수료를... ",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450538",
+   "naver": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450538"
+  },
+  {
+   "date": "2026-12-21 08:31",
+   "query": "보험 판매수수료",
+   "title": "주가 띄우려 보험 해약 대비 준비금까지 푸나",
+   "desc": "내년 1월부터 보험사가 설계사에게 주는 판매수수료를 여러 해에 나눠 주는 제도가 시행된다. 현재는 수수료 대부분을 계약 첫해에 몰아주는데 이를 직접 묶는 규제가 생기는 것이다. 금융위는 지난 8월만 해도 제도 개선... ",
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/21/7CZQGEXWWRHRJFMCBQIHXN6C7Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "naver": "https://n.news.naver.com/mnews/article/023/0004016568?sid=101"
+  },
   {
    "date": "2026-12-21 08:18",
    "query": "보험 판매중지",
@@ -102,14 +126,6 @@
   {
    "date": "2026-12-21 00:02",
    "query": "GA 설계사",
-   "title": "GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽",
-   "desc": "GA 역시 이를 기준으로 소속 설계사에 대한 수수료 지급기준을 마련해야 한다. 앞서 지난 11일 열린 판매수수료제도 안착 태스크포스(TF) 회의에서는 보험사와 GA 간 계약체결비용 정보 제공 방안을 논의했으나 합의에... ",
-   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94529",
-   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94529"
-  },
-  {
-   "date": "2026-12-21 00:02",
-   "query": "GA 설계사",
    "title": "일본 금융청·간토재무국, 대형 보험대리점 내부통제 강화 논의",
    "desc": "이번 행사는 지난 6월 개정 보험업법 시행으로 일정 규모 이상의 대형 보험대리점(특정대규모승합보험설계사, GA)에 내부관리 체계와 고객 대응 강화가 요구됨에 따라 마련됐다. 법 개정에 따른 실무상 어려움과 다른 GA의... ",
    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94409",
@@ -117,11 +133,11 @@
   },
   {
    "date": "2026-12-21 00:02",
-   "query": "법인보험대리점",
-   "title": "권혁웅·이경근 한화생명 대표, 정기보험·인출형 종신 주력 [700종신 이...",
-   "desc": "가입 7년 시점에 해약환급률이 100%에 이르는 ‘700종신’은 올해 상반기 생명보험사들의 법인보험대리점(GA) 주력 상품으로 떠올랐다. 그러나 지난 9월 금융감독원이 소비자가 종신보험을 저축성보험으로 오인할 수... ",
-   "url": "https://www.fntimes.com/html/view.php?ud=202612182259251260dd55077bc2_18",
-   "naver": "https://www.fntimes.com/html/view.php?ud=202612182259251260dd55077bc2_18"
+   "query": "GA 설계사",
+   "title": "GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽",
+   "desc": "GA 역시 이를 기준으로 소속 설계사에 대한 수수료 지급기준을 마련해야 한다. 앞서 지난 11일 열린 판매수수료제도 안착 태스크포스(TF) 회의에서는 보험사와 GA 간 계약체결비용 정보 제공 방안을 논의했으나 합의에... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94529",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94529"
   },
   {
    "date": "2026-12-21 00:02",
@@ -130,6 +146,14 @@
    "desc": "전속 판매조직뿐 아니라 법인보험대리점(GA) 등 외부 판매채널에 대한 보험회사의 관리도 강화해야 한다. 소비자보호를 충실히 실천하는 영업조직이 좋은 평가와 보상을 받을 수 있는 구조가 마련돼야 한다. 보험상품... ",
    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94506",
    "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94506"
+  },
+  {
+   "date": "2026-12-21 00:02",
+   "query": "법인보험대리점",
+   "title": "권혁웅·이경근 한화생명 대표, 정기보험·인출형 종신 주력 [700종신 이...",
+   "desc": "가입 7년 시점에 해약환급률이 100%에 이르는 ‘700종신’은 올해 상반기 생명보험사들의 법인보험대리점(GA) 주력 상품으로 떠올랐다. 그러나 지난 9월 금융감독원이 소비자가 종신보험을 저축성보험으로 오인할 수... ",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612182259251260dd55077bc2_18",
+   "naver": "https://www.fntimes.com/html/view.php?ud=202612182259251260dd55077bc2_18"
   },
   {
    "date": "2026-12-21 00:02",
@@ -462,18 +486,18 @@
   {
    "date": "2026-12-18 11:16",
    "query": "보험설계사 AI",
-   "title": "[금융권 이모저모]교보생명, 퇴직연금 평가 보험업계 1위…고용노동부...",
-   "desc": "그래픽=라이나생명 ◇라이나생명, 국내 보험사 최초 AI 비서 '피클'과 협력 추진 라이나생명은... 생명보험협회의 올해 3분기 사회공헌활동 공시에서 메트라이프생명은 국내 22개 생명보험사 가운데 보험재무설계사... ",
-   "url": "https://www.businessplus.kr/news/articleView.html?idxno=121698",
-   "naver": "https://www.businessplus.kr/news/articleView.html?idxno=121698"
-  },
-  {
-   "date": "2026-12-18 11:16",
-   "query": "보험설계사 AI",
    "title": "\"AI가 초급 업무 맡으면 신입은 어디서 배우나\"...숙명여대 AX 포럼",
    "desc": "임복영 AIA생명 DM영업부 이사는 보험 심사와 보험금 지급, 설계사 지원 사례를 들어 현장 관리자의 역할을 설명했다. 리더가 승인된 AI 도구를 먼저 써보고, 직원이 시도한 활용 사례를 팀의 학습 자료로 공유하자는... ",
    "url": "https://magazine.hankyung.com/job-joy/article/202612188505d",
    "naver": "https://magazine.hankyung.com/job-joy/article/202612188505d"
+  },
+  {
+   "date": "2026-12-18 11:16",
+   "query": "보험설계사 AI",
+   "title": "[금융권 이모저모]교보생명, 퇴직연금 평가 보험업계 1위…고용노동부...",
+   "desc": "그래픽=라이나생명 ◇라이나생명, 국내 보험사 최초 AI 비서 '피클'과 협력 추진 라이나생명은... 생명보험협회의 올해 3분기 사회공헌활동 공시에서 메트라이프생명은 국내 22개 생명보험사 가운데 보험재무설계사... ",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=121698",
+   "naver": "https://www.businessplus.kr/news/articleView.html?idxno=121698"
   },
   {
    "date": "2026-12-18 11:15",
@@ -909,9 +933,9 @@
   },
   {
    "date": "2026-12-17 14:41",
-   "query": "보험 판매수수료",
+   "query": "보험 불완전판매",
    "title": "DB생명, 금융소비자보호 실태평가 2회 연속 '양호'…보험 판매·민원관리...",
-   "desc": "GA는 여러 보험회사의 상품을 비교해 판매할 수 있다는 장점이 있지만 판매수수료 중심의 영업 경쟁이 과도해질 경우 소비자의 실제 보장 수요와 맞지 않는 상품 판매나 불완전판매, 부당한 계약 전환 등의 문제가 발생할... ",
+   "desc": "향후 DB생명의 소비자보호 정책이 실질적인 경영 성과로 이어지는지는 불완전판매율과 민원 발생률, 민원처리 기간, 보험계약 유지율, 보험금 지급 관련 분쟁 발생 추이 등을 통해 종합적으로 평가할 필요가 있다. DB생명... ",
    "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751003",
    "naver": "https://www.polinews.co.kr/news/articleView.html?idxno=751003"
   },
@@ -933,9 +957,9 @@
   },
   {
    "date": "2026-12-17 14:36",
-   "query": "보험 판매수수료",
+   "query": "GA 시책",
    "title": "수수료 분급제 앞둔 GA업계…보험계약 '유지율' 개선 총력",
-   "desc": "2027년 보험 판매수수료 분급제 시행을 앞두고 법인보험대리점(GA) 업계의 경쟁 기준이 달라질 전망이다. 기존에는 설계사 영입과 신계약 확대를 통한 외형 성장이 중요했다면 앞으로는 체결한 보험계약을 얼마나... ",
+   "desc": "설계사에게 지급하는 정착지원금과 각종 시책도 인력 확보의 주요 수단이었다. 다만 2026년 7월부터 GA 소속 설계사에게도 1200%룰이 확대 적용되면서 설계사에게 지급하는 초년도 모집수수료가 월납 보험료의 12배... ",
    "url": "https://www.newsway.co.kr/news/view?ud=2026121710570713882",
    "naver": "https://www.newsway.co.kr/news/view?ud=2026121710570713882"
   },
@@ -1694,6 +1718,14 @@
   {
    "date": "2026-12-14 00:02",
    "query": "보험 모집질서",
+   "title": "[기자의 눈] 검진 이후 중요한 것은 꾸준한 관리",
+   "desc": "내년에도 판매수수료 체계와 모집질서, 내부통제 등 보험시장의 신뢰를 회복하고 지속가능성을 높이기 위한 제도 개선이 예정돼 있다. 그러나 제도를 마련하는 것만으로 산업의 체질이 저절로 바뀌지는 않는다. 건강을... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94310",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94310"
+  },
+  {
+   "date": "2026-12-14 00:02",
+   "query": "보험 모집질서",
    "title": "[2026 소비자보호인증설계사 ― 축사] 보험대리점업계가 추구하는 '소비...",
    "desc": "설계사 ▲보험금 청구에 필요한 안내와 지원 등을 통해 고객의 정당한 권리가 소외되지 않도록 돕는 설계사 ▲투명하고 책임 있는 모집질서를 선도하는 품격 있는 전문가입니다. 체계적인 교육과정과 공정한 인증심사를... ",
    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94289",
@@ -1706,14 +1738,6 @@
    "desc": "인증을 받으려면 정규교육 8시간을 모두 이수해 출석 및 수강률 100%를 충족하고 전년도 불완전판매, 모집질서 위반, 보험사기 이력이 없어야 한다. 소속 법인보험대리점(GA) 재직 여부와 교육 이수 내역, 'e-클린보험서비스... ",
    "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94287",
    "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94287"
-  },
-  {
-   "date": "2026-12-14 00:02",
-   "query": "보험 모집질서",
-   "title": "[기자의 눈] 검진 이후 중요한 것은 꾸준한 관리",
-   "desc": "내년에도 판매수수료 체계와 모집질서, 내부통제 등 보험시장의 신뢰를 회복하고 지속가능성을 높이기 위한 제도 개선이 예정돼 있다. 그러나 제도를 마련하는 것만으로 산업의 체질이 저절로 바뀌지는 않는다. 건강을... ",
-   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94310",
-   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94310"
   },
   {
    "date": "2026-12-14 00:02",
@@ -2116,14 +2140,6 @@
    "naver": "https://www.raonnews.com/news/article.html?no=63500"
   },
   {
-   "date": "2026-12-09 14:56",
-   "query": "보험업감독규정 개정",
-   "title": "유동수 의원, 보험업법·금소법 개정안 대표발의… GA 수수료·광고 규제...",
-   "desc": "특히 GA의 규모와 영향력이 확대됐음에도 핵심 규제사항이 대통령령과 보험업 감독규정 등 하위 규정에 명시돼 있어 규제의 실효성과 제재 근거가 미흡하다는 설명이다. 보험업법 개정안은 보험사와 보험대리점 등이... ",
-   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94317",
-   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94317"
-  },
-  {
    "date": "2026-12-09 14:16",
    "query": "보험설계사 제재",
    "title": "보험대리점 '수수료 장사' 제동…유동수, 보험업법·금소법 개정 추진",
@@ -2378,14 +2394,6 @@
    "desc": "과도한 설계사 영입 경쟁과 무리한 보험영업 등을 방지하기 위한 목적이지만 문제는 여기에 정착지원금을 비롯해 시책(특별수당), 해약환급금 등이 모두 포함된다는 점이다. 지금껏 GA들은 설계사에게 높은 초기... ",
    "url": "https://www.fnnews.com/news/202611301829177837",
    "naver": "https://n.news.naver.com/mnews/article/014/0005611930?sid=101"
-  },
-  {
-   "date": "2026-11-30 08:42",
-   "query": "GA 시책",
-   "title": "[Epic Why] 국회 정무위는 왜 대형 GA 협상권에 제동거나",
-   "desc": "이런 사항을 법률에 명시하면 시책비·정착지원금처럼 비공식 경로로 이뤄지던 경쟁을 감독·공시 대상으로 끌어들일 수 있다는 긍정적 측면도 함께 인정했다. 보험GA협회는 사업비 조정이 계약 유지·관리 업무가... ",
-   "url": "https://www.globalepic.co.kr/view.php?ud=2026113008361874747cc35ccc5c_29",
-   "naver": "https://www.globalepic.co.kr/view.php?ud=2026113008361874747cc35ccc5c_29"
   }
  ]
 }
