@@ -99,6 +99,11 @@ jobs:
           ls -la "$D"
           python -c "import json,sys; s=json.load(open(sys.argv[1])); sys.exit(0 if s.get('ok') else 1)" "$D/status.json" \
             || { echo "::error::렌더 결과가 실패 상태입니다(status.json ok=false)"; exit 1; }
+          # 보류 표시(hold.json, 2026-12-09 지점장 지시)가 있는 폴더는 어떤 실행으로도 게시하지 않는다.
+          # 승인받아 다시 올리려면 contentagent-out 에서 그 폴더의 hold.json 을 지운 뒤 실행.
+          if [ -f "$D/hold.json" ]; then
+            echo "::error::보류 표시(hold.json)가 있는 폴더입니다 — 게시하지 않습니다"; cat "$D/hold.json"; exit 1
+          fi
           echo "D=$D" >> "$GITHUB_ENV"
 
       - name: 게시
