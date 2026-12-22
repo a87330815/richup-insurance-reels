@@ -1,0 +1,28 @@
+[확인] slide4.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] caption: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'tax form and calculator on desk' → OK unsplash / Unsplash / FIN
+  [사진] 02 'government document stamp paper' → OK unsplash / Unsplash / Museums Victoria
+  [사진] 03 'person reviewing receipts at desk' → OK unsplash / Unsplash / ergonofis
+  [사진] 04 'coins and notebook budget' → OK unsplash / Unsplash / Katie Harp
+  [사진] 05 'planner calendar notebook' → OK unsplash / Unsplash / Windows
+  [사진] 06 'office window morning' → OK unsplash / Unsplash / Dheeraj M
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 7.5초  내년 원천징수 삼 퍼센트→이 퍼센트, 보험설계사는 빠졌…
+  [TTS elevenlabs] 2/6 11.1초  소득세법 개정. 이천이십칠 년 일월 지급분부터 인적용역…
+  [TTS elevenlabs] 3/6 9.4초  설계사는 삼 퍼센트 유지. 보험모집인은 방문판매원 등과…
+  [TTS elevenlabs] 4/6 10.4초  얼마나 차이 나나. 월 오백만 원 기준으로 다른 업종은…
+  [TTS elevenlabs] 5/6 9.0초  현장 체크. 내년 분급제로 초기 수수료까지 줄면 초년차…
+  [TTS elevenlabs] 6/6 7.4초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 55초
+만든 파일:
+  contentagent/out/richup/2026-12-23_설계사원천징수3퍼센트유지/cards/01.png
+  contentagent/out/richup/2026-12-23_설계사원천징수3퍼센트유지/cards/02.png
+  contentagent/out/richup/2026-12-23_설계사원천징수3퍼센트유지/cards/03.png
+  contentagent/out/richup/2026-12-23_설계사원천징수3퍼센트유지/cards/04.png
+  contentagent/out/richup/2026-12-23_설계사원천징수3퍼센트유지/cards/05.png
+  contentagent/out/richup/2026-12-23_설계사원천징수3퍼센트유지/cards/06.png
+  contentagent/out/richup/2026-12-23_설계사원천징수3퍼센트유지/reel.mp4
+  contentagent/out/richup/2026-12-23_설계사원천징수3퍼센트유지/caption.txt
