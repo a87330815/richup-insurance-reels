@@ -1,0 +1,28 @@
+[확인] slide2.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] caption: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'documents comparison on office desk' → OK unsplash / Unsplash / Markus Spiske
+  [사진] 02 'blank paper and pen on wooden desk' → OK unsplash / Unsplash / Markus Spiske
+  [사진] 03 'three folders on table' → OK unsplash / Unsplash / Laika Notebooks
+  [사진] 04 'signature on paper document' → OK unsplash / Unsplash / Leon Seibert
+  [사진] 05 'two coffee cups on wooden table' → OK unsplash / Unsplash / shche_ team
+  [사진] 06 'office window morning' → OK unsplash / Unsplash / Dheeraj M
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 7.4초  대형 GA, 비슷한 상품 세 개 비교 설명 의무화 추진…
+  [TTS elevenlabs] 2/6 8.1초  십이월 이십사 일 발의. 보험 불완전판매를 막겠다는 보…
+  [TTS elevenlabs] 3/6 11.1초  세 개 이상 비교. 대형 GA는 같거나 비슷한 상품을 …
+  [TTS elevenlabs] 4/6 12.0초  형식적 확인서 금지. 비교 설명 없이 확인서만 받거나 …
+  [TTS elevenlabs] 5/6 9.7초  현장 체크. 설계사가 이직하거나 그만두면 고객에게 상담…
+  [TTS elevenlabs] 6/6 7.6초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 56초
+만든 파일:
+  contentagent/out/richup/2026-12-24_GA3개상품비교설명법안/cards/01.png
+  contentagent/out/richup/2026-12-24_GA3개상품비교설명법안/cards/02.png
+  contentagent/out/richup/2026-12-24_GA3개상품비교설명법안/cards/03.png
+  contentagent/out/richup/2026-12-24_GA3개상품비교설명법안/cards/04.png
+  contentagent/out/richup/2026-12-24_GA3개상품비교설명법안/cards/05.png
+  contentagent/out/richup/2026-12-24_GA3개상품비교설명법안/cards/06.png
+  contentagent/out/richup/2026-12-24_GA3개상품비교설명법안/reel.mp4
+  contentagent/out/richup/2026-12-24_GA3개상품비교설명법안/caption.txt
