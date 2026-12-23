@@ -1,0 +1,17 @@
+  점검 <ig>: {"id": "17841453286591100", "media_count": 10, "username": "goodrich_richup"}
+  점검 <ig>/content_publishing_limit: {"data": [{"quota_usage": 0, "config": {"quota_total": 100, "quota_duration": 86400}}]}
+계정 17841453286591100 / 형식 reel / 게시 / 2026-12-22_GA신계약최저DB규제
+  업로드 1/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (6.4MB, 32초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+    컨테이너 상태: {"id": "18030790265776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
+    처리 중인 컨테이너 1개는 계속 지켜보며 새 컨테이너로 다시 올립니다
+  업로드 2/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (6.4MB, 32초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+    컨테이너 상태: {"id": "18030790520776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
+    처리 중인 컨테이너 2개는 계속 지켜보며 새 컨테이너로 다시 올립니다
+  업로드 3/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (6.4MB, 32초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+    컨테이너 상태: {"id": "18030791318776220", "status": "In Progress: Media is still being processed.", "status_code": "IN_PROGRESS"}  {}
+    처리 중인 컨테이너 3개는 계속 지켜보며 새 컨테이너로 다시 올립니다
+  업로드 4/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (6.4MB, 32초) → HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+    컨테이너 상태: {"id": "18030791696776220", "status": "Finished: Media has been uploaded and it is ready to be published.", "status_code": "FINISHED"}  {}
+    HTTP 400 였지만 컨테이너 처리 완료 → 이 컨테이너로 게시합니다 (18030791696776220)
+처리 완료: 18030791696776220
+게시 완료: {"media_id": "17949705942395964", "permalink": "https://www.instagram.com/reel/DhR051WB1a4/", "format": "reel", "published_at_kst": "2026-12-23 14:00"}
