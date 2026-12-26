@@ -1,0 +1,7 @@
+  점검 <ig>: {"id": "17841453286591100", "media_count": 11, "username": "goodrich_richup"}
+  점검 <ig>/content_publishing_limit: {"data": [{"quota_usage": 0, "config": {"quota_total": 100, "quota_duration": 86400}}]}
+계정 17841453286591100 / 형식 reel / 게시 / 2026-12-21_우체국보험수수료개편
+  업로드 1/5 https://rupload.facebook.com/ig-api-upload/v27.0/<id> (5.1MB, 27초) → HTTP 200 {"success":true,"message":"Upload Successful."}
+  올림 reel.mp4 → 컨테이너 18031538294776220
+처리 완료: 18031538294776220
+게시 완료: {"media_id": "18244146118318636", "permalink": "https://www.instagram.com/reel/DhZ4NWYxNwL/", "format": "reel", "published_at_kst": "2026-12-26 17:03"}
