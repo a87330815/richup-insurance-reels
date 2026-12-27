@@ -1,0 +1,26 @@
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'stressed woman holding phone at desk' → OK unsplash / Unsplash / Siavash Pahlavan
+  [사진] 02 'office desk with laptop and headset' → OK unsplash / Unsplash / Geert Pieters
+  [사진] 03 'law books on shelf' → OK unsplash / Unsplash / Eilis Garvey
+  [사진] 04 'smartphone message screen blurred' → OK unsplash / Unsplash / Asterfolio
+  [사진] 05 'two coffee cups on wooden table' → OK unsplash / Unsplash / shche_ team
+  [사진] 06 'office window morning' → OK unsplash / Unsplash / Dheeraj M
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 7.2초  폭언, 성희롱 고객, 이제 GA가 상담을 끊어 줍니다.…
+  [TTS elevenlabs] 2/6 10.5초  십이월 이십육 일 보도. 한 GA가 설계사를 악성 고객…
+  [TTS elevenlabs] 3/6 10.0초  법의 빈자리. 보험업법의 고객응대직원 보호 의무는 보험…
+  [TTS elevenlabs] 4/6 11.6초  어떻게 막나. 비공개 채널로 신고하면 조직장이 녹취와 …
+  [TTS elevenlabs] 5/6 11.5초  현장 체크. 규제로 새 설계사 모시기가 어려워지자, G…
+  [TTS elevenlabs] 6/6 7.0초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 58초
+만든 파일:
+  contentagent/out/richup/2026-12-28_GA악성고객설계사보호/cards/01.png
+  contentagent/out/richup/2026-12-28_GA악성고객설계사보호/cards/02.png
+  contentagent/out/richup/2026-12-28_GA악성고객설계사보호/cards/03.png
+  contentagent/out/richup/2026-12-28_GA악성고객설계사보호/cards/04.png
+  contentagent/out/richup/2026-12-28_GA악성고객설계사보호/cards/05.png
+  contentagent/out/richup/2026-12-28_GA악성고객설계사보호/cards/06.png
+  contentagent/out/richup/2026-12-28_GA악성고객설계사보호/reel.mp4
+  contentagent/out/richup/2026-12-28_GA악성고객설계사보호/caption.txt
