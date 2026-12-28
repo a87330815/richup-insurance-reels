@@ -1,0 +1,31 @@
+[확인] title: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slide1.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slide3.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] caption: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] hashtags: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'office keys on desk with contract' → OK unsplash / Unsplash / Muhammet SAIN
+  [사진] 02 'blank paper and pen on wooden desk' → OK unsplash / Unsplash / Markus Spiske
+  [사진] 03 'empty modern office interior' → OK unsplash / Unsplash / Jose Losada
+  [사진] 04 'calculator and documents desk' → OK unsplash / Unsplash / FIN
+  [사진] 05 'planner calendar notebook' → OK unsplash / Unsplash / Windows
+  [사진] 06 'office window morning' → OK unsplash / Unsplash / Dheeraj M
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 5.9초  기준에 없는 수수료, 이제 주고받으면 안 됩니다. 사무…
+  [TTS elevenlabs] 2/6 11.4초  십이월 이십팔 일 발표. 금융당국이 보험사와 GA가 수…
+  [TTS elevenlabs] 3/6 8.7초  우회 지원도 금지. GA 사무실 임차료나 마케팅 비용을…
+  [TTS elevenlabs] 4/6 10.2초  기준은 어떻게. 수수료 규모와 지급 시기는 부당 승환을…
+  [TTS elevenlabs] 5/6 8.8초  현장 체크. 내년 일월 분급제는 예정대로 시행됩니다. …
+  [TTS elevenlabs] 6/6 7.4초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 52초
+만든 파일:
+  contentagent/out/richup/2026-12-29_수수료집행기준법제화/cards/01.png
+  contentagent/out/richup/2026-12-29_수수료집행기준법제화/cards/02.png
+  contentagent/out/richup/2026-12-29_수수료집행기준법제화/cards/03.png
+  contentagent/out/richup/2026-12-29_수수료집행기준법제화/cards/04.png
+  contentagent/out/richup/2026-12-29_수수료집행기준법제화/cards/05.png
+  contentagent/out/richup/2026-12-29_수수료집행기준법제화/cards/06.png
+  contentagent/out/richup/2026-12-29_수수료집행기준법제화/reel.mp4
+  contentagent/out/richup/2026-12-29_수수료집행기준법제화/caption.txt
