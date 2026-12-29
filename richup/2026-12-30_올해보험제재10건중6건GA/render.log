@@ -1,0 +1,31 @@
+[확인] slide2.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slide3.body: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] caption: '수수료' — 수수료 언급 — 숫자는 공개 자료 출처로만
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] unsplash 'judge gavel on wooden desk' 결과 없음
+  [사진] openverse 'judge gavel on wooden desk' 결과 없음
+  [사진] 01 'judge gavel on wooden desk' → OK unsplash / Unsplash / charlesdeluvio
+  [사진] 02 'declining bar chart on paper' → OK unsplash / Unsplash / Yusuf Onuk
+  [사진] 03 'signature on paper document' → OK unsplash / Unsplash / Leon Seibert
+  [사진] 04 'locked folder security concept' → OK unsplash / Unsplash / Zoshua Colah
+  [사진] 05 'planner calendar notebook' → OK unsplash / Unsplash / Windows
+  [사진] 06 'office window morning' → OK unsplash / Unsplash / Dheeraj M
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 8.4초  올해 보험 제재 백이십이 건, 십 건 중 육 건이 GA…
+  [TTS elevenlabs] 2/6 11.2초  십이월 삼십 일 보도. 금융감독원에 따르면 올해 보험업…
+  [TTS elevenlabs] 3/6 9.1초  자주 걸린 위반. 특별이익 제공, 다른 설계사 명의로 …
+  [TTS elevenlabs] 4/6 10.5초  가장 무거운 제재. 소속 설계사가 아닌 사람에게 모집 …
+  [TTS elevenlabs] 5/6 9.0초  현장 체크. 제재는 회사가 받지만, 시작은 설계사 한 …
+  [TTS elevenlabs] 6/6 7.9초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 56초
+만든 파일:
+  contentagent/out/richup/2026-12-30_올해보험제재10건중6건GA/cards/01.png
+  contentagent/out/richup/2026-12-30_올해보험제재10건중6건GA/cards/02.png
+  contentagent/out/richup/2026-12-30_올해보험제재10건중6건GA/cards/03.png
+  contentagent/out/richup/2026-12-30_올해보험제재10건중6건GA/cards/04.png
+  contentagent/out/richup/2026-12-30_올해보험제재10건중6건GA/cards/05.png
+  contentagent/out/richup/2026-12-30_올해보험제재10건중6건GA/cards/06.png
+  contentagent/out/richup/2026-12-30_올해보험제재10건중6건GA/reel.mp4
+  contentagent/out/richup/2026-12-30_올해보험제재10건중6건GA/caption.txt
