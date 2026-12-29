@@ -1,5 +1,5 @@
 {
- "made": "2026-12-30T08:24:56.511121+09:00",
+ "made": "2026-12-30T08:28:34.900903+09:00",
  "criteria": {
   "required": true,
   "max_age_days": 14,
@@ -3008,6 +3008,30 @@
   },
   {
    "type": "뉴스형",
+   "headline": "[메타리치 MRC의 보험 라운지] 설계사의 SNS 영업, 광고심의부터 챙겨야",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-28",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-28 (2일 전)",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)"
+   ],
+   "urls": [
+    "https://www.insnews.co.kr/news/articleView.html?idxno=94544"
+   ],
+   "titles": [
+    "[메타리치 MRC의 보험 라운지] 설계사의 SNS 영업, 광고심의부터 챙겨야"
+   ],
+   "id": "N115"
+  },
+  {
+   "type": "뉴스형",
    "headline": "[올해의 금융권 주요 뉴스 ③] 끊이지 않는 금융권 정보 유출… 보안 체...",
    "first_date": "2026-12-28",
    "latest_date": "2026-12-28",
@@ -3028,30 +3052,6 @@
    ],
    "titles": [
     "[올해의 금융권 주요 뉴스 ③] 끊이지 않는 금융권 정보 유출… 보안 체..."
-   ],
-   "id": "N115"
-  },
-  {
-   "type": "뉴스형",
-   "headline": "[메타리치 MRC의 보험 라운지] 설계사의 SNS 영업, 광고심의부터 챙겨야",
-   "first_date": "2026-12-28",
-   "latest_date": "2026-12-28",
-   "articles": 1,
-   "categories": [],
-   "score": 3,
-   "passed": false,
-   "reasons": [
-    "최신성 +3: 최근 보도 2026-12-28 (2일 전)",
-    "설계사·GA 직접 언급"
-   ],
-   "rejects": [
-    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)"
-   ],
-   "urls": [
-    "https://www.insnews.co.kr/news/articleView.html?idxno=94544"
-   ],
-   "titles": [
-    "[메타리치 MRC의 보험 라운지] 설계사의 SNS 영업, 광고심의부터 챙겨야"
    ],
    "id": "N116"
   },
