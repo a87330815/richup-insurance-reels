@@ -1,0 +1,26 @@
+[확인] slides: 본문 카드 4장 — 5~7장 권장
+  [사진] 공급자: naver → unsplash → openverse
+  [사진] 01 'empty meeting room with chairs' → OK unsplash / Unsplash / Petr
+  [사진] 02 'declining bar chart on paper' → OK unsplash / Unsplash / Yusuf Onuk
+  [사진] 03 'documents comparison on office desk' → OK unsplash / Unsplash / Markus Spiske
+  [사진] 04 'calculator and documents desk' → OK unsplash / Unsplash / FIN
+  [사진] 05 'planner calendar notebook' → OK unsplash / Unsplash / Windows
+  [사진] 06 'office window morning' → OK unsplash / Unsplash / Dheeraj M
+  [TTS] ElevenLabs 빠르기 1.2
+  [TTS elevenlabs] 1/6 5.5초  대형 GA 일흔 곳 중 쉰두 곳, 내부통제 '취약, 위…
+  [TTS elevenlabs] 2/6 12.6초  금감원 평가 결과. 금융감독원이 설계사 오백 명 이상 …
+  [TTS elevenlabs] 3/6 11.6초  무엇이 부족했나. 보험 리모델링 때 새 계약과 기존 계…
+  [TTS elevenlabs] 4/6 10.3초  기준이 깐깐해졌다. 올해는 체계가 있는지보다 실제로 작…
+  [TTS elevenlabs] 5/6 9.8초  현장 체크. 평가 결과는 금감원 검사 대상 선정에 쓰입…
+  [TTS elevenlabs] 6/6 7.4초  굿리치 리치업지점이 함께할 설계사를 모집합니다. 신입 …
+배경 사진 6/6장 (출처 photos/credits.json)
+음성: elevenlabs, 총 57초
+만든 파일:
+  contentagent/out/richup/2026-12-31_대형GA내부통제평가/cards/01.png
+  contentagent/out/richup/2026-12-31_대형GA내부통제평가/cards/02.png
+  contentagent/out/richup/2026-12-31_대형GA내부통제평가/cards/03.png
+  contentagent/out/richup/2026-12-31_대형GA내부통제평가/cards/04.png
+  contentagent/out/richup/2026-12-31_대형GA내부통제평가/cards/05.png
+  contentagent/out/richup/2026-12-31_대형GA내부통제평가/cards/06.png
+  contentagent/out/richup/2026-12-31_대형GA내부통제평가/reel.mp4
+  contentagent/out/richup/2026-12-31_대형GA내부통제평가/caption.txt

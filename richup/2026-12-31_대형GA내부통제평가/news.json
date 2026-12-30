@@ -1,0 +1,2383 @@
+{
+ "made": "2026-12-30T23:26:36.323423+00:00",
+ "days": 21,
+ "log": [
+  "[뉴스] 'GA 설계사' → 30건 (hub)",
+  "[뉴스] '법인보험대리점' → 30건 (hub)",
+  "[뉴스] '보험설계사 제재' → 30건 (hub)",
+  "[뉴스] '보험 판매수수료' → 30건 (hub)",
+  "[뉴스] '보험업감독규정 개정' → 30건 (hub)",
+  "[뉴스] '금감원 보험 제재' → 30건 (hub)",
+  "[뉴스] '보험 판매중지' → 30건 (hub)",
+  "[뉴스] '보험 절판' → 30건 (hub)",
+  "[뉴스] 'GA 시책' → 30건 (hub)",
+  "[뉴스] '보험 모집질서' → 30건 (hub)",
+  "[뉴스] '보험 불완전판매' → 30건 (hub)",
+  "[뉴스] '1200%룰' → 30건 (hub)",
+  "[뉴스] '보험설계사 AI' → 30건 (hub)",
+  "[뉴스] '보험 영업 AI' → 30건 (hub)",
+  "[뉴스] 'GA AI' → 30건 (hub)"
+ ],
+ "items": [
+  {
+   "date": "2026-12-31 07:56",
+   "query": "보험 판매수수료",
+   "title": "[오늘의 브릿지경제 1면] 공정위, 네이버·두나무 합병 불허⋯ 해당 시...",
+   "desc": "◆보험 판매수수료 분급제 내년 1월 시행…장기 계약유지 유도 금융위원회는 내년 1월 1일부터 보험 판매수수료를 최대 7년간 나눠 지급하는 분급제를 시행한다고 30일 밝혔다. 계약 초기에 수수료가 집중되는 기존... ",
+   "url": "https://www.viva100.com/article/20261230500871",
+   "naver": "https://www.viva100.com/article/20261230500871"
+  },
+  {
+   "date": "2026-12-31 07:18",
+   "query": "보험 불완전판매",
+   "title": "'행동하는 AI' 내달 뜬다···1분기 계좌이체·결제 실증",
+   "desc": "이후 검증 결과를 바탕으로 2단계에서는 ▲타인 계좌 이체 ▲정기예금·여행자보험 등 저위험 금융상품 추천·가입으로 범위를 넓힌다. ■ 판단·실행 분리···2월까지 'K-Agent' 표준 구축 AI 오작동과 불완전판매를 막기... ",
+   "url": "https://www.smartbizn.com/news/articleView.html?idxno=163971",
+   "naver": "https://www.smartbizn.com/news/articleView.html?idxno=163971"
+  },
+  {
+   "date": "2026-12-31 07:06",
+   "query": "GA 설계사",
+   "title": "신한라이프 천상영號 2년차, 시니어·AI 쌍끌이 성장 시동",
+   "desc": "특히 보험업계 최초로 도입된 자연어 기반 채팅 방식을 통해 설계사가 추천된 설계안을 손쉽게 수정할 수... 기존 상품그룹을 '솔루션그룹'으로 재편해 전속과 법인보험대리점(GA), 방카슈랑스 채널 간 전략 조율을... ",
+   "url": "https://www.jasm.co.kr/news/view/329547/?sc=Naver",
+   "naver": "https://www.jasm.co.kr/news/view/329547/?sc=Naver"
+  },
+  {
+   "date": "2026-12-31 07:00",
+   "query": "금감원 보험 제재",
+   "title": "[Who Is ?] 김남구 한국투자금융지주 대표이사 회장",
+   "desc": "한국투자증권을 자기자본 국내 1위 증권사로 키운 데 이어 카디프생명 인수로 생명보험업 진출을... 금감원은 한국투자증권이 가입자의 계약이전 요청 38건에 대해 보유자산 매도지시를 기한 안에 전달하지... ",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455220",
+   "naver": "https://www.businesspost.co.kr/BP?command=article_view&num=455220"
+  },
+  {
+   "date": "2026-12-31 06:56",
+   "query": "법인보험대리점",
+   "title": "신년사로 짚어본 재계 새해 화두 'AI 연결·사람·재투자'",
+   "desc": "29일에는 4대 경제단체와 중소·중견기업 단체 수장 6명, 김용태 한국보험대리점협회(GA협회) 회장이... 올해 중소기업 수출은 약 1200억달러로 사상 최대였지만 법인 파산과 연체율 상승이 겹친 만큼, 새해 사자성어로... ",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309546",
+   "naver": "https://www.financialpost.co.kr/news/articleView.html?idxno=309546"
+  },
+  {
+   "date": "2026-12-31 06:18",
+   "query": "법인보험대리점",
+   "title": "GA 내부통제 평가 문턱 높아졌는데…세부 내역은 '깜깜'",
+   "desc": "금융감독원이 법인보험대리점(GA)의 내부통제 실태평가 기준을 대폭 강화한 가운데 평가 결과 통보 방식을 놓고 업계에서 아쉬움의 목소리가 나오고 있다. 지난해와 달리 세부 평가 내역이 제공되지 않고 이의신청... ",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111200",
+   "naver": "http://www.fins.co.kr/news/articleView.html?idxno=111200"
+  },
+  {
+   "date": "2026-12-31 06:10",
+   "query": "GA 설계사",
+   "title": "보험판매사 따로 뒀다가… 실적악화에 고민 커진 생보사",
+   "desc": "하지만 첫해 수수료를 월 보험료의 12배 이내로 묶는 이른바 '1200%룰'이 지난 7월부터 GA 설계사에게도 적용되면서 차이가 좁혀졌다. 내년부터는 전속과 GA 설계사 모두 수수료 분급제를 적용받는다. 계약 초기에... ",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004477",
+   "naver": "https://it.chosun.com/news/articleView.html?idxno=3000000004477"
+  },
+  {
+   "date": "2026-12-31 06:10",
+   "query": "법인보험대리점",
+   "title": "[2027 금융입법 전망] 신산업에 질서, 금융사에 책임…내년 과제는",
+   "desc": "금융당국은 법인보험대리점(GA)과 가상자산사업자, 대부업체 등 현행 전자금융거래법상 보안 규율의 사각지대에 놓인 업권에 대해서도 금융보안 의무를 강화하는 방안을 검토하고 있다. 금융회사와 연계된 클라우드... ",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226808",
+   "naver": "https://www.kbanker.co.kr/news/articleView.html?idxno=226808"
+  },
+  {
+   "date": "2026-12-31 06:02",
+   "query": "법인보험대리점",
+   "title": "[2026년 한국 경제 뒤흔든 7대 사건] AI 해킹에 뚫린 금융 빗장…은행부...",
+   "desc": "법인보험대리점(GA)과 가상자산사업자 등으로 보안 관리 범위를 넓히고 2027년 디지털금융 안전법 제정도 추진한다. 금융권 관계자는 \"금융권은 민감정보를 다량 보유해 해킹 표적이 되기 쉽고 망분리 규제로 AI 도입도... ",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097989",
+   "naver": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097989"
+  },
+  {
+   "date": "2026-12-31 06:02",
+   "query": "보험 판매중지",
+   "title": "기술수출 ‘훈풍’·약가인하 ‘한파’…기로에 선 제약바이오산업 [20...",
+   "desc": "정부는 지난 3월 건강보험정책심의위원회(건정심)를 통해 제네릭(복제약)과 특허만료 의약품의 기본 약가... 기존 의약품 판매 수익을 신약개발에 재투자해 온 중소·중견 제약사들의 타격이 상대적으로 클 수 있다는... ",
+   "url": "https://www.kukinews.com/article/view/kuk202612300164?mtm_campaign=naver",
+   "naver": "https://www.kukinews.com/article/view/kuk202612300164?mtm_campaign=naver"
+  },
+  {
+   "date": "2026-12-31 06:00",
+   "query": "GA 설계사",
+   "title": "[2026 금융입법 결산] 혁신에 길 열고 불법에 빗장…올해 성과는",
+   "desc": "보험설계사와 보험대리점, 보험중개사 등의 결격 및 등록취소 사유에 보험사기방지 특별법 등 보험 관련 금융관계법률 위반이 추가됐다. 법인보험대리점(GA) 임원의 결격 기간도 관련 법률 위반 시 기존 3년에서 5년으로... ",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226807",
+   "naver": "https://www.kbanker.co.kr/news/articleView.html?idxno=226807"
+  },
+  {
+   "date": "2026-12-31 05:05",
+   "query": "보험 판매수수료",
+   "title": "놓친 실손보험금 앱으로 찾는다",
+   "desc": "보험설계사의 권유로 기존 보험을 해지하고 새 보험에 가입했다가 보험료가 오르거나 보장이 줄어드는 피해를 막기 위한 제도도 시행된다. 내년부터 설계사 판매수수료의 일부를 4년간 나눠 지급하고 2029년부터는 이를... ",
+   "url": "https://www.seoul.co.kr/news/economy/Insurance/2026/12/31/20261231031006?wlog_tag3=naver",
+   "naver": "https://n.news.naver.com/mnews/article/081/0003713714?sid=101"
+  },
+  {
+   "date": "2026-12-31 05:02",
+   "query": "보험 판매수수료",
+   "title": "중국차, 독일 딜러에 ‘마진 14%’ 주더니…판매량 급증",
+   "desc": "리스·금융·보험 등 독일 자동차 시장의 문법을 숙지해 대형 딜러와의 관계를 구축하는 것이 중요하다”... 딜러사로선 재고 부담을 덜지만 판매 대행 수수료만 받게 된다. 독일 경제지 한델스블라트에 따르면... ",
+   "url": "https://www.hani.co.kr/arti/economy/car/1294439.html",
+   "naver": "https://n.news.naver.com/mnews/article/028/0002839319?sid=103"
+  },
+  {
+   "date": "2026-12-31 05:00",
+   "query": "법인보험대리점",
+   "title": "[단독] 신한라이프 베트남, FC채널 출범 2년 10개월 만에 호치민 영업소...",
+   "desc": "신한라이프는 앞서 2024년 2월 개인 보험대리점 채널 FC채널을 공식 출범하고 호치민 1영업소를 주요 거점으로 운영해 왔다. 신한라이프 베트남법인 FC채널은 2024년 2월 약 100명으로 출범했다. 이후 1년 만인 2025년... ",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101198",
+   "naver": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101198"
+  },
+  {
+   "date": "2026-12-31 01:00",
+   "query": "보험 판매수수료",
+   "title": "실손보험 깜빡하고 못 받았다면…내년에 열어봐야 할 '이 앱'",
+   "desc": "생명보험협회·손해보험협회는 30일 이 같은 내용을 담은 '2027년 달라지는 보험 제도'를 안내했다. 당장 다음달 1일부터 판매수수료 분급제도가 시행된다. 판매수수료 일부를 계약이 유지되는 동안 분할 지급해... ",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300119&t=NN",
+   "naver": "https://n.news.naver.com/mnews/article/215/0001278068?sid=101"
+  },
+  {
+   "date": "2026-12-31 00:48",
+   "query": "보험설계사 제재",
+   "title": "'놓친 실손' 찾아준다…2027년 보험제도 뭐가 달라지나",
+   "desc": "건전한 보험 판매질서를 확립하기 위한 보험모집종사자 제재 수위도 높아진다. 3월 9일부터 보험설계사 등의 등록 결격사유에 적용되는 법률의 범위가 금융소비자보호법과 보험사기방지특별법, 형법 제347조(보험사기에... ",
+   "url": "https://www.apnews.kr/news/articleView.html?idxno=3054781",
+   "naver": "https://www.apnews.kr/news/articleView.html?idxno=3054781"
+  },
+  {
+   "date": "2026-12-31 00:31",
+   "query": "보험 판매수수료",
+   "title": "깜빡 놓친 실손보험금, 앱으로 찾아 청구한다",
+   "desc": "보험설계사가 받는 판매수수료 지급 방식도 바뀐다. 1월 1일 이후 맺는 보장성 보험부터 설계사는 수수료 일부를 계약 유지 기간 동안 나눠 받는다. 2027, 2028년에 맺은 계약은 4년, 2029년 이후 맺은 계약은 7년에 걸쳐... ",
+   "url": "https://www.donga.com/news/Economy/article/all/20261230/135293795/2",
+   "naver": "https://n.news.naver.com/mnews/article/020/0003773613?sid=101"
+  },
+  {
+   "date": "2026-12-30 22:56",
+   "query": "GA AI",
+   "title": "[12월30일 인사종합] 행정안전부 외",
+   "desc": "정인영 △ AI정보화전략실장 홍종호 △ 글로벌한국학사업실장 안근수 △ 국내한국학사업실장 조진한... 김영화 △ GA마케팅파트장 박수영 △ 인천GA사업단장 이재훈 △ 부산GA2사업단장 강대한 △ 일반보상부장 김종택... ",
+   "url": "https://www.dt.co.kr/article/12103300?ref=naver",
+   "naver": "https://n.news.naver.com/mnews/article/029/0003067151?sid=102"
+  },
+  {
+   "date": "2026-12-30 22:54",
+   "query": "보험 판매수수료",
+   "title": "내년부터 실손24서 '미청구 실손보험금' 찾는다..2027년 달라지는 보험...",
+   "desc": "지급하는 판매수수료 분급제도가 시행된다. 가입 이후에도 꾸준한 계약관리를 유도하기 위한 것이다. 3월 9일부터는 보험사기 전력자 등의 보험모집을 막기 위해... ",
+   "url": "http://www.breaknews.com/1265720",
+   "naver": "http://www.breaknews.com/1265720"
+  },
+  {
+   "date": "2026-12-30 22:00",
+   "query": "보험 판매수수료",
+   "title": "[심층] 배당 빗장 풀리고 보험료 오른다…보험사, 새해 수익개선 셈법은",
+   "desc": "내년 보험업계는 제도적 제약 완화로 주주환원 정책을 펼칠 수 있는 여지가 넓어질 전망이다. 다만 판매수수료 규제 강화와 신계약 성장 둔화 가능성 등을 고려하면 외형 확대보다는 내실 경영과 안정적인 현금 창출... ",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823551",
+   "naver": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823551"
+  },
+  {
+   "date": "2026-12-30 21:58",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 구축 순항...11월 'AI' 포스팅...",
+   "desc": "생성모델은 연구자가 정한 활성·물성 조건을 만족하도록 강화학습(RL)과 유전 알고리즘(GA)을 적용해 생성 방향을 이끈다. 새로 등장하는 AI 생성모델을 빠르게 도입할 수 있도록 마이크로서비스 기반 아키텍처를 적용해... ",
+   "url": "https://www.thebigdata.co.kr/view.php?ud=202612301320157717d0a8833aad_23",
+   "naver": "https://www.thebigdata.co.kr/view.php?ud=202612301320157717d0a8833aad_23"
+  },
+  {
+   "date": "2026-12-30 21:24",
+   "query": "보험 영업 AI",
+   "title": "[아듀 2026 금융결산-下] 실적 떠받치던 투자수익 '역풍'…보험·저축은...",
+   "desc": "AI 생성 이미지 2026년 금융권은 급변하는 대내외 경제 환경과 금융정책 변화 속에서 새로운 성장 동력을... 보험영업에서 남긴 이익은 줄었는데도 투자이익이 늘면서 전체 순이익은 13% 증가했다. 저축은행의 상반기... ",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519241",
+   "naver": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519241"
+  },
+  {
+   "date": "2026-12-30 21:00",
+   "query": "보험 판매수수료",
+   "title": "\"1~2년 지나면 소홀해져요\"…보험 팔고 나면 연락 '뚝'",
+   "desc": "금융당국이 이런 영업 관행을 바꾸기 위해 보험 판매수수료 지급 구조를 손질합니다. 소비자들이 체감하는 서비스에 변화가 생길지, 성낙윤 기자가 취재했습니다. <기자> 보험에 가입할 때는 하나부터 열까지 꼼꼼하게... ",
+   "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300117&t=NNv",
+   "naver": "https://n.news.naver.com/mnews/article/215/0001278058?sid=101"
+  },
+  {
+   "date": "2026-12-30 20:59",
+   "query": "보험 영업 AI",
+   "title": "[미리보는 이데일리 신문] 킹달러 VS 킹위안…G2 통화전쟁 격화",
+   "desc": "속 -우리금융, AI로 금융사고 불씨 찾아낸다 -“생활비 쪼들려”…연 18% 대부업 이용자76만 -보험 영업 수수료 7년 쪼개 준다…갈아태우기 꼼수 제동 △Global -전기차 새로 사면 260만원, 로봇 청소기도 10만원 지원 -지표... ",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=05664566645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "naver": "https://n.news.naver.com/mnews/article/018/0006433039?sid=101"
+  },
+  {
+   "date": "2026-12-30 20:30",
+   "query": "보험 판매수수료",
+   "title": "[더밸류 브리핑] 오늘의 손해보험사 소식...한화손해보험·NH농협손해보...",
+   "desc": "설계사 판매수수료의 일부를 계약이 유지되는 동안 나누어 지급해 가입 이후에도 꾸준한 계약관리를 유도한다. 2027~2028년에는 4년 분급, 2029년 1월부터는 7년 분급으로 단계적으로 시행한다. 보험사기 관련 제재도... ",
+   "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204914",
+   "naver": "http://www.thevaluenews.co.kr/news/view.php?idx=204914"
+  },
+  {
+   "date": "2026-12-30 20:02",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약개발 플랫폼 구축 속도…내년 상반기 완성 목표",
+   "desc": "분자 설계에는 연구자가 설정한 조건에 부합하는 물질을 생성할 수 있도록 강화학습(RL)과 유전 알고리즘(GA)이 적용됐다. 새로운 AI 생성모델을 신속하게 도입하고 연구과제별로 적합한 모델을 선택할 수 있는 시스템... ",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202612301927075055f34b3b3f63_12",
+   "naver": "https://www.lawissue.co.kr/view.php?ud=202612301927075055f34b3b3f63_12"
+  },
+  {
+   "date": "2026-12-30 18:52",
+   "query": "보험설계사 AI",
+   "title": "이석현 현대해상 대표, 태아보험 가입설계에 AI 접목…설계 소요 시간 ...",
+   "desc": "설계사는 AI가 작성한 설계안을 바탕으로 산모와 자녀의 보장 가운데 어디에 비중을 둘지, 희망 보험료 안에서 어떤 담보를 우선적으로 구성할지 고객과 상담할 수 있다. AI 고지심사로 가입 가능 여부 확인…1분 내... ",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612301603005472ed56b8e1f8_18",
+   "naver": "https://www.fntimes.com/html/view.php?ud=202612301603005472ed56b8e1f8_18"
+  },
+  {
+   "date": "2026-12-30 18:24",
+   "query": "법인보험대리점",
+   "title": "분급제가 뭐길래...KB손보, 철저 대응 부서장 52명 인사",
+   "desc": "이 와중에 KKB손해보험은 인사 카드로 법인보험대리점(GA) 영업조직과 인공지능 전환(AX) 실무조직을 재정비한 셈이다. 이날 KB손해보험은 내년 1월 1일자로 부서장 52명에 대한 인사를 단행한다고 발표했다. 신규 선임과... ",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309636",
+   "naver": "https://www.financialpost.co.kr/news/articleView.html?idxno=309636"
+  },
+  {
+   "date": "2026-12-30 18:24",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약 개발 플랫폼 '유니버스' 내년 상반기 구축",
+   "desc": "유한양행은 생성모델에 강화학습(RL)과 유전 알고리즘(GA)을 적용했다. 플랫폼은 마이크로서비스 기반 아키텍처로 구성해 새로운 AI 생성모델을 빠르게 도입하고 과제별로 적합한 모델을 선택할 수 있다. 유한양행은... ",
+   "url": "https://www.seoultimes.news/news/article.html?no=2000104213",
+   "naver": "https://www.seoultimes.news/news/article.html?no=2000104213"
+  },
+  {
+   "date": "2026-12-30 18:24",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 내년 상반기 구축 완료 목표",
+   "desc": "플랫폼의 생성모델은 연구자가 정한 활성·물성 목표에 맞춰 강화학습(RL)과 유전 알고리즘(GA)으로 분자 생성 방향을 조정한다. 마이크로서비스 구조로 만들어 새로 나오는 AI 생성모델을 빠르게 붙일 수 있고, 여러 모델... ",
+   "url": "https://www.betanews.net/article/view/beta202612300059",
+   "naver": "https://www.betanews.net/article/view/beta202612300059"
+  },
+  {
+   "date": "2026-12-30 18:19",
+   "query": "GA 설계사",
+   "title": "보험설계사 경쟁력, '계약 유지·관리'가 좌우",
+   "desc": "개편해 신인 발굴부터 현장 실습까지 이어지는 교육체계를 구축했다. GA업계 관계자는 \"설계사들이 고객에게 적합한 상품을 권유하고 계약 이후까지 관리할 수 있도록 체계적인 교육과 육성이 중요해지고 있다\"고 말했다.",
+   "url": "https://www.fnnews.com/news/202612301817462187",
+   "naver": "https://n.news.naver.com/mnews/article/014/0005626871?sid=101"
+  },
+  {
+   "date": "2026-12-30 18:19",
+   "query": "보험설계사 제재",
+   "title": "[새해 달라지는 보험 제도] 실손보험 미청구 진료 내역 한눈에 확인",
+   "desc": "보험사기 전력자의 보험설계사 등록을 막기 위한 제재도 강화된다. 예상치 못한 손실에도 보험금을 안정적으로 지급할 수 있도록 기본자본비율 규제가 도입된다. 기존에는 전체 가용자본으로 지급여력을 관리했지만... ",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026123018154857969",
+   "naver": "https://n.news.naver.com/mnews/article/082/0001414241?sid=101"
+  },
+  {
+   "date": "2026-12-30 18:12",
+   "query": "GA AI",
+   "title": "신약개발 전반에 AI 심는다…유한양행, '유니버스' 구축 순항",
+   "desc": "강화학습(RL)과 유전 알고리즘(GA)을 적용해 연구자가 설정한 활성과 물성 등 목표 조건에 부합하는 분자 구조를 생성하도록 했다. 신규 AI 생성모델을 신속하게 도입할 수 있는 마이크로서비스 기반 아키텍처도 적용해... ",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065604083604096",
+   "naver": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065604083604096"
+  },
+  {
+   "date": "2026-12-30 18:02",
+   "query": "GA 설계사",
+   "title": "보험설계사 수수료 '4년 분급제' 시행…2029년부터 최대 7년",
+   "desc": "보험사와 법인보험대리점(GA)의 설계사 위탁계약 및 수수료 지급·환수 관행을 점검하고 설계사의 수수료 수준과 소득 변화를 분석해 추가 개선 방안도 마련할 방침이다.",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331874",
+   "naver": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331874"
+  },
+  {
+   "date": "2026-12-30 17:52",
+   "query": "GA AI",
+   "title": "엔에프엔, AI HR 진단·분석 플랫폼으로 2년연속 기업대상",
+   "desc": "15년 이상의 경영 컨설팅 경험을 바탕으로 AI SaaS(서비스형 소프트웨어) 플랫폼 'GA(Global Assess)'를 자체 개발했다. GA는 데이터 분석으로 기업의 현재 역량을 진단하고 향후 성과를 예측해 경영진의 의사결정을... ",
+   "url": "https://www.mt.co.kr/industry/2026/12/30/2026123014524110571",
+   "naver": "https://n.news.naver.com/mnews/article/008/0005462154?sid=101"
+  },
+  {
+   "date": "2026-12-30 17:48",
+   "query": "보험 판매수수료",
+   "title": "[2027년 보험제도] 미청구 실손보험금 찾고 보험약관 쉬워진다",
+   "desc": "보험설계사 판매수수료 분할 지급제도가 시행되고 어린이놀이시설과 의료기관, 문신업자 등에 대한 배상책임보험 가입 의무도 확대된다. 30일 생명보험협회와 손해보험협회는 이 같은 내용을 담은 '2027년 달라지는... ",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2125265",
+   "naver": "http://www.4th.kr/news/articleView.html?idxno=2125265"
+  },
+  {
+   "date": "2026-12-30 17:48",
+   "query": "GA AI",
+   "title": "후보물질 수천 개 동시 계산...유한양행, AI 플랫폼 '유니버스' 완성 눈...",
+   "desc": "생성모델에는 강화학습(RL)과 유전 알고리즘(GA)을 적용해 연구자가 정한 활성·물성 조건에 맞춰 분자 구조를 유도하도록 했다. 시스템은 마이크로서비스 아키텍처를 채택해 신규 AI 생성모델을 빠르게 편입하고, 과제... ",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=146006",
+   "naver": "http://www.popcornnews.net/news/articleView.html?idxno=146006"
+  },
+  {
+   "date": "2026-12-30 17:44",
+   "query": "보험설계사 제재",
+   "title": "병원비 청구 깜빡했다면?…2027년 달라지는 보험제도",
+   "desc": "보험사기 전력자에 대한 보험모집 관련 제재도 강화된다. 3월 9일부터 보험설계사 등의 등록 결격사유에 적용되는 법률 범위가 확대되며, 법원 판결 등을 통해 결격사유가 객관적으로 확인된 경우 금융위원회의... ",
+   "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47660",
+   "naver": "http://www.financialreview.co.kr/news/articleView.html?idxno=47660"
+  },
+  {
+   "date": "2026-12-30 17:44",
+   "query": "금감원 보험 제재",
+   "title": "[현장에서]2026 금융권 마무리 키워드 '노조 반발'…새해에도 이어질까",
+   "desc": "한국은행과 예금보험공사 등 6개 기관 노조는 오는 31일 서울 광화문에서 지방 이전 반대 결의대회를 연다.... 간 제재 관련 이견 등에 대한 입장을 요구했다. 특히 금융위가 금감원의 예산권을 쥐고 있는 만큼 단체교섭에... ",
+   "url": "https://news.bizwatch.co.kr/article/finance/2026/12/30/0020",
+   "naver": "https://n.news.naver.com/mnews/article/648/0000053905?sid=101"
+  },
+  {
+   "date": "2026-12-30 17:42",
+   "query": "보험 불완전판매",
+   "title": "보험업계 고객신뢰 회복 경쟁…민원 처리 단축부터 약관 개선까지",
+   "desc": "민원 처리 속도뿐 아니라 보험금 지급 및 부지급 결정의 투명성과 불완전판매 예방, 반복 민원 감소 여부도 소비자보호 성과를 판단하는 기준이 돼야 한다. 고령층과 장애인 등 금융취약계층의 서비스 접근성을... ",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2125263",
+   "naver": "http://www.4th.kr/news/articleView.html?idxno=2125263"
+  },
+  {
+   "date": "2026-12-30 17:40",
+   "query": "보험 판매수수료",
+   "title": "[보험사 풍향계] 현대해상-변협, 운전자 대상 변호사 추천 역량↑ 外",
+   "desc": "설계사 판매수수료의 일부는 계약이 유지되는 동안 분할(2027~2028년 4년·29년부터 7년간) 지급되고, 보험설계사 등의 등록 결격사유는 확대된다. 기본자본 신지급여력제도(K-ICS·킥스) 비율도 시행된다. 보험사가 예상치... ",
+   "url": "https://www.ekn.kr/web/view.php?key=20261230022429700",
+   "naver": "https://www.ekn.kr/web/view.php?key=20261230022429700"
+  },
+  {
+   "date": "2026-12-30 17:38",
+   "query": "보험 불완전판매",
+   "title": "[고견을 듣는다] “세상은 절대 혼자 아냐… ‘사람 살리는 금융’으로...",
+   "desc": "기초보험, 기초대출, 기초저축으로 재기 지원 내년 ‘민생지킴크레딧’· 미취업 청년 특화... 최근 반복되는 금융사고와 불완전판매 문제를 볼 때, 금융산업의 소비자 보호 수준은 과거와 비교해 얼마나 발전했습니까?... ",
+   "url": "https://www.dt.co.kr/article/12103269?ref=naver",
+   "naver": "https://n.news.naver.com/mnews/article/029/0003067123?sid=110"
+  },
+  {
+   "date": "2026-12-30 17:36",
+   "query": "보험설계사 제재",
+   "title": "보험약관 쉬워지고 미청구 실손 확인도 가능…내년 달라지는 보험제도",
+   "desc": "3월 9일부터는 보험사기 전력자 등의 보험모집을 막기 위한 제재가 강화된다. 설계사 등록 결격사유에 적용되는 법률의 범위가 확대되고, 법원 판결 등으로 결격사유가 명확한 경우 청문절차를 생략해 등록을 취소할 수... ",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=373239",
+   "naver": "http://www.ftoday.co.kr/news/articleView.html?idxno=373239"
+  },
+  {
+   "date": "2026-12-30 17:32",
+   "query": "보험 판매수수료",
+   "title": "실손보험금 미청구 내역 확인하고 약관은 쉽게…내년 달라지는 보험제...",
+   "desc": "보험설계사 판매수수료 분급제와 보험사 기본자본비율 규제가 시행되고 키즈카페와 의료기관, 문신업자 등의 배상책임보험 가입 의무도 확대된다. 생명보험협회와 손해보험협회는 이 같은 내용을 담은 '2027년 달라지는... ",
+   "url": "https://www.dailian.co.kr/news/view/1734034/?sc=Naver",
+   "naver": "https://n.news.naver.com/mnews/article/119/0003172497?sid=101"
+  },
+  {
+   "date": "2026-12-30 17:30",
+   "query": "법인보험대리점",
+   "title": "[2027 금융전망]③ 보험업계, 4%대 경기 훈풍에도 ‘나홀로 한파’…금...",
+   "desc": "이에 따라 단기적으로 신계약 판매가 둔화하고 법인보험대리점(GA) 채널의 영업이 위축될 수 있다는 전망도 나온다. 업계 관계자는 “올해는 보험료 수입이 크게 늘었는데도 계리가정 현실화로 보험손익이 줄면서... ",
+   "url": "https://www.ceoscoredaily.com/page/view/2026121714385685730",
+   "naver": "https://www.ceoscoredaily.com/page/view/2026121714385685730"
+  },
+  {
+   "date": "2026-12-30 17:30",
+   "query": "보험 판매수수료",
+   "title": "보험설계사 먹튀 방지…수수료 7년간 나눠 지급",
+   "desc": "보험사들이 설계사 판매수수료를 올려주는 등 사업비를 확대해 보험 판매를 늘린 배경이다. 지난해 국내 보험사의 모집 수수료 지급액은 약 27조3000억원으로 IFRS17 도입 직전인 2022년(16조원)보다 10조원 넘게 뛰었다.... ",
+   "url": "https://www.hankyung.com/article/2026123018311",
+   "naver": "https://n.news.naver.com/mnews/article/015/0005371532?sid=101"
+  },
+  {
+   "date": "2026-12-30 17:30",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약개발 플랫폼 ‘유니버스’ 내년 상반기 완성…후보물...",
+   "desc": "투데이e코노믹 = 이혜진 기자 | 유한양행이 자체 인공지능(AI) 신약개발 통합 플랫폼 ‘Yu-NIVUS(유니버스)... 플랫폼에는 강화학습(RL)과 유전알고리즘(GA) 등 최적화 기법도 적용된다. 실험과 분석에서 얻은 데이터가 다시 설계... ",
+   "url": "https://www.todayeconomic.com/news/article.html?no=33518",
+   "naver": "https://www.todayeconomic.com/news/article.html?no=33518"
+  },
+  {
+   "date": "2026-12-30 17:26",
+   "query": "법인보험대리점",
+   "title": "이준호 아이에프에이 대표, '사람 살리는 금융' 릴레이 캠페인 참여",
+   "desc": "법인보험대리점(GA) 아이에프에이(iFA)는 이준호 대표가 서민금융진흥원이 주관하는 '사람 살리는 금융' 릴레이 캠페인에 동참했다고 30일 밝혔다. 이 대표는 김용태 보험GA협회 회장의 지목을 받아 임직원들과 함께... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94780",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94780"
+  },
+  {
+   "date": "2026-12-30 17:26",
+   "query": "보험 판매수수료",
+   "title": "놓친 실손보험금 앱으로 찾는다…내년 달라지는 보험제도",
+   "desc": "보험설계사의 권유로 기존 보험을 해지하고 새 보험에 가입했다가 보험료가 오르거나 보장이 줄어드는 피해를 막기 위한 제도도 시행된다. 내년부터 설계사 판매수수료의 일부를 4년간 나눠 지급하고 2029년부터는 이를... ",
+   "url": "https://www.seoul.co.kr/news/economy/2026/12/30/20261230500248?wlog_tag3=naver",
+   "naver": "https://n.news.naver.com/mnews/article/081/0003713611?sid=101"
+  },
+  {
+   "date": "2026-12-30 17:22",
+   "query": "GA AI",
+   "title": "[N-제약Bio] DK센텔리안, 새해 맞이 한정판 ‘리락쿠마 콜라보 에디션’...",
+   "desc": "유니버스의 생성모델은 활성, 물성 등 연구자가 설정한 목표 조건을 만족하도록 강화학습(RL)과 유전 알고리즘(GA)을 적용해 생성 방향을 유도한다. 특히 새롭게 등장하는 AI 생성모델을 빠르게 도입할 수 있는... ",
+   "url": "https://theviewers.co.kr/View.aspx?No=4380524",
+   "naver": "https://theviewers.co.kr/View.aspx?No=4380524"
+  },
+  {
+   "date": "2026-12-30 17:16",
+   "query": "법인보험대리점",
+   "title": "KB손보, 분급제 앞두고 부서장 52명 인사…GA 영업·AX 현장 재정비",
+   "desc": "KB손해보험이 내년 보험 판매수수료 분급제 시행을 앞두고 법인보험대리점(GA) 영업조직과 인공지능 전환(AX) 실무조직을 재정비한다. 30일 보험업계에 따르면 KB손해보험은 내년 1월 1일자로 부서장 52명에 대한 인사를... ",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908659",
+   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=908659"
+  },
+  {
+   "date": "2026-12-30 17:10",
+   "query": "GA AI",
+   "title": "KB손해보험, 2027년 부서장 인사… 신규 선임 26명·이동 26명",
+   "desc": "김영화 ▲GA마케팅파트장 박수영 ▲인천GA사업단장 이재훈 ▲부산GA2사업단장 강대한 ▲일반보상부장... AI데이터본부를 그 산하에 두고, 전사 업무 프로세스 재설계를 맡을 프로세스혁신파트도 만들었다. 장기보상... ",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=192965",
+   "naver": "http://www.kdfnews.com/news/articleView.html?idxno=192965"
+  },
+  {
+   "date": "2026-12-30 17:08",
+   "query": "보험 판매수수료",
+   "title": "[새해 달라지는 것들-금융·가상자산] 전세대출부터 보험금 청구까지…...",
+   "desc": "보험설계사에게 지급하는 판매수수료 체계도 바뀐다. 내년 1월부터 판매수수료를 선지급수수료와 유지관리수수료로 구분하고, 계약이 유지되는 동안 유지관리수수료를 매월 나눠 지급한다. 설계사의 계약 관리 책임을... ",
+   "url": "http://www.paxetv.com/news/articleView.html?idxno=290645",
+   "naver": "http://www.paxetv.com/news/articleView.html?idxno=290645"
+  },
+  {
+   "date": "2026-12-30 17:08",
+   "query": "보험 판매수수료",
+   "title": "새해부터 보험설계사 수수료 최대 4년에 걸쳐 지급",
+   "desc": "금융위원회는 내년 1월 1일부터 이 같은 보험 판매 수수료 분할 지급 제도를 시행한다고 30일 밝혔다. 자동차보험과 일반 손해보험을 제외한 신규 보장성 보험 계약이 대상이다. 판매 수수료는 계약 초기에 지급하는... ",
+   "url": "https://www.chosun.com/economy/economy_general/2026/12/30/Q3IYYCMKSRESJARLV34Q6TRPW4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "naver": "https://n.news.naver.com/mnews/article/023/0004018396?sid=101"
+  },
+  {
+   "date": "2026-12-30 17:08",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 내년 상반기 구축",
+   "desc": "플랫폼에는 연구자가 설정한 활성과 물성 등 목표 조건에 맞춰 분자 구조를 생성하는 AI 모델이 적용된다. 강화학습(RL)과 유전 알고리즘(GA)을 활용해 목표에 부합하는 분자 설계를 유도한다. 또 마이크로서비스 기반... ",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908655",
+   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=908655"
+  },
+  {
+   "date": "2026-12-30 17:06",
+   "query": "GA AI",
+   "title": "신약 후보 수천개 한 번에…제약사 AI 플랫폼 경쟁",
+   "desc": "분자를 설계하는 AI 생성모델에는 강화학습(RL)과 유전 알고리즘(GA)을 적용했다. 강화학습은 연구자가 설정한 목표에 가까운 결과에 높은 보상을 부여해 AI가 원하는 특성을 갖춘 분자를 설계하도록 유도하는 방식이다.... ",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2125213",
+   "naver": "http://www.4th.kr/news/articleView.html?idxno=2125213"
+  },
+  {
+   "date": "2026-12-30 17:04",
+   "query": "보험설계사 제재",
+   "title": "새해 보험제도 개편…실손 미청구액 한눈에",
+   "desc": "보험사기 전력자의 보험설계사 등록을 제한하기 위한 제재도 강화된다. 보험사의 재무건전성을 관리하는 규제에는 기본자본비율이 새롭게 도입된다. 기존에는 전체 가용자본을 기준으로 지급여력을 관리했지만 앞으로는... ",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331864",
+   "naver": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331864"
+  },
+  {
+   "date": "2026-12-30 17:02",
+   "query": "보험 판매수수료",
+   "title": "[업앤다운]보험주 하락 우세…에이플러스에셋 3.24%↓",
+   "desc": "생명보험협회와 손해보험협회는 ‘2027년 달라지는 보험 제도’ 발표에 이어 ‘보험 판매수수료 분급제’ 시행을 안내했다. 보험개발원은 승진과 보직 인사를 발표했다. 농협금융지주... ",
+   "url": "https://www.nspna.com/news/?mode=view&newsid=842948",
+   "naver": "https://www.nspna.com/news/?mode=view&newsid=842948"
+  },
+  {
+   "date": "2026-12-30 17:01",
+   "query": "GA 설계사",
+   "title": "“보험 팔고 수수료 한꺼번에 못 받는다”…내년부터 최대 7년 분할 지...",
+   "desc": "7월에는 GA 소속 설계사에게도 이른바 ‘1200%룰’을 확대 적용했다. 1200%룰은 보험계약 첫해 지급하는 판매수수료를 월 보험료의 12배 이내로 제한하는 규정이다. 금융위와 금감원은 생명보험협회, 손해보험협회... ",
+   "url": "https://www.ddaily.co.kr/page/view/2026123017000231913",
+   "naver": "https://n.news.naver.com/mnews/article/138/0002253819?sid=101"
+  },
+  {
+   "date": "2026-12-30 16:56",
+   "query": "GA AI",
+   "title": "유한양행, 내년 상반기 AI 신약개발 플랫폼 ‘유니버스’ 구축 완료",
+   "desc": "‘유니버스’의 생성모델은 강화학습(RL)과 유전 알고리즘(GA)을 활용해 연구자가 설정한 활성과 물성 등의 목표 조건에 맞춰 분자 설계 방향을 조정한다. 또 새로운 AI 생성모델을 신속하게 도입할 수 있는... ",
+   "url": "https://www.swtvnews.com/news/newsview.php?ncode=1065597153931466",
+   "naver": "https://www.swtvnews.com/news/newsview.php?ncode=1065597153931466"
+  },
+  {
+   "date": "2026-12-30 16:54",
+   "query": "보험 불완전판매",
+   "title": "금융권, AI 위험관리도 공시…생물다양성까지 확대",
+   "desc": "AI 거버넌스는 AI 개발과 활용 과정에서 발생할 수 있는 오류와 편향, 개인정보 침해, 불완전판매 등의... NH농협금융지주도 5월 AI 거버넌스 수립 착수보고회를 열고 연내 통합 관리체계 구축을 목표로 은행·보험·증권... ",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2125251",
+   "naver": "http://www.4th.kr/news/articleView.html?idxno=2125251"
+  },
+  {
+   "date": "2026-12-30 16:52",
+   "query": "GA 설계사",
+   "title": "대형 GA 중심, 시장 재편···4년 분급제 '코앞'",
+   "desc": "지난 7월 GA 소속 설계사 1200%룰 확대 적용에 이은 후속 개편으로, 오는 2029년에는 분급 기간이 최장 7년으로 확대된다. ◆4년 분급 기간 유지관리수수료, 계약체결비용의 월 1.5% 세부적으로 살펴보면 4년 분급 기간... ",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=271371",
+   "naver": "http://www.finomy.com/news/articleView.html?idxno=271371"
+  },
+  {
+   "date": "2026-12-30 16:51",
+   "query": "GA AI",
+   "title": "[인사] 교육부 외",
+   "desc": "정인영 △AI정보화전략실장 홍종호 △글로벌한국학사업실장 안근수 △국내한국학사업실장 조진한... 김영화 △GA마케팅파트장 박수영 △인천GA사업단장 이재훈 △부산GA2사업단장 강대한 △일반보상부장 김종택... ",
+   "url": "https://www.hankookilbo.com/news/article/A2026123016410005339?did=NA",
+   "naver": "https://n.news.naver.com/mnews/article/469/0000974571?sid=102"
+  },
+  {
+   "date": "2026-12-30 16:42",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약개발 플랫폼 구축 순항…내년 상반기 완성",
+   "desc": "플랫폼의 생성모델에는 강화학습(RL)과 유전 알고리즘(GA)이 적용된다. 연구자가 설정한 활성과 물성 등의 목표 조건을 충족하도록 분자 생성 방향을 유도하는 방식이다. 특히 새로운 AI 생성모델을 신속하게 도입할 수... ",
+   "url": "https://www.mediapen.com/news/view/1148068",
+   "naver": "https://www.mediapen.com/news/view/1148068"
+  },
+  {
+   "date": "2026-12-30 16:41",
+   "query": "GA 설계사",
+   "title": "굿리치, 보신각서 '종신보험의 종' 나눈다…연말 이벤트 예고",
+   "desc": "한편 굿리치는 보험상품 비교·분석과 보험금 청구 지원 등을 제공하는 인슈어테크 기반 GA다. 생명보험협회 법인보험대리점 비교공시 기준 지난 6월 말 소속 설계사는 5635명이며, 전국 98개 지점을 운영하고 있다.",
+   "url": "https://www.newsis.com/view/NISX20261230_0003929891",
+   "naver": "https://n.news.naver.com/mnews/article/003/0014415766?sid=101"
+  },
+  {
+   "date": "2026-12-30 16:32",
+   "query": "GA AI",
+   "title": "제약업계 '리락쿠마 콜라보 에디션' 출시·AI 신약개발 플랫폼 '유니버...",
+   "desc": "유니버스의 생성모델은 활성, 물성 등 연구자가 설정한 목표 조건을 만족하도록 강화학습(RL)과 유전 알고리즘(GA)을 적용해 생성 방향을 유도한다. 특히 새롭게 등장하는 AI 생성모델을 빠르게 도입할 수 있는... ",
+   "url": "https://www.wsobi.com/news/articleView.html?idxno=401018",
+   "naver": "https://www.wsobi.com/news/articleView.html?idxno=401018"
+  },
+  {
+   "date": "2026-12-30 16:30",
+   "query": "보험 모집질서",
+   "title": "깜빡한 실손보험금 찾아준다…새해 달라지는 보험제도",
+   "desc": "장에 보험료와 보장 내용, 예상 해약환급금 등 주요 계약정보를 담은 요약표가 신설된다. 보험 판매질서... 보험사기 전력자의 보험모집 시장 진입을 제한하기 위한 설계사 등록 결격사유도 확대된다. 보험사의... ",
+   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=132071",
+   "naver": "https://www.ntoday.co.kr/news/articleView.html?idxno=132071"
+  },
+  {
+   "date": "2026-12-30 16:28",
+   "query": "GA AI",
+   "title": "[제약+] 유한양행, AI 신약개발 플랫폼 구축 外",
+   "desc": "분자 생성모델에는 강화학습(RL)과 유전 알고리즘(GA)을 적용해 연구자가 설정한 활성과 물성 등 목표 조건에 부합하는 분자 구조를 설계하도록 했다. 또 신규 AI 생성모델을 신속하게 도입할 수 있도록 마이크로서비스... ",
+   "url": "https://news.dealsitetv.com/articles/180740",
+   "naver": "https://news.dealsitetv.com/articles/180740"
+  },
+  {
+   "date": "2026-12-30 16:20",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 구축 진행",
+   "desc": "유니버스의 생성모델은 활성, 물성 등 연구자가 설정한 목표 조건을 만족하도록 강화학습(RL)과 유전 알고리즘(GA)을 적용해 생성 방향을 유도한다. 새롭게 등장하는 AI 생성모델을 빠르게 도입할 수 있는 마이크로서비스... ",
+   "url": "https://www.medigatenews.com/news/2305987446",
+   "naver": "https://www.medigatenews.com/news/2305987446"
+  },
+  {
+   "date": "2026-12-30 16:19",
+   "query": "보험 불완전판매",
+   "title": "예보 4급 이어 5급 직원도 세종 이전 철회 촉구",
+   "desc": "아울러 동양증권 기업어음(CP) 불완전판매와 저축은행 부실 사태, MG손해보험 정리 경험을 언급하며, 지방 이전으로 부실 금융회사 정리 절차가 지연되면 예보기금 소요 규모가 늘고 결국 예금자와 금융회사의... ",
+   "url": "https://www.yna.co.kr/view/AKR20261230143000002?input=1195m",
+   "naver": "https://n.news.naver.com/mnews/article/001/0016528573?sid=101"
+  },
+  {
+   "date": "2026-12-30 16:12",
+   "query": "GA 설계사",
+   "title": "보험 수수료 최대 7년에 걸쳐 지급… 계약 장기 유지가 관건",
+   "desc": "불합리한 부담이 없도록 수수료 지급 수준과 소득 변화를 면밀히 살필 예정이다. 보험회사와 GA의 위탁계약 및 수수료 지급·환수 관행을 점검해 불합리한 영업 환경을 개선하는 등 설계사 권익 보호에도 힘쓸 방침이다.",
+   "url": "https://magazine.hankyung.com/business/article/202612301521b",
+   "naver": "https://n.news.naver.com/mnews/article/050/0000115124?sid=101"
+  },
+  {
+   "date": "2026-12-30 16:11",
+   "query": "법인보험대리점",
+   "title": "[금융 포커스] 수수료 경쟁 누르던 보험 준비금 푸는데…통제법은 아직...",
+   "desc": "계약 첫해 수수료를 월 보험료의 12배 이내로 제한하는 '1200%룰'은 2026년 7월 여러 보험사 상품을 함께 파는 법인보험대리점(GA)으로 확대됐다. 이와 별도로 2027년 1월부터는 수수료를 한꺼번에 주지 않고 여러 해에 나눠... ",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751967",
+   "naver": "https://www.polinews.co.kr/news/articleView.html?idxno=751967"
+  },
+  {
+   "date": "2026-12-30 16:07",
+   "query": "GA 설계사",
+   "title": "내년부터 보험설계사 수수료 4년 분급…“계약 유지율 높인다”",
+   "desc": "아울러 판매수수료 지급수준과 소득 변화를 살피고, 보험사와 법인보험대리점(GA)의 설계사 위탁계약과 수수료 지급·환수 관행을 점검해 개선방안도 마련할 계획이다.",
+   "url": "https://biz.heraldcorp.com/article/10984410?ref=naver",
+   "naver": "https://n.news.naver.com/mnews/article/016/0002743532?sid=101"
+  },
+  {
+   "date": "2026-12-30 16:06",
+   "query": "보험업감독규정 개정",
+   "title": "현대해상·한화손보도 수혜 기대… 보험주 주주환원 물꼬 트이나",
+   "desc": "금융당국은 2027년 1월 중 보험업감독규정 개정을 마무리하고 2026년 연말 결산부터 개선된 제도를 적용할 예정이다. 제도 시행 이후 보험사들의 실제 결산 수치와 배당정책이 확인되면 보험업종 내에서도 종목별 주가... ",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519307",
+   "naver": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519307"
+  },
+  {
+   "date": "2026-12-30 16:04",
+   "query": "보험 판매중지",
+   "title": "내년 실손24 앱서 미청구 보험금 확인…키즈카페 보험 의무화",
+   "desc": "|중앙이코노미뉴스 정재혁 기자|생명보험협회와 손해보험협회는 소비자 편의와 판매질서, 보험사 건전성 등... 사용중지 또는 영업소 폐쇄 처분을 받을 수 있다. 공장화재보험은 다음달부터 계약 이후 소화설비를... ",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=574334",
+   "naver": "https://www.joongangenews.com/news/articleView.html?idxno=574334"
+  },
+  {
+   "date": "2026-12-30 16:03",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약 플랫폼 '유니버스' 내년 상반기 구축 완료",
+   "desc": "유니버스의 생성 모델에는 강화학습(RL)과 유전 알고리즘(GA)을 적용해 활성·물성 등 연구자가 설정한 목표 조건을 만족하도록 생성 방향을 유도한다. 특히 새롭게 등장하는 AI 생성 모델을 빠르게 도입할 수 있는... ",
+   "url": "https://www.etnews.com/20261230000385",
+   "naver": "https://n.news.naver.com/mnews/article/030/0003502416?sid=105"
+  },
+  {
+   "date": "2026-12-30 16:02",
+   "query": "GA 설계사",
+   "title": "호텔 숙박에 방문재활까지…손보사, 보험금 넘어 환자 돌봄 '각축'",
+   "desc": "여러 보험사의 건강보험을 한자리에서 비교하는 법인보험대리점(GA)에서도 돌봄 서비스는 상품을 설명하는 데 쓰일 수 있다. 진단비와 월 보험료가 비슷하다면 숙박이나 퇴원 후 돌봄은 설계사가 고객에게 특정 상품을... ",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=373211",
+   "naver": "http://www.ftoday.co.kr/news/articleView.html?idxno=373211"
+  },
+  {
+   "date": "2026-12-30 16:00",
+   "query": "GA 설계사",
+   "title": "동양·ABL생명, 핵심 임원 4명 교차 인사…55조 통합 보험사 출범 속도",
+   "desc": "김 상무는 동양생명 상품전략팀장과 GA영업2본부장, 상품본부장 등을 거쳤다. 동양생명도 ABL생명... ABL생명은 내년 전속 설계사 4000명 확보와 인공지능(AI) 영업지원시스템 도입, 통합 연계 상품 출시를 주요 경영과제로... ",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908635",
+   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=908635"
+  },
+  {
+   "date": "2026-12-30 15:56",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 구축…내년 상반기 완료",
+   "desc": "특히 강화학습(RL)과 유전 알고리즘(GA)을 접목해 연구자가 원하는 활성·물성 조건에 맞춘 분자 설계가 가능하며 AI 모델을 신속하게 적용할 수 있는 유연한 마이크로서비스 구조를 갖췄다. 유한양행은 이를 일부 전문... ",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=733840",
+   "naver": "https://www.cstimes.com/news/articleView.html?idxno=733840"
+  },
+  {
+   "date": "2026-12-30 15:54",
+   "query": "GA 설계사",
+   "title": "보험 판매수수료, 내년부터 계약 유지 따라 나눠 준다",
+   "desc": "앞서 3월에는 판매수수료 비교공시를, 7월에는 법인보험대리점(GA) 소속 설계사에 대한 1200%룰 확대를 시행했다. <왜 바꾸나> 보험계약을 오래 유지할 유인을 높이기 위해서다. 그동안 보험설계사는 판매수수료 대부분을... ",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226811",
+   "naver": "https://www.kbanker.co.kr/news/articleView.html?idxno=226811"
+  },
+  {
+   "date": "2026-12-30 15:54",
+   "query": "GA AI",
+   "title": "유한양행, AI로 신약후보물질 수천개 동시 평가 … 내년 상반기 자체 플...",
+   "desc": "플랫폼의 생성모델에는 강화학습(RL)과 유전 알고리즘(GA)이 적용됐다. 연구자가 설정한 약효와 물성 등 목표 조건에 부합하도록 분자 구조의 생성 방향을 유도한다. 새로운 AI 생성모델을 신속하게 도입할 수 있는... ",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050283.html",
+   "naver": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050283.html"
+  },
+  {
+   "date": "2026-12-30 15:52",
+   "query": "GA AI",
+   "title": "유한양행, 자체 AI 신약개발 플랫폼 내년 상반기 구축 완료",
+   "desc": "유니버스에는 연구자가 설정한 조건에 적합한 분자 구조를 생성할 수 있도록 강화학습(RL)과 유전 알고리즘(GA) 기술이 적용됐다. 새로운 AI 생성모델을 신속하게 도입하고 연구 과제별로 적합한 모델을 선택할 수 있도록... ",
+   "url": "https://www.mydaily.co.kr/page/view/2026123015514233683",
+   "naver": "https://n.news.naver.com/mnews/article/117/0004137148?sid=102"
+  },
+  {
+   "date": "2026-12-30 15:46",
+   "query": "GA 설계사",
+   "title": "[단독] 다온경영지원단, 불법 모집수수료 36억원...업무정지 및 과태료...",
+   "desc": "법인보험대리점(GA)인 다온경영지원단이 소속 보험설계사가 아닌 사람들에게 36억원이 넘는 보험 모집수수료를 지급하고 보험계약자에게 6억원 규모의 특별이익을 제공해 금융당국으로부터 업무 정지 및 과태료... ",
+   "url": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7737",
+   "naver": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7737"
+  },
+  {
+   "date": "2026-12-30 15:44",
+   "query": "GA 설계사",
+   "title": "보험수수료 분급제 D-2…보험사 \"총량 유지\"·GA \"현금흐름 시험대\"",
+   "desc": "지난 7월 1일 GA 소속 설계사에게 초년도 수수료 지급한도를 월 보험료의 12배로 제한하는 1200%룰을 확대 적용한 데 이어 내년 1월 1일부터 분급제를 시행한다. 2027~2028년에는 유지관리수수료를 최대 4년간, 2029년부터는... ",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908585",
+   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=908585"
+  },
+  {
+   "date": "2026-12-30 15:42",
+   "query": "GA AI",
+   "title": "유한양행, AI 신약 개발 플랫폼 '유니버스' 내년 상반기 구축 순항",
+   "desc": "유니버스의 생성모델은 활성, 물성 등 연구자가 설정한 목표 조건을 만족하도록 강화학습(RL)과 유전 알고리즘(GA)을 적용해 생성 방향을 유도한다. 특히 새롭게 등장하는 AI 생성모델을 빠르게 도입할 수 있는... ",
+   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56585",
+   "naver": "https://www.koreareport.co.kr/news/articleView.html?idxno=56585"
+  },
+  {
+   "date": "2026-12-30 15:36",
+   "query": "보험 판매중지",
+   "title": "현대해상, 운전자보험 법률서비스 확대…변호사 선임 지원 강화",
+   "desc": "대한변협은 지난달 27일 일부 손해보험사에 자동차사고 변호사선임 현물급부 상품의 판매 중지를 요청했다. 보험금 지급을 대신해 제휴 법무법인을 통해 법률서비스를 제공하는 과정에서 보험사가 변호사 선정과 위임계약... ",
+   "url": "http://www.lkp.news/news/articleView.html?idxno=87766",
+   "naver": "http://www.lkp.news/news/articleView.html?idxno=87766"
+  },
+  {
+   "date": "2026-12-30 15:35",
+   "query": "보험 불완전판매",
+   "title": "코스피 9000 시대의 명암…전쟁·고금리·반도체가 뒤흔든 한 해 [2026 금...",
+   "desc": "(ELS) 불완전판매 제재 등 굵직한 변화가 이어졌다. 올해 국내 금융시장과 금융산업에 상당한 영향을 미친... 증권사, 보험사 등도 생산적금융 공급 계획을 잇따라 내놨다. 금융위원회에 따르면 민간·정책금융권의 2026... ",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=582876&class=18&grp=",
+   "naver": "https://n.news.naver.com/mnews/article/123/0002397196?sid=101"
+  },
+  {
+   "date": "2026-12-30 15:32",
+   "query": "보험 모집질서",
+   "title": "생·손보협회, 2027년 5대 보험 제도 개편 시행",
+   "desc": "미청구 실손금 조회·설계사 4년 분급·기본자본 50% 적용 무인키즈풀·의료기관·문신업 배상보험 의무화 순차 가동 생명보험협회와 손해보험협회가 2027년부터 소비자 권익·모집질서·자본규제·의무보험·화재보험... ",
+   "url": "https://www.nspna.com/news/?mode=view&newsid=842816",
+   "naver": "https://www.nspna.com/news/?mode=view&newsid=842816"
+  },
+  {
+   "date": "2026-12-30 15:29",
+   "query": "GA 설계사",
+   "title": "\"기존 보험 깨고 갈아타세요\" 줄어들까…설계사 수수료 7년간 나눠 받는...",
+   "desc": "앞서 금융당국은 지난 3월 판매수수료 비교·공시제도를 도입한 데 이어 7월에는 보험 가입 첫해 설계사가 받는 판매수수료를 월납보험료의 12배로 제한하는 '1200%룰'을 법인보험대리점(GA) 소속 설계사까지 확대했다.... ",
+   "url": "https://www.fnnews.com/news/202612301103125403",
+   "naver": "https://n.news.naver.com/mnews/article/014/0005626697?sid=101"
+  },
+  {
+   "date": "2026-12-30 15:24",
+   "query": "GA 설계사",
+   "title": "[포토] 에이플러스에셋, 연말 맞아 취약계층 성금 전달",
+   "desc": "법인보험대리점(GA) 에이플러스에셋은 연말을 맞아 전국의 아동과 장애인, 독거노인 등 취약계층을 위한 성금 2600만원을 전달했다. 에이플러스에셋 보험설계사와 임직원으로 구성된 사랑나눔회는 12월 한 달간 12개... ",
+   "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316211",
+   "naver": "https://www.fetv.co.kr/news/articleView.html?idxno=316211"
+  },
+  {
+   "date": "2026-12-30 15:22",
+   "query": "보험설계사 제재",
+   "title": "생·손보협회 \"내년 보험 판매수수료 분급제 시행·기본자본비율 규제 ...",
+   "desc": "보험사기 전력자의 보험모집을 제한하기 위한 제재도 강화한다. 3월 9일부터 보험설계사 등의 등록 결격사유를 확대하고 법원 판결 등을 통해 결격사유를 확인한 경우 금융위원회의 청문절차를 생략할 수 있도록 제도를... ",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309570",
+   "naver": "https://www.financialpost.co.kr/news/articleView.html?idxno=309570"
+  },
+  {
+   "date": "2026-12-30 15:20",
+   "query": "보험 영업 AI",
+   "title": "AIA생명, 6분기 연속 사업비 예실차 손실...누적 317억 '생보업계 최대'",
+   "desc": "[사진=AIA생명]  AIA생명의 사업비 예실차 손실이 6개 분기째 이어지면서 보험영업 수익성에 부담을 주고... 이어 \"사업비 발생 추이와 예실차를 지속적으로 점검하고, 인공지능(AI)을 활용해 업무 절차도 개선하고... ",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=359067",
+   "naver": "https://www.greened.kr/news/articleView.html?idxno=359067"
+  },
+  {
+   "date": "2026-12-30 15:19",
+   "query": "GA 설계사",
+   "title": "“보험만 잘 팔면 돈 번다더니”…새해부터 보험설계사 돈 버는 방식 ‘...",
+   "desc": "이번 조치는 앞서 시행된 판매수수료 비교·공시(3월), GA(법인보험대리점) 소속 설계사 1200%룰 확대 적용(7월)에 이은 판매수수료 개편방안의 마지막 단계다. 개편안의 핵심은 판매수수료를 ‘선지급수수료’와... ",
+   "url": "https://www.mk.co.kr/article/12246044",
+   "naver": "https://n.news.naver.com/mnews/article/009/0005784744?sid=101"
+  },
+  {
+   "date": "2026-12-30 15:14",
+   "query": "보험설계사 제재",
+   "title": "내년 보험설계사 수수료 4년 분급…보험사 기본자본비율 50% 규제 도입",
+   "desc": "보험사기 전력자의 보험모집 활동에 대한 제재도 강화한다. 3월 9일부터 보험설계사 등록 결격사유를 확대하고 등록취소 절차를 간소화한다. 배상책임보험 의무가입 대상은 2월 28일부터 대통령령으로 정하는 키즈풀... ",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=159077",
+   "naver": "https://www.ziksir.com/news/articleView.html?idxno=159077"
+  },
+  {
+   "date": "2026-12-30 15:11",
+   "query": "GA 설계사",
+   "title": "[단독] 홈인슈 보험대리점, 불법광고-무자격자 수수료 적발 \"과태료 10....",
+   "desc": "온라인 법인보험대리점(GA) '홈인슈'가 금융상품 광고 관련 준수 의무를 위반하고 보험 모집 자격이 없는... 홈인슈 임원 1명에게는 문책경고, 소속 보험설계사 1명에게는 업무정지 30일의 제재도 부과했다. 금감원 검사... ",
+   "url": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7736",
+   "naver": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7736"
+  },
+  {
+   "date": "2026-12-30 15:02",
+   "query": "보험 판매중지",
+   "title": "'미청구 추정 실손 진료내역' 앱에서 확인…내년 달라지는 보험제도",
+   "desc": "◇ 보험 판매수수료 4년 분급제 시행…불필요한 보험 갈아타기 방지 보험설계사 판매수수료 지급 방식도... 사용중지 또는 영업소 폐쇄를 명할 수 있다. ◇ 공장화재보험 가입 후 소화설비 설치해도 보험료 할인 내년... ",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104142",
+   "naver": "https://www.newsian.co.kr/news/articleView.html?idxno=104142"
+  },
+  {
+   "date": "2026-12-30 15:00",
+   "query": "보험 판매중지",
+   "title": "[체험기] 'AI 비서'로 메일 정리부터 광고 전화 수신 거부…새해맞이 '디...",
+   "desc": "금융권에서 운영하는 '연락중지청구시스템'과 공정거래위원회의 '전화권유판매 수신거부의사 등록시스템'이다. 은행이나 카드사, 보험사 등 금융회사의 영업 목적 전화와 문자메시지는 금융권 두낫콜에서, 일반 상품이나... ",
+   "url": "http://www.dailypop.kr/news/articleView.html?idxno=106368",
+   "naver": "http://www.dailypop.kr/news/articleView.html?idxno=106368"
+  },
+  {
+   "date": "2026-12-30 14:52",
+   "query": "GA 설계사",
+   "title": "외형 확장 끝, '체질 개선' 원년…보험업계, 자본·수익 질적 승부수",
+   "desc": "올해 7월부터 GA 소속 설계사에게도 초년도 모집수수료를 월납 보험료의 12배 이내로 제한하는 '1200%룰'이 적용되며 규제 사각지대가 해소됐고, 설계사 500명 이상 대형 GA에는 수수료 등급·순위와 추천 사유 설명... ",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=574321",
+   "naver": "https://www.joongangenews.com/news/articleView.html?idxno=574321"
+  },
+  {
+   "date": "2026-12-30 14:38",
+   "query": "GA 설계사",
+   "title": "2027년 보험 판매수수료 '4년 분급제' 도입…2029년엔 최대 7년으로 확대",
+   "desc": "아울러 각 협회의 이행 지원센터를 계속 가동하는 한편, 보험사와 GA의 설계사 위탁계약 및 수수료 지급·환수 관행을 전반적으로 점검해 추가적인 개선 방안도 마련할 예정이다.",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=574309",
+   "naver": "https://www.joongangenews.com/news/articleView.html?idxno=574309"
+  },
+  {
+   "date": "2026-12-30 14:36",
+   "query": "GA 설계사",
+   "title": "새해 보험시장, 수수료 4년 분급·기본자본비율 50% 규제",
+   "desc": "3월 9일부터 보험사기 관련 설계사 등록 결격사유가 확대되며 4월에는 상품설명서가 간소화된다.... 보험업계는 분급제에 따른 GA의 현금흐름 변화와 보험사의 자본확충 부담이 맞물리면서 신계약 확대 중심의... ",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908622",
+   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=908622"
+  },
+  {
+   "date": "2026-12-30 14:30",
+   "query": "GA 설계사",
+   "title": "흥국생명, 자회사형 GA HK금융파트너스 50% 무상감자",
+   "desc": "흥국생명이 자회사형 법인보험대리점(GA) HK금융파트너스의 재무 건전성 개선에 나섰다. 30일 보험업계에... 이번 조치는 출범 초기 인프라 구축과 설계사 영입 등 투자 비용으로 쌓인 결손금을 털어내고 재무구조를... ",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451932",
+   "naver": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451932"
+  },
+  {
+   "date": "2026-12-30 14:28",
+   "query": "보험설계사 제재",
+   "title": "우리금융, AI 내부통제 플랫폼 가동…BNK금융, 국산 AI 반도체 도입 [금...",
+   "desc": "금융권 제재 사례와 법령, 시장 동향 등 외부 정보와 각 그룹사의 내규, 점검 결과, 사업계획 등 내부자료를... 이번 행사는 임직원과 보험설계사(FP)의 물품 기부를 시작으로 온라인 경매와 서울·인천·부산 지역... ",
+   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207370",
+   "naver": "https://www.sisaon.co.kr/news/articleView.html?idxno=207370"
+  },
+  {
+   "date": "2026-12-30 14:26",
+   "query": "보험설계사 제재",
+   "title": "[미리 보는 2027] 놓친 실손보험금도 찾는다…내년 바뀌는 보험 제도는",
+   "desc": "보험사기 관련 보험모집종사자에 대한 제재도 강화된다. 내년 3월 9일부터 보험사기 전력자 등의 보험모집을 방지하기 위해 보험설계사 등의 등록 결격사유에 적용되는 법률의 범위를 확대한다. 등록 결격사유가 법원... ",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=145957",
+   "naver": "http://www.popcornnews.net/news/articleView.html?idxno=145957"
+  },
+  {
+   "date": "2026-12-30 14:22",
+   "query": "GA 설계사",
+   "title": "내년 1월부터 보험 판매수수료 분급제 시행",
+   "desc": "이와 함께 각 협회의 판매수수료 개편사항 이행 지원센터를 지속 운영하며, 설계사의 소득 변화와 보험사·법인보험대리점(GA)의 위탁계약 및 수수료 지급·환수 관행을 점검해 추가 개선방안도 마련할 계획이다. 주다솔... ",
+   "url": "http://www.segyebiz.com/newsView/20261230510900?OutUrl=naver",
+   "naver": "http://www.segyebiz.com/newsView/20261230510900?OutUrl=naver"
+  },
+  {
+   "date": "2026-12-30 14:13",
+   "query": "GA 설계사",
+   "title": "보험설계사 수수료 '몰아주기' 손질…새해부터 분급제 시행",
+   "desc": "설계사가 받는 판매수수료 총액은 줄어들지 않도록 제도를 설계했다. 금융당국은 \"불필요한 계약 해지에 따른 해약환급금 손실이나 보장 공백 등의 피해가 줄어들 것\"이라고 전망했다. 보험사와 법인보험대리점(GA) 간... ",
+   "url": "https://www.nocutnews.co.kr/news/6629083?utm_source=naver&utm_medium=article&utm_campaign=20261230141228",
+   "naver": "https://n.news.naver.com/mnews/article/079/0004225269?sid=101"
+  },
+  {
+   "date": "2026-12-30 14:12",
+   "query": "GA 설계사",
+   "title": "보험설계사 수수료 4년 분급 개막…2029년 최대 7년으로 확대",
+   "desc": "2026년 1월 '보험업감독규정' 개정에 따른 개편방안의 마지막 단계로, 판매수수료 비교·공시(2026년 3월)와 법인보험대리점(GA) 소속 설계사 1,200%룰 확대(2026년 7월)에 이어 시행된다. 새 체계에서는 판매수수료를... ",
+   "url": "https://www.globalepic.co.kr/view.php?ud=2026123014073598317cc35ccc5c_29",
+   "naver": "https://www.globalepic.co.kr/view.php?ud=2026123014073598317cc35ccc5c_29"
+  },
+  {
+   "date": "2026-12-30 14:10",
+   "query": "보험설계사 제재",
+   "title": "[금융 포커스] 새해 보험제도 바뀐다…실손24서 3년치 미청구 보험금 찾...",
+   "desc": "보험사기 관련 제재도 강화된다. 내년 3월 9일부터 보험설계사 등록 결격사유에 적용되는 법률 범위가 금융소비자보호법과 보험사기방지특별법 등으로 확대된다. 법원 판결 등을 통해 등록 결격사유가 객관적으로 확인된... ",
+   "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10211",
+   "naver": "https://www.moneystorm.kr/news/articleView.html?idxno=10211"
+  },
+  {
+   "date": "2026-12-30 14:08",
+   "query": "GA 설계사",
+   "title": "보험설계사, 판매수수료 나눠 받는다…계약 장기 유지·관리 강화",
+   "desc": "분급제 시행 후에는 보험계약 유지율과 설계사 소득 변화를 살필 계획이다. 보험사와 법인보험대리점(GA)이 설계사에게 수수료를 지급하거나 환수하는 과정에서 불합리한 관행이 있는지도 점검한다.",
+   "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83531",
+   "naver": "http://www.newsfc.co.kr/news/articleView.html?idxno=83531"
+  },
+  {
+   "date": "2026-12-30 14:02",
+   "query": "GA 설계사",
+   "title": "1200%룰 시행에 달라진 GA 판도…토스인슈어런스, 플랫폼 경쟁력 강화",
+   "desc": "업계에서는 지난 7월 시행된 1200%룰에 이어 내년 1월 수수료 분급제까지 도입되면 설계사들의 GA 선택 기준이 장기적인 영업 안정성 중심으로 바뀔 것으로 보고 있다. 한 GA업계 관계자는 \"1200%룰 시행 전에는... ",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899802",
+   "naver": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899802"
+  },
+  {
+   "date": "2026-12-30 13:58",
+   "query": "GA 설계사",
+   "title": "보험 판매수수료 '선지급' 시대 저문다…내년부터 분급제 시행",
+   "desc": "보험사와 GA의 설계사 정착률 및 보험계약 유지율이 높아지는 동시에 과도한 판매수수료 경쟁이 완화돼 소비자의 보험료 부담을 줄이는 데도 도움이 될 것이라는 게 금융당국의 설명이다. 금융당국은 제도 시행 이후에도... ",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=761287",
+   "naver": "http://www.newsprime.co.kr/news/article.html?no=761287"
+  },
+  {
+   "date": "2026-12-30 13:56",
+   "query": "보험설계사 제재",
+   "title": "깜빡한 실손보험금, 내년부터 앱으로 3년치 찾는다…달라지는 보험제도",
+   "desc": "내년 3월 9일부터는 보험사기 전력자의 보험영업을 막기 위한 제재도 강화된다. 보험설계사 등의 등록 결격사유에 적용되는 법률 범위를 금융소비자보호법, 보험사기방지특별법, 유사수신행위법 등으로 확대한다. 법원... ",
+   "url": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55319",
+   "naver": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55319"
+  },
+  {
+   "date": "2026-12-30 13:42",
+   "query": "GA 설계사",
+   "title": "‘GA 내부통제’ 성적표 받아보니…업계가 판전사에 매달리는 이유",
+   "desc": "금융감독원은 오너형과 자회사형 등 비지사형과 초대형 GA(설계사 3000명 이상)가 상대적으로 선방했으나, 전반적으로 등급이 하락했다고 설명했다. 최근 문제로 대두된 지사형 GA가 또다시 지목된 셈이다. 이는 지사 또는... ",
+   "url": "https://www.ekn.kr/web/view.php?key=20261230029389399",
+   "naver": "https://www.ekn.kr/web/view.php?key=20261230029389399"
+  },
+  {
+   "date": "2026-12-30 13:36",
+   "query": "보험설계사 제재",
+   "title": "새해 보험제도 대전환…\"미청구 실손 조회·기본자본 규제 본격화\"",
+   "desc": "시행되며 설계사 채널과 보험사의 자본·내부통제 부담이 함께 커질 전망이다. 실손24 조회·약관 손질... 의무보험 사각지대 해소 역시 제재와 안내가 맞물려야 한다. 의료사고 책임보험 미가입 시 공소제기·형 감경... ",
+   "url": "https://www.globalepic.co.kr/view.php?ud=2026123013324080237cc35ccc5c_29",
+   "naver": "https://www.globalepic.co.kr/view.php?ud=2026123013324080237cc35ccc5c_29"
+  },
+  {
+   "date": "2026-12-30 13:36",
+   "query": "보험업감독규정 개정",
+   "title": "보험 판매수수료 분급제 내년 1월 시행…장기 계약유지 유도",
+   "desc": "금융위는 지난 1월 14일 보험업감독규정 개정안을 의결한 이후 약 1년간 업권 간 협의 등 준비 과정을 거쳤다. 제도 시행 이후에도 분급제가 영업 현장에 안정적으로 정착할 수 있도록 지원할 방침이다.",
+   "url": "https://www.viva100.com/article/20261230500611",
+   "naver": "https://www.viva100.com/article/20261230500611"
+  },
+  {
+   "date": "2026-12-30 13:24",
+   "query": "GA 시책",
+   "title": "보험 판매수수료 분급제 내년 시행…신계약 경쟁서 유지율 경쟁으로",
+   "desc": "보험사와 GA가 별도의 시책이나 변칙적인 수수료 지급 방식으로 규제를 우회할 가능성도 배제할 수 없다. 설계사 소득 감소를 보전하기 위한 비용 부담이 보험사와 GA의 새로운 경영 과제로 떠오를 수도 있다. 금융당국은... ",
+   "url": "https://www.mediapen.com/news/view/1147981",
+   "naver": "https://www.mediapen.com/news/view/1147981"
+  },
+  {
+   "date": "2026-12-30 13:13",
+   "query": "보험 불완전판매",
+   "title": "한화생명, 신속민원 처리기간 54.5% 단축…금융소비자보호 체계 강화",
+   "desc": "약관의 가독성과 상품 설명의 이해도를 높이는 것은 가입 과정에서 발생할 수 있는 불완전판매 위험을 줄이고 향후 보험금 지급 및 계약 유지 과정에서 발생하는 분쟁을 예방하는 데 도움이 될 수 있다. 보험회사의 경영... ",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751960",
+   "naver": "https://www.polinews.co.kr/news/articleView.html?idxno=751960"
+  },
+  {
+   "date": "2026-12-30 13:06",
+   "query": "보험 판매중지",
+   "title": "새해부터 놀이터·병원·문신업자 의무보험 확대",
+   "desc": "생명보험협회와 손해보험협회는 30일 실손보험금 청구 편리, 건전한 판매질서 확립 등 ‘2027년 달라지는 보험... 사용중지 또는 영업소 폐쇄도 명령할 수 있다. 또 공장화재보험에 가입한 사업주가 소화설비를 설치하면... ",
+   "url": "https://www.naeil.com/news/read/614135?ref=naver",
+   "naver": "https://www.naeil.com/news/read/614135?ref=naver"
+  },
+  {
+   "date": "2026-12-30 12:54",
+   "query": "보험업감독규정 개정",
+   "title": "보험 판매수수료 분급제 본격 시행…계약관리 중심으로 전환",
+   "desc": "이번 분급제는 올해 1월 보험업감독규정 개정을 통해 마련된 판매수수료 개편방안의 마지막 단계다. 앞서 금융당국은 올해 3월 판매수수료 비교공시와 차익거래 금지기간 확대에 이어 7월 GA 소속 설계사에 대한 1200%룰... ",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111192",
+   "naver": "http://www.fins.co.kr/news/articleView.html?idxno=111192"
+  },
+  {
+   "date": "2026-12-30 12:42",
+   "query": "보험 불완전판매",
+   "title": "보험 ‘팔기 경쟁’에서 ‘유지 경쟁’으로… 수수료 분급제 시행",
+   "desc": "보험업계 관계자는 본지에 “계약 유지의 질을 높여 불완전판매나 불필요한 승환계약을 줄이자는 취지”라며 “전반적으로 공감하고 있다”고 말했다. 아울러 “계속 예고돼 왔기 때문에 보험사들이 그에 맞춰 준비하고... ",
+   "url": "https://m.skyedaily.com/news_view.html?ID=317035",
+   "naver": "https://m.skyedaily.com/news_view.html?ID=317035"
+  },
+  {
+   "date": "2026-12-30 12:30",
+   "query": "보험설계사 제재",
+   "title": "내년부터 실손24서 3년간 미청구 진료내역 확인 가능해진다",
+   "desc": "보험사기 전력자의 보험설계사 등록을 제한하는 제재도 강화된다. 보험사의 재무건전성 규제도 강화된다. 기존에는 전체 가용자본을 기준으로 지급여력을 관리했지만, 앞으로는 요구자본의 50% 이상을 기본자본으로... ",
+   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127604",
+   "naver": "https://www.delighti.co.kr/news/articleView.html?idxno=127604"
+  },
+  {
+   "date": "2026-12-30 12:05",
+   "query": "보험업감독규정 개정",
+   "title": "보험 팔고 끝내던 시대 저문다…판매수수료 최대 7년 분급",
+   "desc": "지난 1월 보험업감독규정 개정을 통해 확정한 보험 판매수수료 개편방안의 마지막 단계다. 앞서 금융당국은 지난 3월 판매수수료 비교·공시제도를 도입한 데 이어 7월에는 보험계약 첫해 지급하는 판매수수료를 월... ",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=582861&class=18&grp=",
+   "naver": "https://n.news.naver.com/mnews/article/123/0002397181?sid=101"
+  },
+  {
+   "date": "2026-12-30 12:03",
+   "query": "보험 불완전판매",
+   "title": "보험 팔고 끝?…내년부터 고객 관리해야 수수료 받는다",
+   "desc": "신규 계약 확보 경쟁이 지속되는 만큼 분급제만으로 불완전판매를 근절하기는 어려울 것”이라고 말했다. 이어 “이번 개편을 출발점으로 보험 모집시장 전반의 제도 개선이 이뤄져야 한다”고 덧붙였다. (자료=금융위)",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03398086645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "naver": "https://n.news.naver.com/mnews/article/018/0006432745?sid=101"
+  },
+  {
+   "date": "2026-12-30 12:02",
+   "query": "보험업감독규정 개정",
+   "title": "보험설계사 수수료 최대 7년 나눠 받는다…내년 1월 분급제 시행",
+   "desc": "이번 조치는 올해 1월 보험업감독규정 개정으로 확정된 판매수수료 개편의 마지막 단계다. 앞서 3월에는 판매수수료 비교·공시가 시행됐고, 7월에는 ‘1200%룰’ 적용 대상이 법인보험대리점(GA) 소속 설계사로 확대됐다.... ",
+   "url": "https://www.metroseoul.co.kr/article/20261230500116",
+   "naver": "https://www.metroseoul.co.kr/article/20261230500116"
+  },
+  {
+   "date": "2026-12-30 12:02",
+   "query": "보험업감독규정 개정",
+   "title": "보험 판매수수료, 내년부터 최대 4년 나눠 준다",
+   "desc": "이번 제도는 올해 1월 보험업감독규정 개정으로 추진된 판매수수료 개편의 마지막 단계다. 앞서 3월 판매수수료 비교·공시가 시행됐고, 7월에는 법인보험대리점(GA) 소속 설계사에게도 ‘1200%룰’이 확대 적용됐다. 1200... ",
+   "url": "https://www.etoday.co.kr/news/view/2666837",
+   "naver": "https://www.etoday.co.kr/news/view/2666837"
+  },
+  {
+   "date": "2026-12-30 12:02",
+   "query": "보험업감독규정 개정",
+   "title": "내년부터 보험 깨면 설계사 남은 수수료 못 받아",
+   "desc": "올해 1월 보험업감독규정을 개정한 뒤 1년간 준비를 거쳤다. 분급제는 판매수수료 개편의 마지막 단계다. 금융당국은 지난 3월 판매수수료 비교·공시를 도입했다. 7월에는 계약 첫해 수수료를 월 보험료의 12배로 묶는... ",
+   "url": "https://www.asiatime.co.kr/article/20261230500090",
+   "naver": "https://www.asiatime.co.kr/article/20261230500090"
+  },
+  {
+   "date": "2026-12-30 12:00",
+   "query": "보험업감독규정 개정",
+   "title": "보험계약 장기간 유지 유인 강화되도록 내년부터 판매수수료 분급제 시...",
+   "desc": "판매수수료 분급제도는 합리적인 판매수수료 지급체계를 정착시키기 위해 마련된 '보험 판매수수료 개편방안'('26.1.14일 보험업감독규정 개정)의 핵심 과제로, 판매수수료 비교·공시('26.3월), GA 소속 설계사에 대한 1200%룰... ",
+   "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001326",
+   "naver": "https://www.intn.co.kr/news/articleView.html?idxno=3001326"
+  },
+  {
+   "date": "2026-12-30 12:00",
+   "query": "보험업감독규정 개정",
+   "title": "'보험 갈아타기' 권유 줄어들까…설계사 수수료 4년간 나눠 받는다",
+   "desc": "판매수수료 분급제는 올해 1월 14일 금융위가 보험업감독규정을 개정해 마련한 '보험 판매수수료 개편방안'의 핵심 과제다. 금융당국은 지난 3월 판매수수료 비교·공시와 차익거래 금지기간 확대, 7월 법인보험대리점(GA)... ",
+   "url": "https://www.news1.kr/finance/insurance-card/6402759",
+   "naver": "https://n.news.naver.com/mnews/article/421/0009372448?sid=101"
+  },
+  {
+   "date": "2026-12-30 12:00",
+   "query": "보험업감독규정 개정",
+   "title": "보험설계사 수수료 최대 7년 나눠 지급…내년부터 분급제 시행",
+   "desc": "이번 분급제는 지난해 1월 금융위원회가 의결한 보험업감독규정 개정안에 따른 후속 조치다. 금융당국은 앞서 판매수수료 비교·공시와 GA 소속 설계사에 대한 1200%룰 적용 확대를 추진했으며, 이번 분급제 시행으로... ",
+   "url": "https://www.newsis.com/view/NISX20261230_0003929060",
+   "naver": "https://n.news.naver.com/mnews/article/003/0014414717?sid=101"
+  },
+  {
+   "date": "2026-12-30 12:00",
+   "query": "1200%룰",
+   "title": "보험 갈아타기 꼼수 막는다…내년부터 보험설계사 수수료 최대 7년간 나...",
+   "desc": "이 제도는 '보험 판매수수료 개편방안'의 핵심 과제로, ▲판매수수료 비교·공시 ▲1200%룰 적용 확대 등에 이어 마지막 단계로 시행되는 것이다. 앞서 금융당국은 분급제 시행 전 1년 간 준비기간을 두고 생·손보협회 및... ",
+   "url": "https://view.asiae.co.kr/article/2026123010144779030",
+   "naver": "https://n.news.naver.com/mnews/article/277/0005862567?sid=101"
+  },
+  {
+   "date": "2026-12-30 12:00",
+   "query": "1200%룰",
+   "title": "보험 판매수수료 분급제 내년 시행… 장기 계약 유지에 보상",
+   "desc": "금융당국은 앞서 올해 3월 판매수수료 비교·공시와 차익거래 금지기간 확대를 시행했으며, 7월에는 법인보험대리점(GA) 소속 설계사에 대한 1200%룰 적용 확대와 대형 GA의 비교·설명 의무 강화를 추진했다. 이번 분급제... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94754",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94754"
+  },
+  {
+   "date": "2026-12-30 12:00",
+   "query": "1200%룰",
+   "title": "계약 초기에 몰아준 보험 판매수수료, 내년부터 최대 4년 나눠 지급",
+   "desc": "분급제는 올해 3월 판매수수료 비교·공시와 7월 법인보험대리점(GA) 소속 설계사에 대한 '1200%룰' 확대에 이은 판매수수료 개편의 마지막 단계다. 금융당국은 생명·손해보험협회와 한국보험대리점협회 등이 참여한... ",
+   "url": "https://www.mt.co.kr/finance/2026/12/30/2026123009015615733",
+   "naver": "https://n.news.naver.com/mnews/article/008/0005461905?sid=101"
+  },
+  {
+   "date": "2026-12-30 12:00",
+   "query": "1200%룰",
+   "title": "내년 1월부터 보험설계사 판매수수료 분급제도 시행",
+   "desc": "지난 3월 시행된 판매수수료 비교 공시, 7월 시행된 GA 설계사 1200%룰 확대에 이어 보험 판매수수료 개편을 위한 마지막 단계입니다. 이번 개편으로 판매수수료는 선지급 수수료와 유지관리 수수료로 구분돼 각각... ",
+   "url": "https://biz.sbs.co.kr/article_hub/20000355793?division=NAVER",
+   "naver": "https://n.news.naver.com/mnews/article/374/0000552094?sid=101"
+  },
+  {
+   "date": "2026-12-30 12:00",
+   "query": "1200%룰",
+   "title": "보험 판매수수료 ‘초기 몰아주기’ 없앤다…판매수수료 ‘최대 7년’ ...",
+   "desc": "금융당국은 합리적인 판매수수료 지급체계를 마련하기 위해 판매수수료 비교·공시(올해 3월), 법인보험대리점(GA) 소속 설계사에 대한 1200%룰 적용 확대(올해 7월)에 이어 마지막 단계로 분급제를 도입한다. 개편안에... ",
+   "url": "https://www.dt.co.kr/article/12103151?ref=naver",
+   "naver": "https://n.news.naver.com/mnews/article/029/0003067030?sid=101"
+  },
+  {
+   "date": "2026-12-30 11:54",
+   "query": "보험 모집질서",
+   "title": "[2026 교육계 연말결산] '수시 먹통·AI 커닝·대학가 총궐기'까지…대입...",
+   "desc": "수시모집 원서접수 전산 장애 관련 사과를 하고 있다. [사진=대교협] 2026년 대한민국 교육계는 ‘공정’과... 5%로 외형상 최고치를 찍었지만 정작 건강보험 직장가입자는 6911명 줄고 프리랜서가 2만 2738명(81.4%) 급증해... ",
+   "url": "https://www.ajunews.com/view/20261230113848760",
+   "naver": "https://www.ajunews.com/view/20261230113848760"
+  },
+  {
+   "date": "2026-12-30 11:40",
+   "query": "보험 불완전판매",
+   "title": "금융사고 징후부터 임원 책무까지…AI가 내부통제",
+   "desc": "임직원의 이상행위와 금융상품 불완전판매를 적발하는 데 활용하던 AI의 역할이 다른 금융회사의 제재... NH농협금융지주는 올해 5월 은행과 보험, 증권, 캐피탈, 저축은행 등 계열사에 공통으로 적용할 AI 활용 원칙과... ",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2125204",
+   "naver": "http://www.4th.kr/news/articleView.html?idxno=2125204"
+  },
+  {
+   "date": "2026-12-30 11:32",
+   "query": "보험설계사 제재",
+   "title": "내년 보험업계 제도 대변화…수수료 분급제·기본자본비율 규제 시행",
+   "desc": "보험사기 관련 보험모집종사자에 대한 제재도 강화된다. 내년 3월 9일부터는 보험설계사 등록 결격사유에 해당하는 법률의 범위가 금융소비자보호법과 보험사기방지특별법, 형법상 보험사기 관련 조항, 유사수신행위법... ",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899682",
+   "naver": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899682"
+  },
+  {
+   "date": "2026-12-30 11:02",
+   "query": "보험설계사 제재",
+   "title": "분급제부터 기본자본 규제까지…내년 보험제도 달라진다",
+   "desc": "보험사기 관련 보험모집종사자에 대한 제재도 강화한다. 내년 3월 9일부터 설계사 등의 등록 결격사유에 적용되는 법률의 범위가 금융소비자보호법과 보험사기방지특별법, 형법상 보험사기 관련 조항, 유사수신행위법... ",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111186",
+   "naver": "http://www.fins.co.kr/news/articleView.html?idxno=111186"
+  },
+  {
+   "date": "2026-12-30 10:40",
+   "query": "보험 영업 AI",
+   "title": "[신년사] 김영민 회장, 의료기기산업 체질 개선…4대 핵심 과업 제시",
+   "desc": "검체검사 수가 개편과 의료 AI의 건강보험 진입에도 적극 대응한다. 검체검사 수가 조정에 대해서는 지난해... 산업계 전문인력 양성을 위해 인허가와 품질관리, 건강보험, 영업 등 직무별 교육 프로그램을 강화하고... ",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899611",
+   "naver": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899611"
+  },
+  {
+   "date": "2026-12-30 10:34",
+   "query": "보험설계사 제재",
+   "title": "새해 보험 뭐가 달라지나…미청구 실손보험금 한눈에",
+   "desc": "보험사기 전력자의 보험설계사 등록을 막기 위한 제재도 강화된다. 예상치 못한 손실에도 보험금을 안정적으로 지급할 수 있도록 기본자본비율 규제가 도입된다. 기존에는 전체 가용자본으로 지급여력을 관리했지만... ",
+   "url": "https://www.yna.co.kr/view/AKR20261230066300002?input=1195m",
+   "naver": "https://n.news.naver.com/mnews/article/001/0016527338?sid=101"
+  },
+  {
+   "date": "2026-12-30 10:32",
+   "query": "보험 판매중지",
+   "title": "2027년 달라지는 보험제도…맞춤형 약관·수수료 분급·기본자본 규제 ...",
+   "desc": "소비자의 상품 이해도와 청구 편의를 높이는 한편, 설계사 판매수수료 개편과 보험사 재무건전성 규제 강화... 보장하는 보험이나 공제에 가입해야 하며, 시정명령 미이행 시 최대 6개월 범위의 영업정지·시설 사용중지... ",
+   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197166",
+   "naver": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197166"
+  },
+  {
+   "date": "2026-12-30 10:30",
+   "query": "보험설계사 제재",
+   "title": "생명·손해보험협회, 2027년 달라지는 보험제도 발표…소비자 보호 강화",
+   "desc": "보험사기 관련 보험모집종사자 제재도 강화된다. 3월 9일부터 보험설계사 등록 결격사유에 적용되는 법률의 범위가 금융소비자보호법, 보험사기방지특별법, 형법상 보험사기 관련 조항, 유사수신행위법 등으로 확대된다.... ",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575986740476",
+   "naver": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575986740476"
+  },
+  {
+   "date": "2026-12-30 10:30",
+   "query": "보험업감독규정 개정",
+   "title": "한화생명, 준비금 5조원대 줄어든다…배당 재개 청신호",
+   "desc": "금융당국은 내년 1월 보험업감독규정 개정을 완료해 올해 결산부터 적용할 예정이다. 해약환급금준비금은 보험계약 해지 시 지급해야 할 해약환급금이 회계상 보험부채를 웃돌 경우 그 차액의 일정 비율을... ",
+   "url": "https://www.press9.kr/news/articleView.html?idxno=91225",
+   "naver": "https://www.press9.kr/news/articleView.html?idxno=91225"
+  },
+  {
+   "date": "2026-12-30 10:22",
+   "query": "보험설계사 AI",
+   "title": "[금융레이더] JB금융/BNK금융/iM뱅크/카카오페이/삼성생명/한화손보/NH농...",
+   "desc": "◆BNK금융, 금융지주·은행권 최초 국산 AI 반도체 도입 BNK금융그룹은 금융지주와 은행권 최초로 국산... 임직원과 보험설계사(FP) 200여명도 응급키트 제작과 바자회 운영에 참여했다. 가족돌봄여성 소상공인의 상품을... ",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300934421190272",
+   "naver": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300934421190272"
+  },
+  {
+   "date": "2026-12-30 10:12",
+   "query": "보험설계사 제재",
+   "title": "[1인 가구 생활금융] 새해 달라지는 보험 제도…상품설명 쉬워진다",
+   "desc": "보험사기 전력자의 보험 모집을 막기 위한 제재도 강화된다. 2027년 3월 9일부터 보험설계사 등의 등록 결격사유가 확대되고 등록취소 절차도 간소화된다. 보험사기 관련 전력이 있는 사람이 보험 모집 업무에 참여하는... ",
+   "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52433",
+   "naver": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52433"
+  },
+  {
+   "date": "2026-12-30 10:10",
+   "query": "보험 판매중지",
+   "title": "내년 설계사 수수료 4년 분급…보험사 기본자본비율 50% 규제 도입",
+   "desc": "1일부터 보험설계사가 받는 판매수수료의 일부가 4년에 걸쳐 나뉘어 지급된다. 같은 날 보험사가 요구자본의... 이를 따르지 않으면 6개월 범위의 영업정지나 시설 사용중지, 영업소 폐쇄 명령을 내릴 수 있다. 공장주의... ",
+   "url": "https://www.news2day.co.kr/article/20261230500082",
+   "naver": "https://www.news2day.co.kr/article/20261230500082"
+  },
+  {
+   "date": "2026-12-30 10:04",
+   "query": "금감원 보험 제재",
+   "title": "[2026 은행권 10대 뉴스] 이익의 풍년, 신뢰의 흉년",
+   "desc": "농협금융이 금감원의 내년 1월 은행장 선임 절차 우선 점검 대상에서도 제외되자 형평성 논란이 불거졌고... 홍콩 ELS 사태 3년 만에 제재... 과징금 3619억원 수조원대 과징금 가능성까지 거론됐던 홍콩 H지수... ",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143672",
+   "naver": "http://www.newslock.co.kr/news/articleView.html?idxno=143672"
+  },
+  {
+   "date": "2026-12-30 10:02",
+   "query": "보험 영업 AI",
+   "title": "\"의료기기 업계 현장 목소리로 정당한 산업 가치 확립\"",
+   "desc": "검체검사 수가 개편에 대응해 객관적인 원가 산정 근거를 마련하고, 의료 인공지능(AI)의 건강보험 정식등재... 인허가·품질관리·보험·영업에 이르는 직무별 교육을 고도화하겠습니다. 지난해 첫발을 뗀 의료기기... ",
+   "url": "https://www.medipana.com/news/articleView.html?idxno=425428",
+   "naver": "https://www.medipana.com/news/articleView.html?idxno=425428"
+  },
+  {
+   "date": "2026-12-30 10:00",
+   "query": "보험 불완전판매",
+   "title": "내년 1분기 금융권 'AI 에이전트' 첫 실증…본인계좌 간 이체부터",
+   "desc": "이후 검증 결과를 토대로 2단계 실증에서는 ▲타인 계좌 이체 ▲정기예금·여행자보험 등 저위험 금융상품 추천·가입 등 실증 범위를 넓히게 된다. AI의 오작동이나 불완전판매를 막기 위한 통제 규범도 구체화했다. AI... ",
+   "url": "https://www.newsis.com/view/NISX20261230_0003928812",
+   "naver": "https://n.news.naver.com/mnews/article/003/0014414119?sid=101"
+  },
+  {
+   "date": "2026-12-30 09:56",
+   "query": "보험업감독규정 개정",
+   "title": "보험 판매수수료 분급제, 취지 좋지만 설계사 생계 우려 ↑",
+   "desc": "이에 당국이 막판 개입, 각사가 개정된 보험업감독규정에 맞춰 수수료 지급체계 개편을 마쳤는지 확인하고, 제도 시행에 앞서 업계 건의사항도 청취하는 것이다. 하지만 우려가 나온다. 일선 GA에서는 지난 주와 이번 주에... ",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309453",
+   "naver": "https://www.financialpost.co.kr/news/articleView.html?idxno=309453"
+  },
+  {
+   "date": "2026-12-30 09:46",
+   "query": "보험설계사 제재",
+   "title": "실손보험금 찾기부터 수수료 분급까지…새해 달라지는 보험제도",
+   "desc": "[사진=챗GPT] 보험사기 관련 제재도 강화된다. 내년 3월 9일부터 보험설계사 등록 결격사유에 적용되는 법률 범위가 금융소비자보호법과 보험사기방지특별법 등으로 확대된다. 법원 판결 등을 통해 등록 결격사유가... ",
+   "url": "https://www.ajunews.com/view/20261230093121020",
+   "naver": "https://www.ajunews.com/view/20261230093121020"
+  },
+  {
+   "date": "2026-12-30 09:42",
+   "query": "보험 불완전판매",
+   "title": "한화생명, 신속민원 처리시간 '반나절' 단축...고객 여정 혁신 앞장",
+   "desc": "보험업계 전반에서 금리 변동성 확대와 불완전판매 우려 등으로 소비자 신뢰 확보가 최우선 과제로 떠오른 가운데, 부서 간 칸막이를 허물고 전사적 역량을 결집한 것이 실질적인 지표 개선으로 이어졌다는 분석이다.... ",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=574200",
+   "naver": "https://www.joongangenews.com/news/articleView.html?idxno=574200"
+  },
+  {
+   "date": "2026-12-30 09:40",
+   "query": "보험설계사 제재",
+   "title": "보험업계, 내년 기본자본 규제·수수료 분급제 시행",
+   "desc": "위해 보험설계사 판매수수료 분급제도가 시행된다. 또한 소비자가 보험상품의 보장내용과 보험금 지급기준... 보험사기 관련 보험모집종사자에 대한 제재도 강화된다. 내년 3월 9일부터 금융소비자보호법과... ",
+   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670932",
+   "naver": "https://www.kfenews.co.kr/news/articleView.html?idxno=670932"
+  },
+  {
+   "date": "2026-12-30 09:34",
+   "query": "보험 불완전판매",
+   "title": "한화생명, 신속민원 반나절로 줄였다…약관 816종 손질",
+   "desc": "다만 업계에서는 보험 민원의 핵심이 단순 서류 발급보다 보험금 지급과 불완전판매 등 분쟁성 민원에 있다는 점에 주목한다. 처리 속도 단축과 약관 정비 효과가 실제 대외 민원 건수 감소와 계약 유지율 제고로... ",
+   "url": "https://www.globalepic.co.kr/view.php?ud=2026123009305746997cc35ccc5c_29",
+   "naver": "https://www.globalepic.co.kr/view.php?ud=2026123009305746997cc35ccc5c_29"
+  },
+  {
+   "date": "2026-12-30 09:22",
+   "query": "보험설계사 AI",
+   "title": "[금융권 이모저모]삼성자산운용, 美 AI 에이전트 ETF 2주 수익률 13.44% 外",
+   "desc": "미국 인공지능(AI) 에이전트 관련 기업에 투자하는 상장지수펀드(ETF)가 최근 2주간 국내 상장 액티브 ETF... 이번 바자회는 임직원과 보험설계사(FP)의 물품 기부로 시작해 온라인 경매와 서울·인천·부산 지역 오프라인... ",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=122296",
+   "naver": "https://www.businessplus.kr/news/articleView.html?idxno=122296"
+  },
+  {
+   "date": "2026-12-30 09:19",
+   "query": "보험설계사 제재",
+   "title": "내년 달라지는 보험제도는…설계사 수수료 분급·키즈카페 의무보험 등",
+   "desc": "보험사기 관련 보험모집 종사자에 대한 제재도 강화된다. 보험설계사 등의 등록 결격사유에 적용되는 법률 범위가 금융소비자보호법과 보험사기방지특별법, 형법상 보험사기 관련 조항, 유사수신행위법 등으로... ",
+   "url": "https://www.newsis.com/view/NISX20261230_0003928805",
+   "naver": "https://n.news.naver.com/mnews/article/003/0014414005?sid=101"
+  },
+  {
+   "date": "2026-12-30 09:18",
+   "query": "보험 모집질서",
+   "title": "2027년 달라지는 보험제도…실손24 미청구 조회 도입",
+   "desc": "장에 보험료와 보장내역, 예상 해약환급금 요약표가 담긴다. 1분기에는 '실손24' 앱에서 금융마이데이터 동의 시 최근 3년간 미청구 추정 진료내역을 확인할 수 있다. 계약관리와 모집 질서 규율도 강화된다. 내년 1월... ",
+   "url": "http://www.newsdream.kr/news/articleView.html?idxno=125364",
+   "naver": "http://www.newsdream.kr/news/articleView.html?idxno=125364"
+  },
+  {
+   "date": "2026-12-30 09:02",
+   "query": "보험업감독규정 개정",
+   "title": "[보험 규제 손질] 준비금 부담 더는 생보 빅3…배당 여력은 '온도차'",
+   "desc": "당국은 내년 1월 중 보험업감독규정 개정을 완료하고 올해 말 결산부터 개정안을 적용할 계획이다. 금융당국은 개정 산출방식을 전면 적용할 경우 생보업계의 해약환급금준비금이 약 24조3000억원 감소할 것으로... ",
+   "url": "https://dealsite.co.kr/articles/175477",
+   "naver": "https://dealsite.co.kr/articles/175477"
+  },
+  {
+   "date": "2026-12-30 09:00",
+   "query": "보험 영업 AI",
+   "title": "내년 10월 통합 동양·ABL생명, 성대규 사장 \"AI 혁신 결합해 퍼스트 무...",
+   "desc": "AI 에이전트의 역할과 권한을 점검하는 시뮬레이터, 영업활동을 지원하는 웹 서비스 등이 이 행사에서 공개됐다. 보험계약과 고객정보를 관리하는 핵심 시스템도 하나로 통합된다. 두 회사는 임직원이 AI로 정보를... ",
+   "url": "https://www.raonnews.com/news/article.html?no=63988",
+   "naver": "https://www.raonnews.com/news/article.html?no=63988"
+  },
+  {
+   "date": "2026-12-30 08:30",
+   "query": "보험업감독규정 개정",
+   "title": "[미리 보는 2027]'규제 전환' 비은행권, 영업 환경 개편 속 생존 모색",
+   "desc": "감독규정 정비에 따른 비부동산 자산 다각화도 과제다. 보험업권은 기본자본 규제가 시행되는 만큼... 금융위가 지난 10월23일부터 이달 2일까지 예고한 여신전문금융업감독규정 개정안은 내년 1분기 완료가 목표다.... ",
+   "url": "https://news.bizwatch.co.kr/article/finance/2026/12/22/0031",
+   "naver": "https://n.news.naver.com/mnews/article/648/0000053879?sid=101"
+  },
+  {
+   "date": "2026-12-30 08:20",
+   "query": "1200%룰",
+   "title": "[2026 보험 결산] 순익 줄고 판 바뀌고…보험업계, 체질 개선 시험대",
+   "desc": "◆1200%룰 GA까지 확대…5세대 실손보험 출시로 영업환경 변화 2026년에는 보험업계의 영업 관행과 상품 판매 방식에도 변화가 이어졌다. 대표적으로 보험사에 적용되던 '1200%룰'이 올해 7월부터 법인보험대리점(GA) 소속... ",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=221336",
+   "naver": "http://www.srtimes.kr/news/articleView.html?idxno=221336"
+  },
+  {
+   "date": "2026-12-30 08:06",
+   "query": "1200%룰",
+   "title": "보험사 38곳 중 25곳, 판매 절반 이상 GA에 의존…투입 비용도 급증",
+   "desc": "금융당국은 계약 첫해에 지급하는 수수료를 월 보험료의 12배 이내로 제한하는 '1200%룰'을 지난 7월부터 GA 소속 설계사에게도 적용했다. 내년 1월에는 판매수수료를 최대 4년에 걸쳐 나눠 지급하는 분급제가... ",
+   "url": "https://www.raonnews.com/news/article.html?no=64022",
+   "naver": "https://www.raonnews.com/news/article.html?no=64022"
+  },
+  {
+   "date": "2026-12-30 08:02",
+   "query": "보험 불완전판매",
+   "title": "[2026 결산 - 금융] '성장'은 가속, '리스크'는 경고등...20조 시대 앞둔...",
+   "desc": "홍콩H지수 주가연계증권(ELS) 불완전판매 과징금도 확정되면서 금융소비자 보호 책임이 한층 무거워졌다. 연말에는 금융지주와 은행권의 세대교체가 본격화했다. 신한금융의 롯데손해보험 인수 추진과 하나금융의 청라... ",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=231769",
+   "naver": "https://www.youthdaily.co.kr/news/article.html?no=231769"
+  },
+  {
+   "date": "2026-12-30 07:46",
+   "query": "보험 불완전판매",
+   "title": "KB금융지주 채용·연봉·복지 총정리… 이재근 회장과 6조 클럽",
+   "desc": "이후 2014년 우리파이낸셜(KB캐피탈), 2015년 LIG손해보험(KB손해보험), 2016년 현대증권(KB증권), 2023년... ELS 불완전판매로 1723억원의 과징금을 냈습니다. 이달 공정거래위원회의 국고채 입찰 담합 과징금에서는... ",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089108",
+   "naver": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089108"
+  },
+  {
+   "date": "2026-12-30 07:02",
+   "query": "금감원 보험 제재",
+   "title": "[금융, 안전지대는 없다] ③'이상 없다'던 우리은행, 두 달 만에 뚫렸다",
+   "desc": "새로 인수한 보험사들의 노후 전산시스템도 부담이다. 4대 금융지주 중 가장 높은 자본비율을 갖췄음에도... 금감원에 따르면 지난 9월 기준 우리금융의 보통주자본비율(CET1)은 13.85%로 4대 금융지주 중 가장 높다.... ",
+   "url": "https://theviewers.co.kr/View.aspx?No=4376589",
+   "naver": "https://theviewers.co.kr/View.aspx?No=4376589"
+  },
+  {
+   "date": "2026-12-30 07:02",
+   "query": "보험설계사 AI",
+   "title": "생보사 ‘보험사기 소송’ 전부승소율 4.2%p↑…삼성·한화·교보 빅 3는...",
+   "desc": "◇ AI 위변조까지…‘민사 환수’ 못지않게 ‘진입 차단’도 속도 이처럼 보험사들이 민사소송으로... 금융위는 지난 10월 허위입원, 교통사고 조작 등 보험사기에 연루된 보험설계사 등 29명에 대해 등록취소(19명)와... ",
+   "url": "https://www.ceoscoredaily.com/page/view/2026122521133599526",
+   "naver": "https://www.ceoscoredaily.com/page/view/2026122521133599526"
+  },
+  {
+   "date": "2026-12-30 06:12",
+   "query": "보험 판매중지",
+   "title": "히트뉴스 기자들이 골랐습니다, 2026년 엄지척 의약품 8選",
+   "desc": "신약도 아닌 아닌데다가, 오래 판매했던 리바로(피타바스타틴)에 남들 다 쓰는 에제티미브를 얹었을... 이후 지난해 12월 재허가를 받아 올해 11월 약가유연계약제를 통해 건강보험 급여권에 진입했다. 눈길을 끈 것은... ",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82086",
+   "naver": "https://www.hitnews.co.kr/news/articleView.html?idxno=82086"
+  },
+  {
+   "date": "2026-12-30 06:10",
+   "query": "보험설계사 제재",
+   "title": "금감원 보험사 제재, 삼성생명·DB손보 6건씩 '최다'…10건 중 6건이 GA",
+   "desc": "DB손해보험에게 부과된 6건 중 5건은 보험설계사의 보험사기 연루행위 및 보험 모집 과정에서의 금지행위 위반에 관한 내용이다. 이 중 2건은 금융위원회에 제재 조치를 건의한 것이다. 나머지 1건은 ▲보험계약 체결... ",
+   "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771542",
+   "naver": "https://www.consumernews.co.kr/news/articleView.html?idxno=771542"
+  },
+  {
+   "date": "2026-12-30 06:00",
+   "query": "보험업감독규정 개정",
+   "title": "해약환급금준비금 39조 줄었다…준비금·자본 규제에 보험사 '희비 교차...",
+   "desc": "개선안은 내년 1월 보험업감독규정 개정을 거쳐 올해 결산부터 곧바로 적용된다. 서울 종로구 현대해상 사옥 [사진=현대해상] 2023년 새 국제회계기준(IFRS17)과 함께 도입된 해약환급금준비금은 해약환급금이 시가... ",
+   "url": "https://www.newspim.com/news/view/20261229000977",
+   "naver": "https://www.newspim.com/news/view/20261229000977"
+  },
+  {
+   "date": "2026-12-30 06:00",
+   "query": "보험설계사 AI",
+   "title": "[2027 키워드-M&A] '총자산 53조' 동양·ABL 통합법인 출범",
+   "desc": "국내를 넘어 해외로 눈을 돌린 보험사들은 인공지능(AI) 중심의 업무 혁신에도 박차를 가할 계획이다.... 동양생명과 ABL생명은 통합을 앞두고 전속 보험설계사 조직 확대를 통한 영업 경쟁력 강화에 총력을... ",
+   "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316002",
+   "naver": "https://www.fetv.co.kr/news/articleView.html?idxno=316002"
+  },
+  {
+   "date": "2026-12-30 05:10",
+   "query": "금감원 보험 제재",
+   "title": "[광화문]금융감독행정 쇄신의 첫 시험대",
+   "desc": "OK금융그룹의 예별손해보험(옛 MG손해보험) 인수 승인 심사다. OK금융은 지난 2일 예별손보 인수 승인을... 금감원 내부에서도 '이런 사안까지 지적하고 제재해야 되느냐'는 말이 나올 정도로 관련 규정을 기계적으로... ",
+   "url": "https://www.mt.co.kr/opinion/2026/12/30/2026122915311081275",
+   "naver": "https://n.news.naver.com/mnews/article/008/0005461709?sid=110"
+  },
+  {
+   "date": "2026-12-30 05:00",
+   "query": "금감원 보험 제재",
+   "title": "금감원 2인자 거쳐 금융권 요직으로",
+   "desc": "다른 4명도 금감원장, 생명보험협회장, 한국금융연수원장, 한국거래소 시장감시위원장 자리로 갔다. 이세훈... 수석부원장은 금감원의 예산과 인사를 총괄하고, 금융사 제재심의위원회 위원장도 맡는다. 금융권에 미치는... ",
+   "url": "https://www.sidae.com/article/2026122912580572338",
+   "naver": "https://n.news.naver.com/mnews/article/417/0001169611?sid=101"
+  },
+  {
+   "date": "2026-12-30 04:10",
+   "query": "GA 시책",
+   "title": "대형 GA 10곳 중 7곳 내부통제 '취약'…외형 성장에 관리체계는 뒷걸음",
+   "desc": "보험사들은 점유율 확대를 위해 GA에 막대한 시책(판매촉진비)을 쏟아붓고 GA는 이를 바탕으로 경력 설계사들을 영입한다. 그런데 이 과정에서 설계사들은 높은 수수료를 좇아 이직을 반복하며 부당승환 위험을 높일 수... ",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331692",
+   "naver": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331692"
+  },
+  {
+   "date": "2026-12-30 00:01",
+   "query": "GA 시책",
+   "title": "['26 금융권 결산 中] 투자손익에 울고 웃은 보험사…영업·자본구조 변...",
+   "desc": "지난 7월 금융위원회는 원수보험사 소속 설계사에게 적용하던 '1200%룰'을 GA 소속 설계사에게까지 확대 적용했다. 설계사 정착지원금과 시책 수수료 등도 한도 산정에 포함해 규제 우회를 막겠다는 취지다. 내년... ",
+   "url": "https://news.tf.co.kr/read/economy/2406548.htm",
+   "naver": "https://n.news.naver.com/mnews/article/629/0000566356?sid=101"
+  },
+  {
+   "date": "2026-12-29 18:18",
+   "query": "금감원 보험 제재",
+   "title": "[2026 증권시장 10대 뉴스] 조용한 날 없던 여의도…축포와 경보음 사이",
+   "desc": "이찬진 금감원장은 10월 국정감사에서 현장검사를 마치고 제재 절차를 밟겠다고 했다. 미래에셋증권은... 대신·미래에셋·삼성·NH 줄줄이 해킹…계좌 비밀번호도 샜다 은행과 보험사를 덮친 해킹이 하반기 증권가로... ",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143552",
+   "naver": "http://www.newslock.co.kr/news/articleView.html?idxno=143552"
+  },
+  {
+   "date": "2026-12-29 18:16",
+   "query": "보험 영업 AI",
+   "title": "김중현 메리츠화재 대표, 생성형 AI로 2만 N잡 설계사 고객 보장 분석·...",
+   "desc": "본업과 보험영업을 병행하는 설계사들의 영업 생산성을 높인다는 전략이다. 29일 보험업계에 따르면, 메리츠화재는 AI 세일즈 어시스턴트 ‘MeAI’를 통해 비대면 영업 플랫폼 ‘메리츠파트너스’ 소속 설계사들의... ",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612281940549044ed56b8e1f8_18",
+   "naver": "https://www.fntimes.com/html/view.php?ud=202612281940549044ed56b8e1f8_18"
+  },
+  {
+   "date": "2026-12-29 17:56",
+   "query": "보험설계사 AI",
+   "title": "[신년사] 하태경 보험연수원장 \"내년 독립경영 원년…AI·글로벌 사업 확...",
+   "desc": "AI 코칭 서비스와 교육 플랫폼을 고도화해 보험설계사 맞춤형 교육을 제공하고 보험업계 종사자의 AI 실무 활용 역량도 높일 방침이다. 디지털자산 교육 대상은 기존 일반인 중심에서 보험업권을 비롯한 금융권 전반으로... ",
+   "url": "https://www.ajunews.com/view/20261229174137947",
+   "naver": "https://www.ajunews.com/view/20261229174137947"
+  },
+  {
+   "date": "2026-12-29 17:47",
+   "query": "보험설계사 AI",
+   "title": "하태경 보험연수원장 \"내년 독립경영 원년…글로벌 AI 연수원 도약\" [신...",
+   "desc": "AI 코칭 서비스와 교육 플랫폼을 고도화해 보험설계사 맞춤형 교육을 제공하고 보험업계 종사자의 AI 실무 활용 역량도 강화한다. 디지털자산 교육 확대와 비트코인 장학금 제도 도입도 추진한다. 기존 일반인 중심의... ",
+   "url": "https://www.dailian.co.kr/news/view/1733397/?sc=Naver",
+   "naver": "https://n.news.naver.com/mnews/article/119/0003171913?sid=101"
+  },
+  {
+   "date": "2026-12-29 17:45",
+   "query": "보험설계사 AI",
+   "title": "하태경 보험연수원장 \"2027년 독립경영 원년…글로벌 AI 보험연수원 도...",
+   "desc": "교육 콘텐츠 개발부터 학습, 시험, 평가까지 교육 전반에 AI를 접목하고 AI 코칭 서비스를 고도화해 보험설계사 맞춤형 교육을 제공할 계획이다. 기존 일반인 중심의 디지털자산 교육은 보험업계를 비롯한 금융권... ",
+   "url": "https://www.news1.kr/finance/insurance-card/6402158",
+   "naver": "https://n.news.naver.com/mnews/article/421/0009371089?sid=101"
+  },
+  {
+   "date": "2026-12-29 17:42",
+   "query": "보험설계사 AI",
+   "title": "하태경 보험연수원장 \"독립경영 원년…AI 교육 확대\"",
+   "desc": "교육 분야에서는 AI 코칭 서비스와 교육 플랫폼을 고도화한다. 보험설계사 개인별 역량과 학습 수요를 반영한 맞춤형 교육을 제공하고 보험업계 종사자의 AI 실무 활용 능력을 높이는 과정도 확대한다. 디지털자산 교육의... ",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331704",
+   "naver": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331704"
+  },
+  {
+   "date": "2026-12-29 17:26",
+   "query": "보험업감독규정 개정",
+   "title": "동양생명, 해약준비금 완화로 배당 여력 커지나",
+   "desc": "보험업감독규정 개정은 내년 1월 이뤄질 예정이다. 동양생명 해약준비금, 한 분기 만에 1649억원 증가 동양생명의 올해 3분기 경영공시에 따르면 9월 말 해약환급금준비금은 1조5227억원으로 6월 말 1조3578억원보다... ",
+   "url": "https://www.newspost.kr/news/articleView.html?idxno=228924",
+   "naver": "https://www.newspost.kr/news/articleView.html?idxno=228924"
+  },
+  {
+   "date": "2026-12-29 17:22",
+   "query": "보험설계사 AI",
+   "title": "하태경 보험연수원장 \"독립경영 원년…글로벌 AI 보험연수원으로 도약\"",
+   "desc": "새로운 자격시험 방식을 모색하는 동시에 AI 코칭 서비스와 교육 플랫폼을 고도화해 보험설계사 맞춤형 교육을 제공할 예정이다. 기존 일반인 중심의 디지털자산 교육은 보험업권을 비롯한 금융권 전반으로 확대한다.... ",
+   "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771559",
+   "naver": "https://www.consumernews.co.kr/news/articleView.html?idxno=771559"
+  },
+  {
+   "date": "2026-12-29 17:18",
+   "query": "보험설계사 AI",
+   "title": "하태경 보험연수원장 \"2027년 독립경영 원년… AI·디지털자산 분야 혁신...",
+   "desc": "AI 코칭 서비스와 교육 플랫폼을 고도화해 보험설계사에게 맞춤형 교육을 제공하고 보험업계 종사자들의 AI 실무 활용 역량을 높일 방침이다. 디지털자산을 중심으로 변화하는 금융 환경에 대응할 수 있도록 기존 일반인... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94737",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94737"
+  },
+  {
+   "date": "2026-12-29 17:16",
+   "query": "보험 불완전판매",
+   "title": "\"땀 흘려 일한 대가, 왜 남이 받나\"…'판매수수료 4년 분급제'에 보험설...",
+   "desc": "일부에서는 '불완전판매'가 조장되는 부분도 있긴 했다\"고 말했다. 그러면서 \"단순히 보험 계약을 체결하는 것만으로는 수수료를 온전히 받을 수 없고 계약 유지까지 해야 하는 만큼 신계약 유치 중심에서 장기 계약 유지... ",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7201087",
+   "naver": "https://weekly.hankooki.com/news/articleView.html?idxno=7201087"
+  },
+  {
+   "date": "2026-12-29 17:14",
+   "query": "보험업감독규정 개정",
+   "title": "NICE신용평가 “해약환급금준비금 38.8조 줄어도 보험사 신용도 개선 제...",
+   "desc": "금융당국은 내년 1월 중 보험업감독규정 개정을 마치고 올해 말 결산부터 새 기준을 적용할 방침이다. 이익잉여금 부족으로 적립에 제약을 받던 보험사들은 기본자본비율 개선 효과를 기대할 수 있다. 현행... ",
+   "url": "https://www.globalepic.co.kr/view.php?ud=2026122917072726337cc35ccc5c_29",
+   "naver": "https://www.globalepic.co.kr/view.php?ud=2026122917072726337cc35ccc5c_29"
+  },
+  {
+   "date": "2026-12-29 17:10",
+   "query": "보험업감독규정 개정",
+   "title": "보험 준비금 부담 완화…한투證 \"메리츠금융 최대 수혜\"",
+   "desc": "새 기준을 올해 9월 말에 적용하면 보험업권의 준비금 규모는 67조 6000억 원에서 28조 8000억 원으로 줄어들... 금융위는 2027년 1월 감독규정을 개정해 2026년 말 결산부터 새 기준을 적용할 계획이다. 기존 준비금의 일시... ",
+   "url": "http://www.lkp.news/news/articleView.html?idxno=87714",
+   "naver": "http://www.lkp.news/news/articleView.html?idxno=87714"
+  },
+  {
+   "date": "2026-12-29 17:08",
+   "query": "보험업감독규정 개정",
+   "title": "나이스신용평가, 보험사 준비금 38.8조원 줄어도 '신용도 개선' 제한적",
+   "desc": "29일 나이스신용평가에 따르면, 금융당국의 제도 개편안을 올해 9월 말 기준으로 전면 적용하면 보험업권 해약환급금준비금은 67조6000억원에서 28조8000억원으로 감소한다. 당국은 내년 1월 감독규정을 개정해 올해 말... ",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518893",
+   "naver": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518893"
+  },
+  {
+   "date": "2026-12-29 17:06",
+   "query": "금감원 보험 제재",
+   "title": "NH농협금융지주 '논란'들로 확 꼬인 연말, '낙하산 회장' '금감원 점검 ...",
+   "desc": "이 전 수석부원장은 당시 금융회사와 임직원의 징계 수위를 심의하는 금감원 제재심의위원장을 겸하고 있어... NH농협생명과 NH농협손해보험, NH아문디자산운용, NH농협캐피탈, NH저축은행, NH선물에 새 수장을 앉히는 반면... ",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455530",
+   "naver": "https://www.businesspost.co.kr/BP?command=article_view&num=455530"
+  },
+  {
+   "date": "2026-12-29 17:04",
+   "query": "보험설계사 AI",
+   "title": "하태경 보험연수원장 \"2027년 독립경영 원년으로 삼겠다\"",
+   "desc": "교육 콘텐츠 개발부터 학습·시험·평가까지 AI를 접목하고 보험설계사 맞춤형 교육과 보험업계 종사자의 AI 실무 역량 강화에도 나선다. 기존 일반인 중심의 디지털자산 교육은 보험업권을 비롯한 금융권 전반으로... ",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=145833",
+   "naver": "http://www.popcornnews.net/news/articleView.html?idxno=145833"
+  },
+  {
+   "date": "2026-12-29 17:00",
+   "query": "보험 영업 AI",
+   "title": "미래에셋생명, 보장성·변액보험 투트랙 전략 가속…수익성 과제",
+   "desc": "지난 3월 26일 정기 주주총회에서 전략을 공식화한 데 이어, 이사회에서 국내 AI 반도체 설계 기업 리벨리온에 대한 투자도 의결했다. 보험영업을 넘어 미래 성장산업으로 투자 영역을 넓힌 첫 사례다. 호주 시드니... ",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899289",
+   "naver": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899289"
+  },
+  {
+   "date": "2026-12-29 16:56",
+   "query": "금감원 보험 제재",
+   "title": "삼성생명, 반복된 제재에 25.8억 과징금·과태료...임원 8명 징계",
+   "desc": "부당한 보험료 수취와 보험금 미지급 등 소비자 권익 침해에 이어 내부통제 책임자에 대한 성과급 지급 문제까지 확인되면서 금융당국의 제재를 받았다. 29일 금융감독원 제재내용 공개안에 따르면 금감원은 지난... ",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143649",
+   "naver": "http://www.newslock.co.kr/news/articleView.html?idxno=143649"
+  },
+  {
+   "date": "2026-12-29 16:44",
+   "query": "보험설계사 AI",
+   "title": "내년부터 월 80만원 벌면 고용보험 가입…실업급여 보험료율 2%로 인상",
+   "desc": "산업구조 변화와 인공지능(AI)·디지털 기술 발전으로 여러 사업장에서 짧은 시간 일하는 노동자가 늘면서... 이에 따라 산재보험 노무제공자 당연 적용 직종은 보험설계사와 퀵서비스기사, 택배기사 등 기존 19개에서... ",
+   "url": "https://www.metroseoul.co.kr/article/20261229500993",
+   "naver": "https://www.metroseoul.co.kr/article/20261229500993"
+  },
+  {
+   "date": "2026-12-29 16:40",
+   "query": "보험업감독규정 개정",
+   "title": "김동원 한화생명 부회장, 이번엔 진짜로 주주 배당할까",
+   "desc": "내년 1월 보험업감독규정을 개정해 올해 말 결산부터 적용될 예정이다. 이번 제도 개선에 기대를 걸고 있는 보험사 중 하나가 한화생명이다. 올해 3분기 말 별도 기준 해약환급금준비금은 추가 적립 예정액을 포함해... ",
+   "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262378",
+   "naver": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262378"
+  },
+  {
+   "date": "2026-12-29 16:35",
+   "query": "보험업감독규정 개정",
+   "title": "'해약환급금' 제도 개선에 보험사 배당 기대감 고조",
+   "desc": "금융당국은 내년 1월 중 보험업감독규정 개정을 완료해 올해 연말 결산부터 적용할 방침이다. 이번 개편으로 지난 9월말 기준 67조6000억원에 달했던 보험업계의 해약환급금준비금은 28조8000억원으로 57.4% 급감할 것으로... ",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509764",
+   "naver": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509764"
+  },
+  {
+   "date": "2026-12-29 16:34",
+   "query": "보험업감독규정 개정",
+   "title": "[단독] 금융당국, 생·손보사 소집…보험수수료 4년 분급제 최종 점검",
+   "desc": "금융당국은 이번 회의에서 각사가 개정된 보험업감독규정에 맞춰 수수료 지급체계 개편을 마쳤는지 확인하고, 제도 시행에 앞서 업계 건의사항도 청취할 예정이다. 내년 1월부터 보험사와 GA는 보험계약 체결 초기에... ",
+   "url": "https://www.ajunews.com/view/20261229150746039",
+   "naver": "https://www.ajunews.com/view/20261229150746039"
+  },
+  {
+   "date": "2026-12-29 16:22",
+   "query": "보험업감독규정 개정",
+   "title": "해약환급금준비금 개편, 보험사 자본관리 부담 완화… 신용도 개선은 제...",
+   "desc": "금융당국은 내년 1월 중 보험업감독규정 개정을 완료하고 올해 말 결산부터 개정 기준을 적용할 방침이다. 법인세 납부 부담을 줄이기 위해 올해부터 2031년까지 6년간 준비금을 단계적으로 환입할 수 있도록... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94733",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94733"
+  },
+  {
+   "date": "2026-12-29 16:18",
+   "query": "보험업감독규정 개정",
+   "title": "보험사 자본 부담 확 줄인다…삼성화재·DB손보도 수혜 기대",
+   "desc": "내년 1월 중 보험업감독규정 개정을 마무리하고 2026년 말 결산부터 개선된 기준을 적용할 계획이다. 제도 개선의 효과가 본격적으로 재무제표에 반영되면 보험사들의 자본정책과 배당정책에도 변화가 나타날 가능성이... ",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518875",
+   "naver": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518875"
+  },
+  {
+   "date": "2026-12-29 16:10",
+   "query": "보험설계사 AI",
+   "title": "[신년사] 하태경 보험연수원장 \"독립경영 원년…글로벌 교육 혁신 속도...",
+   "desc": "교육 분야에서는 AI 코칭 서비스와 교육 플랫폼을 고도화해 보험설계사 맞춤형 학습 환경을 조성하고 보험업계 종사자의 AI 실무 활용 역량을 높이는 데 주력한다. 디지털자산 교육 대상도 기존 일반인 중심에서 금융산업... ",
+   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=132043",
+   "naver": "https://www.ntoday.co.kr/news/articleView.html?idxno=132043"
+  },
+  {
+   "date": "2026-12-29 15:38",
+   "query": "보험업감독규정 개정",
+   "title": "해약환급금준비금 39兆 줄인다는데 배당 여력은 '글쎄' ···준비금 재누...",
+   "desc": "금융위원회는 다음달 중 보험업감독규정 개정을 마무리하고 올해 말 결산부터 적용할 계획이다. 준비금을 한꺼번에 환입하는 과정에서 발생하는 법인세 납부 부담을 완화하기 위해 오는 2031년까지 6년간 단계적으로... ",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426079",
+   "naver": "https://www.sisajournal-e.com/news/articleView.html?idxno=426079"
+  },
+  {
+   "date": "2026-12-29 15:28",
+   "query": "금감원 보험 제재",
+   "title": "관세청, 올해 무역기반 재정·금융범죄 4천666억 적발",
+   "desc": "금감원·중기부·조달청 등 관계기관 협업으로 단기간 성과 내년 협약기관 확대·정보분석 고도화로... 또한 지난 11월 26일에는 중소벤처기업부·조달청·금융정보분석원·금융감독원·한국무역보험공사·한국전력공사... ",
+   "url": "https://www.taxtimes.co.kr/news/article.html?no=278454",
+   "naver": "https://www.taxtimes.co.kr/news/article.html?no=278454"
+  },
+  {
+   "date": "2026-12-29 15:12",
+   "query": "보험설계사 AI",
+   "title": "'솔로라서2' 클라라, 父 당뇨 합병증에 눈물 \"더 챙겨드릴 것\"",
+   "desc": "애견 미용사부터 바리스타, 프리다이빙, 손해보험 설계사까지 여러 분야의 자격증을 취득한 그는 “못해도... 최근에는 인공지능(AI) 기술에도 관심을 갖게 됐다는 한보름은 유료 서비스를 이용해 반려견과 함께하는... ",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574349896113",
+   "naver": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574349896113"
+  },
+  {
+   "date": "2026-12-29 15:03",
+   "query": "보험 모집질서",
+   "title": "하태경 보험연수원장 “AI 부정행위 차단 TF 추진…비트코인 장학금도”",
+   "desc": "금융산업 종사자들이 디지털자산을 중심으로 재편되는 금융 질서를 이해하고 실무 역량을 갖출 수 있도록... 현재 진행 중인 부원장 공개 모집을 통해 보험산업에 대한 이해와 전문성, 경영역량을 두루 갖춘 적임자를... ",
+   "url": "https://www.dt.co.kr/article/12102983?ref=naver",
+   "naver": "https://n.news.naver.com/mnews/article/029/0003066838?sid=101"
+  },
+  {
+   "date": "2026-12-29 14:58",
+   "query": "보험설계사 AI",
+   "title": "[신년사]김용태 GA협회장 “2027년 소비자 신뢰 기반 질적 성장 추진”",
+   "desc": "판매수수료 분급제 대응…내부통제·보험판매 책임 강화 설계사 전문자격제도·AI 교육 확대…판매전문회사 법제화 추진 김용태 한국보험대리점(GA)협회장이 2027년 보험판매채널의 핵심 과제로 소비자 신뢰에 기반한... ",
+   "url": "https://www.nspna.com/news/?mode=view&newsid=842660",
+   "naver": "https://www.nspna.com/news/?mode=view&newsid=842660"
+  },
+  {
+   "date": "2026-12-29 14:52",
+   "query": "보험설계사 AI",
+   "title": "[신년사]하태경 보험연수원장 \"2027년 독립경영 원년…'글로벌 AI 보험연...",
+   "desc": "이와 함께 교육 콘텐츠 개발, 학습, 시험 및 평가 등 교육 전반에 AI를 접목하고 AI 코칭 서비스와 교육 플랫폼을 고도화해 보험설계사 맞춤형 교육을 제공하는 한편 보험업계 종사자의 AI 실무 활용 역량을 강화할... ",
+   "url": "https://view.asiae.co.kr/article/2026122914520089099",
+   "naver": "https://n.news.naver.com/mnews/article/277/0005862088?sid=101"
+  },
+  {
+   "date": "2026-12-29 14:42",
+   "query": "보험설계사 AI",
+   "title": "김용태 GA협회장 “판매수수료 분급제 안착·판매전문회사 법제화 추진...",
+   "desc": "보험설계사의 전문성을 높이기 위해 독립재무설계사(KIIFA) 제도 도입을 추진하고 기존 인증설계사 제도를 내실화한다. AI와 디지털 기술 활용 교육도 확대한다. 보험판매전문회사 제도 법제화에도 힘을 쏟는다. 국회 및... ",
+   "url": "https://www.etoday.co.kr/news/view/2666412",
+   "naver": "https://www.etoday.co.kr/news/view/2666412"
+  },
+  {
+   "date": "2026-12-29 14:22",
+   "query": "보험 불완전판매",
+   "title": "김용태 GA협회장 \"GA, 양적 성장 넘어 질적 성장해야\"[신년사]",
+   "desc": "부당승환계약 예방과 보험계약 유지·관리 강화를 통해 불완전판매를 줄이고 소비자 권익 보호에 나선다는 방침이다. 보험설계사의 전문성을 높이기 위한 제도 개선도 추진한다. 소비자보호인증설계사 제도를... ",
+   "url": "https://www.newsis.com/view/NISX20261229_0003927657",
+   "naver": "https://n.news.naver.com/mnews/article/003/0014412440?sid=101"
+  },
+  {
+   "date": "2026-12-29 14:04",
+   "query": "보험설계사 AI",
+   "title": "[파워인터뷰] 김성욱 보만세 대표 \"설계사가 커야 회사도 산다...중립성...",
+   "desc": "판매수수료 체계 개편과 4년 분급 전환, 여기에 인공지능(AI) 기술 확산까지 맞물리며 보험설계사의 영업 방식은 물론 법인보험대리점(GA)의 경영 문법 자체를 다시 쓰게 만들고 있다. [사진=보만세 ]  2027년 보험산업이... ",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=574022",
+   "naver": "https://www.joongangenews.com/news/articleView.html?idxno=574022"
+  },
+  {
+   "date": "2026-12-29 13:56",
+   "query": "보험 불완전판매",
+   "title": "금감원 \"사회초년생 목돈 마련에 종신보험 부적합\"",
+   "desc": "사회초년생 대상 종신보험 불완전판매 민원사례 (자료=금융감독원) 저축상품으로 알고 맺은 월 51만8000원 계약 2026년 4월 초임 하사에게 접근한 설계사는 자신을 군 경제교육 담당관이라고 소개했다. 목돈을 모으려던... ",
+   "url": "http://www.dailypop.kr/news/articleView.html?idxno=106310",
+   "naver": "http://www.dailypop.kr/news/articleView.html?idxno=106310"
+  },
+  {
+   "date": "2026-12-29 13:52",
+   "query": "금감원 보험 제재",
+   "title": "고객 연락처 허위 기재하고 검사자료는 조작… 자금세탁방지 위반 백태",
+   "desc": "은행·보험·전자금융·가상자산·카지노 등 10개 업권의 주요 제재 사례 100건을 추렸다. 위반 사례 중에는... 수정해 금감원에 제출했다. 검사반이 이런 사실을 알지 못하도록 전산시스템 일부 기능을 숨기기도 했다.... ",
+   "url": "https://www.hankookilbo.com/news/article/A2026122910520005894?did=NA",
+   "naver": "https://n.news.naver.com/mnews/article/469/0000974218?sid=101"
+  },
+  {
+   "date": "2026-12-29 13:38",
+   "query": "보험 불완전판매",
+   "title": "“저축인 줄 알았는데요?”…종신보험 불완전판매, 계약 취소 가능할까",
+   "desc": "종신보험에 가입한 상태에서 불완전판매였다는 사실을 알게 됐을 때는 어떻게 해야 할까. 보험증권을 받은 날부터 15일 이내이거나 청약일로부터 30일 이내라면 청약철회가 가능하다. 보험업법에 따라 보험사는 청약철회... ",
+   "url": "https://www.mk.co.kr/article/12244977",
+   "naver": "https://n.news.naver.com/mnews/article/009/0005784065?sid=101"
+  },
+  {
+   "date": "2026-12-29 13:06",
+   "query": "보험 모집질서",
+   "title": "김용태 보험GA협회장 \"소비자 신뢰 기반 질적 성장\"…판매전문회사 법제...",
+   "desc": "주호영·민병덕 의원이 각각 대표발의한 보험업법 개정안은 지난 11월 국회 정무위원회 심사 단계에 진입했다. 다만 금융당국은 기존 모집질서 개선책의 안착이 우선이라는 신중한 입장을 유지하고 있어 향후 법안... ",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=373085",
+   "naver": "http://www.ftoday.co.kr/news/articleView.html?idxno=373085"
+  },
+  {
+   "date": "2026-12-29 13:02",
+   "query": "보험 영업 AI",
+   "title": "성대규 동양생명 대표, 디지털 영업지원·AI 서비스 고도화…고객 접점...",
+   "desc": "프로젝트에서는 대면 영업채널의 고객·계약 통합관리 플랫폼인 ‘엔젤플래너’ 개편과 비대면 영업채널의 ‘보이는 텔레마케팅(TM)’ 서비스 도입 등을 핵심 과제로 추진했다. 이와 함께 AI 컨택센터 운영과 보험금... ",
+   "url": "https://www.fntimes.com/html/view.php?ud=2026122817212139199efc5ce4ae_18",
+   "naver": "https://www.fntimes.com/html/view.php?ud=2026122817212139199efc5ce4ae_18"
+  },
+  {
+   "date": "2026-12-29 12:12",
+   "query": "보험 불완전판매",
+   "title": "하태경 보험연수원장 \"외부의 부당한 인사 개입은 결코 용인하지 않겠다...",
+   "desc": "앞서 하 원장은 지난 1월 신년 기자간담회에서 베트남의 보험 판매 경쟁이 치열하고 불완전판매와 보험사기가 발생하고 있어 체계적인 교육이 필요하다고 설명했다. 당시 베트남에 진출한 국내 보험사들과 현지 교육과정... ",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=122231",
+   "naver": "https://www.businessplus.kr/news/articleView.html?idxno=122231"
+  },
+  {
+   "date": "2026-12-29 11:54",
+   "query": "보험 모집질서",
+   "title": "[2027 신년사] 하태경 보험연수원장 \"AI 보험교육 혁신…해외 기반도 마...",
+   "desc": "교육을 보험권을 비롯한 금융권 전반으로 확대해 디지털 자산을 중심으로 재편되는 금융 질서를 이해하고... 공개 모집을 통해 보험산업에 대한 이해와 전문성, 경영 역량을 갖춘 적임자를 선임하겠다\"고 밝혔다.... ",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451686",
+   "naver": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451686"
+  },
+  {
+   "date": "2026-12-29 11:50",
+   "query": "보험 영업 AI",
+   "title": "'아이지넷, 보험 가망고객 DB 판매↑ 1~3Q 영업익 369%↑'…더밸류연구소...",
+   "desc": "아이지넷은 인공지능(AI) 보험 진단 엔진과 보험약관 데이터베이스, 보닥 앱 등의 개발에 투자해 왔다. 기존에 구축한 기술과 플랫폼을 활용해 추가적인 매출을 올리면서 매출 증가율보다 영업이익 증가율이... ",
+   "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204847",
+   "naver": "http://www.thevaluenews.co.kr/news/view.php?idx=204847"
+  },
+  {
+   "date": "2026-12-29 11:30",
+   "query": "금감원 보험 제재",
+   "title": "\"감독하던 농협금융 수장으로\"…이세훈 앞에 놓인 취업심사, 강태영과 ...",
+   "desc": "심의하는 제재심의위원회 위원장을 맡아왔다. 특히 금감원은 지난 10월 26일 NH농협은행에 기관경고 조치를... 은행과 증권이 그룹 실적을 견인한 반면 NH농협생명과 NH농협손해보험의 3분기 누적 순이익은 전년 동기 대비... ",
+   "url": "https://news.tf.co.kr/read/economy/2406458.htm",
+   "naver": "https://n.news.naver.com/mnews/article/629/0000566031?sid=101"
+  },
+  {
+   "date": "2026-12-29 10:44",
+   "query": "금감원 보험 제재",
+   "title": "자금세탁 검사 앞두고 고객 기록 2만7천건 조작…FIU, 제재 100건 공개",
+   "desc": "자금세탁방지 검사를 위탁받은 기관과 유관기관이 제재 정보를 신속하게 공유해 달라고 요청한 데 따른 것이다. ◆ 전산 조회 권한 제한해 검사 방해 고객확인 기록을 조작한 은행은 현장검사 직전 금감원 검사반의... ",
+   "url": "https://www.raonnews.com/news/article.html?no=63993",
+   "naver": "https://www.raonnews.com/news/article.html?no=63993"
+  },
+  {
+   "date": "2026-12-29 10:20",
+   "query": "보험 모집질서",
+   "title": "김용태 GA협회장 \"2027년은 질적 성장의 원년…보험판매전문회사 법제화...",
+   "desc": "토대로 보험모집의 전문성과 판매 책임을 높여 소비자 신뢰를 확보해야 할 시점\"이라고 강조했다. 실제로 GA... 내부통제와 건전한 영업 질서 확립을 위한 조치도 병행한다. 협회는 GA의 규모와 특성을 반영한 맞춤형... ",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573980",
+   "naver": "https://www.joongangenews.com/news/articleView.html?idxno=573980"
+  },
+  {
+   "date": "2026-12-29 09:46",
+   "query": "보험 영업 AI",
+   "title": "배양숙 글로벌인사이트포럼 대표 - 나를 지킨 인문학을 다음 세대에게 ...",
+   "desc": "포브스코리아(Forbes Korea) = 여경미 기자 AI로 결과를 얻는 속도는 빨라졌지만 질문하고 사유하는 과정은... 지인은 \"생명보험회사의 상위 영업 전문가들이 종합재무설계로 부와 명예, 존경을 얻고 있다\"고 대답했다.... ",
+   "url": "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403158",
+   "naver": "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403158"
+  },
+  {
+   "date": "2026-12-29 09:44",
+   "query": "보험 불완전판매",
+   "title": "\"적금보다 쏠쏠해요\" 솔깃해 매달 31만원 쪼개 넣었는데…초년생 등친 ...",
+   "desc": "28일 금융권에 따르면 금융감독원이 공개한 '최근 민원 사례로 알아보는 생명보험 가입·유지 시 유의사항'에는 사회초년생을 대상으로 한 종신보험 불완전판매 사례가 담겼다. 2024년 12월 20세 신입 공무원 A씨는... ",
+   "url": "https://view.asiae.co.kr/article/2026122909380367806",
+   "naver": "https://n.news.naver.com/mnews/article/277/0005861863?sid=101"
+  },
+  {
+   "date": "2026-12-29 08:32",
+   "query": "금감원 보험 제재",
+   "title": "[더벨][Sanction Radar] GA 내부통제 성적 나온다…'지사·DB 관리' 승부...",
+   "desc": "금감원은 기존 평가 항목의 배점도 대폭 조정했다. 보험계약 유지율의 비중을 줄인 반면 과거 제재 이력과 금융사고가 평가 결과에 미치는 영향은 키웠다. 평가 결과가 금감원의 검사 대상 선정에도 활용되는 만큼... ",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612111451210640107252",
+   "naver": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612111451210640107252"
+  },
+  {
+   "date": "2026-12-29 08:24",
+   "query": "금감원 보험 제재",
+   "title": "[퇴직연금, 누가 굴리나(中)] 금융사들, 수탁법인 세울 길 열리지만 출...",
+   "desc": "수탁법인이지만, 금감원의 검사 대상에는 여러 기업이나 노사단체가 함께 세우는 '연합형' 수탁법인 등 다른 유형도 포함된다. 감독과 검사의 구체적인 범위는 시행령에서 정하도록 했다. 제재에도 노동부와 금융위가... ",
+   "url": "https://www.globalepic.co.kr/view.php?ud=2026122908150999847cc35ccc5c_29",
+   "naver": "https://www.globalepic.co.kr/view.php?ud=2026122908150999847cc35ccc5c_29"
+  },
+  {
+   "date": "2026-12-29 07:02",
+   "query": "보험 판매중지",
+   "title": "[Who Is ?] 송미령 농림축산식품부 장관",
+   "desc": "농어업재해보험법, 농어업재해대책법 개정안에 대해 반대입장을 밝혔다. 앞서 송미령은 2023년부터... 정도 판매돼 시장 수요가 전체 30%에 불과했다\"며 \"정책을 폐기하고 그 예산으로 쌀값 안정을 도모하는게 현실적인... ",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455369",
+   "naver": "https://www.businesspost.co.kr/BP?command=article_view&num=455369"
+  },
+  {
+   "date": "2026-12-29 06:50",
+   "query": "GA 시책",
+   "title": "[5세대 실손, 반년 성적표②] 가입자·보험사·설계사 모두 '요지부동'…...",
+   "desc": "삼성생명은 5세대 실손을 법인보험대리점(GA)에서 팔지 않고 전속 설계사 중심으로 판매하고 있다. 4세대... [제작=뉴스투데이, ChatGPT] ■ 4세대 땐 시책, 이번엔 민원 부담 영업 현장의 동력도 약하다. 업계에 따르면... ",
+   "url": "https://www.news2day.co.kr/article/20261228500289",
+   "naver": "https://www.news2day.co.kr/article/20261228500289"
+  },
+  {
+   "date": "2026-12-28 19:12",
+   "query": "보험설계사 제재",
+   "title": "대형 GA 70곳 중 52곳 내부통제 '취약·위험'…지사형 90% 달해",
+   "desc": "금융감독원은 지난해 말 기준 소속 보험설계사 500명 이상인 대형 GA 70곳을 대상으로 내부통제 실태를... 엄격하게 검사·제재하여 소비자 피해가 발생하지 않도록 지속 노력하겠다\"고 밝혔다. [소비자가만드는신문=]",
+   "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771480",
+   "naver": "https://www.consumernews.co.kr/news/articleView.html?idxno=771480"
+  },
+  {
+   "date": "2026-12-28 18:16",
+   "query": "보험설계사 제재",
+   "title": "보험사, 해약 대비 준비금 39조원 덜 쌓는다",
+   "desc": "설계사 수수료 경쟁에 불필요한 보험 갈아타기 우려 준비금 규제가 완화되면 보험사들이 설계사에게 더... 지금은 상위법의 위임 근거가 모호해 감독규정을 어겨도 제재하기 어려웠다는 설명이다. 개정안이 통과되면... ",
+   "url": "https://www.kukinews.com/article/view/kuk202612280160?mtm_campaign=naver",
+   "naver": "https://www.kukinews.com/article/view/kuk202612280160?mtm_campaign=naver"
+  },
+  {
+   "date": "2026-12-28 17:52",
+   "query": "금감원 보험 제재",
+   "title": "한은 국회로, 예보 청와대로…금융권 이전 반대 물결",
+   "desc": "김영헌 예금보험공사 노동조합 위원장이 28일 서울 중구 예보 본사 정문 앞에서 열린 지역이전 반대... 노조에 따르면 지난 2024년 이후 72차례 열린 금감원 제재심의위원회에 당연직 위원인 금융위 담당 국장이 출석한... ",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200887",
+   "naver": "https://weekly.hankooki.com/news/articleView.html?idxno=7200887"
+  },
+  {
+   "date": "2026-12-28 17:40",
+   "query": "금감원 보험 제재",
+   "title": "금감원 안창국 첫 출근 무산…노조 \"깜깜이 권한행사\"",
+   "desc": "금융위·금감원 간 제재 과정에서 발생하는 이견의 조율 방안을 명확히 밝힐 것을 촉구했다. 안... 금융위는 22일 금감원과 금융지주 8곳, 증권사, 보험사, 정책금융회사 등이 참석한 가운데 제6차 생산적 금융 협의체... ",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2125051",
+   "naver": "http://www.4th.kr/news/articleView.html?idxno=2125051"
+  },
+  {
+   "date": "2026-12-28 17:26",
+   "query": "금감원 보험 제재",
+   "title": "\"보험료 더 받고 보험금 덜 지급\" 삼성생명 과징금..임원 8명 제재",
+   "desc": "보험금을 덜 지급한 사실 등이 금융감독원 검사에서 적발돼 25억원대 과징금·과태료를 부과받은 것으로 확인됐다. 금융감독원 제재내용 공개안에 따르면 금감원은... ",
+   "url": "http://www.breaknews.com/1264585",
+   "naver": "http://www.breaknews.com/1264585"
+  },
+  {
+   "date": "2026-12-28 17:12",
+   "query": "보험설계사 제재",
+   "title": "대형 GA 절반 가까이 내부통제 최하위…금감원, 상시감시 강화",
+   "desc": "설계사가 보험 리모델링을 권유하는 과정에서 기존 계약과 신규 계약을 충분히 비교·설명했는지 확인하는... 위반 행위에 대해서는 엄격하게 검사·제재해 소비자 피해가 발생하지 않도록 지속 노력하겠다\"고 말했다.",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=760989",
+   "naver": "http://www.newsprime.co.kr/news/article.html?no=760989"
+  },
+  {
+   "date": "2026-12-28 17:08",
+   "query": "보험설계사 제재",
+   "title": "대형 GA 절반 내부통제 60점 미만…90점 이상 '0곳'",
+   "desc": "28일 금융감독원이 지난해 말 기준 소속 보험설계사 500명 이상 대형 GA 70곳을 대상으로 실시한 '내부통제... 내부통제를 게을리해 발생하는 법규 위반 행위에 대해서는 엄격하게 제재할 계획\"이라고 강조했다.",
+   "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316074",
+   "naver": "https://www.fetv.co.kr/news/articleView.html?idxno=316074"
+  },
+  {
+   "date": "2026-12-28 17:06",
+   "query": "보험 모집질서",
+   "title": "보험 판매 현장에 켜진 경고등…대형 GA 74% 내부통제 미흡",
+   "desc": "외형보다 내실…보험 모집질서 관리 강화 이번 평가에서는 소비자 피해로 이어질 수 있는 보험 모집 과정의 취약점도 확인됐다. 대표적으로 보험 리모델링 과정에서 설계사가 기존 계약과 신규 계약의 주요 내용을... ",
+   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=132010",
+   "naver": "https://www.ntoday.co.kr/news/articleView.html?idxno=132010"
+  },
+  {
+   "date": "2026-12-28 17:01",
+   "query": "금감원 보험 제재",
+   "title": "[2026 금융 결산] 은행 이자이익 48조…보험 순익 4년래 최저·연체율 10...",
+   "desc": "반면 생명보험사 순이익은 4년 만에 가장 적은 수준으로 줄었다. 은행 대출 연체율은 10월 기준 10년 만에... 금융회사를 검사·감독하던 금감원 고위직 출신이 피감기관인 금융지주 수장 후보로 오르면서 인사... ",
+   "url": "https://thetracker.co.kr/View.aspx?No=4376648",
+   "naver": "https://thetracker.co.kr/View.aspx?No=4376648"
+  },
+  {
+   "date": "2026-12-28 17:00",
+   "query": "금감원 보험 제재",
+   "title": "대형 GA 74.3% 내부통제 취약·위험…우수 등급 전무",
+   "desc": "금감원은 보험설계사의 금품 제공과 모집인 명의 불일치에 대해서도 소비자의 주의를 당부했다. 실제 모집... 갖추도록 평가 수준을 높이고 내부통제 소홀에 따른 법규 위반행위를 엄격하게 검사·제재할 방침이다.",
+   "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213731",
+   "naver": "https://www.lcnews.co.kr/news/articleView.html?idxno=213731"
+  },
+  {
+   "date": "2026-12-28 16:52",
+   "query": "금감원 보험 제재",
+   "title": "금감원 부원장 인사...수석부원장 안창국, 자본시장 서재완 임명",
+   "desc": "2024년 3월 은행·보험 등 금융산업 정책을 담당하는 금융산업국장에 임명됐고 지난해 10월 금융위 상임위원에 올랐다. 금감원 내 '2인자'인 수석부원장은 인사·예산 등 조직 운영과 제재심의, 정보기술(IT)·디지털금융... ",
+   "url": "https://www.peoplewatch.co.kr/article/view/ppw202612280019",
+   "naver": "https://www.peoplewatch.co.kr/article/view/ppw202612280019"
+  },
+  {
+   "date": "2026-12-28 16:46",
+   "query": "보험 판매중지",
+   "title": "[보험분쟁 실록] 퇴직하면 끊기는 단체실손…개인실손으로 전환하려면",
+   "desc": "또한 중지했던 개인실손을 재개할 때 재개 시점에 보험회사가 판매하거나 보유 중인 상품뿐 아니라 중지 당시 가입했던 상품도 선택할 수 있도록 했습니다. 다만 보장내용 변경주기 경과 여부 등 계약 조건에 따라 재개... ",
+   "url": "https://www.tfmedia.co.kr/news/article.html?no=210172",
+   "naver": "https://www.tfmedia.co.kr/news/article.html?no=210172"
+  },
+  {
+   "date": "2026-12-28 16:44",
+   "query": "보험 모집질서",
+   "title": "대형 GA 10곳 중 7곳 내부통제 ‘취약·위험’…금감원, 상시감시 '강화...",
+   "desc": "금융감독원은 내부통제 취약 GA에 대한 상시감시를 강화하고 소비자 보호와 보험 모집질서 확립을 위한 내부통제 개선을 유도할 방침이다. 서울 영등포구 여의도에 위치한 금융감독원 전경. [사진=더밸류뉴스]... ",
+   "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204806",
+   "naver": "http://www.thevaluenews.co.kr/news/view.php?idx=204806"
+  },
+  {
+   "date": "2026-12-28 16:42",
+   "query": "금감원 보험 제재",
+   "title": "[위클리오늘] 대형 GA 70곳 중 52곳 내부통제 '취약' 이하···34곳은 '위...",
+   "desc": "보험설계사가 고객에게 보험 상품을 설명하는 모습. 소속 설계사 500명 이상 대형 법인보험대리점(GA) 70곳... 금감원은 \"GA가 내부통제를 게을리해 생기는 법규 위반은 엄격하게 검사·제재하겠다\"고 강조했다.",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807065",
+   "naver": "http://www.weeklytoday.com/news/articleView.html?idxno=807065"
+  },
+  {
+   "date": "2026-12-28 16:28",
+   "query": "금감원 보험 제재",
+   "title": "[필드뒷얘기] 금감원 노조, 한은 연대 선긋는 까닭은",
+   "desc": "지금은 금융기관에 자료를 요구하거나 금감원에 공동 검사를 요청할 수 있을 뿐 단독 검사권과 제재 권한은... 한은과 예금보험공사 등 6개 기관 노조는 오는 31일 서울 광화문에서 공동 집회를 열 예정이며, 한은 노조는... ",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226777",
+   "naver": "https://www.kbanker.co.kr/news/articleView.html?idxno=226777"
+  },
+  {
+   "date": "2026-12-28 16:28",
+   "query": "보험 영업 AI",
+   "title": "[KB금융지주 인사추적] 이재근 첫 연말 인사… 재무·리스크관리 발탁,...",
+   "desc": "내년부터는 7개 사업부문총괄을 두고 은행과 증권, 보험 경영진에게 각 사업을 맡긴다. KB금융지주는 지난... 국민은행은 이번 조직개편에서 디지털영업그룹을 AI·디지털영업그룹으로 변경한다. AI·디지털전환... ",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088784",
+   "naver": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088784"
+  },
+  {
+   "date": "2026-12-28 16:08",
+   "query": "보험 모집질서",
+   "title": "대형 GA 내부통제 살펴봤더니...절반이 '최하 등급'",
+   "desc": "대대적으로 보험개혁을 추진한 상황을 감안하면 충격적인 결과로 볼 수 있다. 금감원은 “GA가 외형에 안주하지 않고 소비자 보호 및 모집질서 확립을 위한 실효성 있는 내부통제 환경을 마련하고, 적극적인... ",
+   "url": "https://theviewers.co.kr/View.aspx?No=4376851",
+   "naver": "https://theviewers.co.kr/View.aspx?No=4376851"
+  },
+  {
+   "date": "2026-12-28 15:50",
+   "query": "보험 모집질서",
+   "title": "대형 보험대리점 70곳 중 52곳 내부통제 '취약·위험'",
+   "desc": "국내 대형 법인보험대리점(GA) 10곳 가운데 7곳 이상이 지난해 내부통제 실태 평가에서 '취약' 또는 '위험... 금감원은 \"GA가 외형에 안주하지 않고 소비자 보호와 모집 질서 확립을 위해 적극적인 내부통제 활동 등... ",
+   "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005993348",
+   "naver": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005993348"
+  },
+  {
+   "date": "2026-12-28 15:49",
+   "query": "보험 모집질서",
+   "title": "금감원, 보험대리점 내부통제 '고삐'…대형사 74%가 '취약·위험'",
+   "desc": "내부 규정이나 절차를 마련하는 데 그치지 않고 소비자 보호와 보험 모집 질서 확립을 위해 실질적인 관리·감독을 하고 있는지 평가 기준을 강화했다. 보험 가입 과정에서 주의 사항도 안내했다. 보험 리모델링을... ",
+   "url": "https://news.tf.co.kr/read/economy/2406127.htm",
+   "naver": "https://n.news.naver.com/mnews/article/629/0000565785?sid=101"
+  },
+  {
+   "date": "2026-12-28 15:28",
+   "query": "보험 모집질서",
+   "title": "대형 GA 70곳 중 52곳 내부통제 ‘취약·위험’…1등급 전무",
+   "desc": "설계사 500인 이상을 거느리며 보험 판매 시장의 핵심 축으로 몸집을 키웠지만, 소비자 보호와 모집 질서를 뒷받침할 내부통제 역량은 외형 성장을 따라가지 못하고 있다는 진단이다. 평균 4등급 ‘취약’... ",
+   "url": "https://www.globalepic.co.kr/view.php?ud=2026122815251733207cc35ccc5c_29",
+   "naver": "https://www.globalepic.co.kr/view.php?ud=2026122815251733207cc35ccc5c_29"
+  },
+  {
+   "date": "2026-12-28 14:38",
+   "query": "보험 영업 AI",
+   "title": "보험사 해약환급금준비금 39조원 줄어든다…사업비 규제는 강화",
+   "desc": "/제공=뉴스1금융당국이 새 국제회계기준(IFRS17) 도입 이후 나타난 보험업계의 과도한 영업경쟁과 보험부채... 머니투데이방송 MTN 기자Copyright ⓒ MTN All Rights Reserved. 무단전재 및 수집, 복사, 재배포, AI 학습 이용 등 금지",
+   "url": "https://news.mtn.co.kr/article/2026122810540559707",
+   "naver": "https://news.mtn.co.kr/article/2026122810540559707"
+  },
+  {
+   "date": "2026-12-28 14:32",
+   "query": "보험 모집질서",
+   "title": "대형 GA 10곳 중 7곳 내부통제 '취약·위험'…금감원, 상시감시·검사 강...",
+   "desc": "금융감독원의 대형 법인보험대리점(GA) 내부통제 실태 평가에서 평가 대상 70곳 중 52곳(74.3%)이 '취약... 분급제 시행과 함께 GA에 대한 1200%룰 확대 적용, 비교·설명 의무 강화 등을 추진하며 모집 질서 확립에 나서고 있다.",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=221459",
+   "naver": "http://www.srtimes.kr/news/articleView.html?idxno=221459"
+  },
+  {
+   "date": "2026-12-28 14:19",
+   "query": "GA 시책",
+   "title": "보험 판매 ‘판’ 바뀌는데…대형 GA 74%는 내부통제 ‘낙제점’",
+   "desc": "GA 소속 설계사에게도 1년 차 수수료를 월 보험료의 12배 이내로 묶는 '1200%룰'이 적용되고, 정착지원금과 시책 수수료도 한도에 포함된다. 설계사가 회사를 옮기거나 그만두더라도 해당 계약을 관리할 설계사를 새로... ",
+   "url": "https://www.dt.co.kr/article/12102703?ref=naver",
+   "naver": "https://n.news.naver.com/mnews/article/029/0003066559?sid=101"
+  },
+  {
+   "date": "2026-12-28 14:00",
+   "query": "GA 시책",
+   "title": "보험사 사업비 경쟁 '과열'…금융당국, 준비금 규제 풀고 수수료 죈다",
+   "desc": "보험사들이 비슷한 상품을 내놓으면서 여러 보험사의 상품을 판매하는 법인보험대리점(GA)에 대한... 특히 판매 실적에 따라 추가로 지급하는 판매촉진비(시책)가 기본 수수료보다 훨씬 빠르게 늘었다. 금융당국은... ",
+   "url": "https://www.news1.kr/finance/insurance-card/6400266",
+   "naver": "https://n.news.naver.com/mnews/article/421/0009367913?sid=101"
+  },
+  {
+   "date": "2026-12-28 14:00",
+   "query": "보험 영업 AI",
+   "title": "보험사 해약환급금준비금 39조원 줄어든다…배당 여력 확대",
+   "desc": "이어지면서 보험업계에서는 제도 개선 요구가 지속적으로 제기돼 왔다. [AI 일러스트=이윤애 기자]... ◆ IFRS17 도입 4년…상품 쏠림·낙관적 계리가정은 과제 이날 회의에서는 IFRS17 도입 이후 나타난 보험사의 영업행태... ",
+   "url": "https://www.newspim.com/news/view/20261228000657",
+   "naver": "https://www.newspim.com/news/view/20261228000657"
+  },
+  {
+   "date": "2026-12-28 12:24",
+   "query": "보험 영업 AI",
+   "title": "대형 GA 74% 내부통제 '취약·위험'…지사형은 90% 달해",
+   "desc": "금감원은 지난 2022년부터 보험업법령상 영업기준 작성과 준법감시인 선임 의무가 있는 소속 설계사 500인... 법규 위반 행위에 대해서는 엄격한 검사와 제재에 나설 방침이다. 자료/ 금감원 발표자료를 바탕으로 AI가 작성",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111147",
+   "naver": "http://www.fins.co.kr/news/articleView.html?idxno=111147"
+  },
+  {
+   "date": "2026-12-28 11:28",
+   "query": "보험 영업 AI",
+   "title": "[KB금융 현안] ③ 오병주 신임 대표 시대 개막...KB손보, 글로벌 성과 창...",
+   "desc": "보험금 심사와 영업처럼 소비자와 맞닿은 업무에서 AI 전환 속도를 높일 것으로 보인다. 아울러, 전사 업무 절차를 다시 설계할 프로세스혁신파트도 새로 생겨 업무 추진이 한층 탄력을 받을 전망이다.... ",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309020",
+   "naver": "https://www.financialpost.co.kr/news/articleView.html?idxno=309020"
+  },
+  {
+   "date": "2026-12-28 07:14",
+   "query": "보험 판매중지",
+   "title": "[에코프로비엠 리스크] 오창 사망사고 벌금 1억원… 캐나다선 1567억원 ...",
+   "desc": "대전지방고용노동청은 CAM4와 CAM4N 공장에 전면작업중지 명령을 내렸다. 직접적인 화재 피해가 없었던 CAM4... 오창공장 화재에 따른 재산상 손해를 놓고 보험금 소송도 진행 중이다. 에코프로비엠은 보험사를 상대로... ",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088660",
+   "naver": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088660"
+  },
+  {
+   "date": "2026-12-28 06:01",
+   "query": "보험 판매중지",
+   "title": "[삶] \"여직원은 하루에 30번 욕설 들어요…남직원은 안 듣는다는데\"",
+   "desc": "우발적으로 그런 피해를 입은 직원에게는 업무를 바로 중지토록 하고, 다른 사람이 악성 민원인을 상대토록... 그리고 계산원뿐 아니라 마트의 판매원들을 위한 의자도 비치해야 한다고 본다. 판매원은 천천히 걸어 다니기... ",
+   "url": "https://www.yna.co.kr/view/AKR20261227057300546?input=1195m",
+   "naver": "https://n.news.naver.com/mnews/article/001/0016522275?sid=102"
+  },
+  {
+   "date": "2026-12-28 00:02",
+   "query": "보험 영업 AI",
+   "title": "[지점 탐방] 메타리치 이룸본부, 역량 갖춘 리더들과 '동반 성장' 체계 ...",
+   "desc": "최근에는 인공지능(AI)을 영업과 고객관리 업무에 적극 활용하고 있다. AI를 활용해 복잡한 보험약관을 비교하고 보장분석 보고서를 작성하는 한편, 전자명함과 현장 업무용 앱(App)도 직접 개발·배포하고 있다. 메타리치... ",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94551",
+   "naver": "https://www.insnews.co.kr/news/articleView.html?idxno=94551"
+  },
+  {
+   "date": "2026-12-27 21:40",
+   "query": "보험 영업 AI",
+   "title": "[한국보건산업진흥원 2026년 창업도약패키지 선정기업] 지능형 보험정보...",
+   "desc": "2025년 창업진흥원 초기창업패키지, 2026년 창업진흥원 창업도약패키지사업에 연속으로 선정되어 보험 도메인에서 AI 기술을 접목을 고도화하고 있다. 도상인 대표는 25년간 교보생명보험에서 현장영업, 프로세스혁신... ",
+   "url": "https://magazine.hankyung.com/job-joy/article/202612262716d",
+   "naver": "https://magazine.hankyung.com/job-joy/article/202612262716d"
+  },
+  {
+   "date": "2026-12-27 12:00",
+   "query": "보험 판매중지",
+   "title": "'우리아이자립펀드' 노후 자산까지⋯\"개인연금·IRP 연계해야\"",
+   "desc": "어린이펀드의 설정액이 감소하고 교육보험은 판매가 중지되는 등 시장 규모가 줄고 있다. 주요국들은 아동기에 만든 자산을 노후까지 연계하는 제도를 운영·준비 중이다. 독일의 조기가입연금은 노후 자산 형성을... ",
+   "url": "http://www.inews24.com/view/9992004",
+   "naver": "https://n.news.naver.com/mnews/article/031/0001087234?sid=101"
+  },
+  {
+   "date": "2026-12-27 07:02",
+   "query": "보험 판매중지",
+   "title": "[Who Is ?] 송근석 HK이노엔 대표이사 사장",
+   "desc": "8종의 판매 중지와 회수에 나섰다. 회수 대상은 소비기한이 2026년 4월14일부터 6월17일까지로 표시된... 보건복지부는 2018년 3월 불법 리베이트 제공과 관련된 11개 제약사 의약품의 보험약가를 인하하는 조치를... ",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454901",
+   "naver": "https://www.businesspost.co.kr/BP?command=article_view&num=454901"
+  },
+  {
+   "date": "2026-12-27 06:02",
+   "query": "보험 영업 AI",
+   "title": "홍원학 삼성생명 대표, AI로 영업 전 과정 혁신…고객 맞춤형 상담 강화...",
+   "desc": "삼성생명 관계자는 “고객에게 보다 편리하고 전문적인 보장 컨설팅 서비스를 제공하기 위해 보험설계사(FC)의 영업활동에 AI 기술을 접목하고 있다”며 “이를 통해 FC가 고객 상담과 맞춤형 보장 컨설팅에 더욱 집중할... ",
+   "url": "https://www.fntimes.com/html/view.php?ud=20261224130644299efc5ce4ae_18",
+   "naver": "https://www.fntimes.com/html/view.php?ud=20261224130644299efc5ce4ae_18"
+  },
+  {
+   "date": "2026-12-26 08:06",
+   "query": "보험 영업 AI",
+   "title": "[금융의 미래] '에이전트 AI'의 등장…판이 바뀐다",
+   "desc": "최근 보험영업의 중심에 선 독립대리점(GA)들이 내세우는 광고문구는 \"중첩되는 보험을 정리하고 합리적인 설계를 하라\"이다. 하지만 그 역할도 이제 에이전트 AI가 대신할 수 있다. 개인 금융 에이전트는 고객의 소득과... ",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318565",
+   "naver": "https://www.straightnews.co.kr/news/articleView.html?idxno=318565"
+  },
+  {
+   "date": "2026-12-26 06:00",
+   "query": "보험 판매중지",
+   "title": "기본소득 늘리고 청년농 붙잡는다⋯2027년 농정 10대 과제",
+   "desc": "경작 신고 등 참여 요건과 농업수입안정보험금 수령 여부 등에 따라 실제 지급액은 달라진다. 연구소는 제도가 시행되면 기준가격이 실제 경영비를 얼마나 보전하는지, 수확기 평균가격이 농가의 판매 여건을 제대로... ",
+   "url": "https://www.etoday.co.kr/news/view/2665352",
+   "naver": "https://www.etoday.co.kr/news/view/2665352"
+  },
+  {
+   "date": "2026-12-25 19:48",
+   "query": "보험 영업 AI",
+   "title": "[​리딩뱅크에서 리딩플랫폼으로, ​1등 금융 기준 다시 세운다①] '이재...",
+   "desc": "인공지능(AI)을 활용해 새로운 수익원을 발굴할 방침이다. 이코노믹리뷰 커버스토리는 KB금융이... 이달 10일에는 1973년생 오병주 KB손해보험 GA영업부문장을 차기 대표 후보로 추천하며 비은행 계열사로도 세대교체... ",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=760871",
+   "naver": "https://www.econovill.com/news/articleView.html?idxno=760871"
+  },
+  {
+   "date": "2026-12-25 10:38",
+   "query": "보험 영업 AI",
+   "title": "KB손보, 오병주號 밑그림 나왔다…'리딩 플랫폼' 향해 AX 가속",
+   "desc": "AI와 디지털 기술의 발전으로 규모에 기반한 금융회사의 경쟁우위가 약화하는 만큼 고객의 삶 전체를... 보험영업 못지않게 중요한 수익 축인 자산운용부문의 성장 기반도 강화했다. 연금융자본부를 자산운용부문 산하로... ",
+   "url": "https://www.apnews.kr/news/articleView.html?idxno=3054593",
+   "naver": "https://www.apnews.kr/news/articleView.html?idxno=3054593"
+  },
+  {
+   "date": "2026-12-25 08:30",
+   "query": "보험 영업 AI",
+   "title": "\"오늘은 이 고객에게 연락하세요\"…보험설계사 '사수' 된 AI",
+   "desc": "보험업계 관계자는 \"AI가 보험영업 전반에 활용되면서 설계매니저와 영업관리자의 역할도 달라질 것\"이라며 \"설계매니저는 가입 조건이 까다로운 고객의 보장설계에, 영업관리자는 설계사 개개인의 영업 역량을... ",
+   "url": "https://www.news1.kr/finance/insurance-card/6398182",
+   "naver": "https://n.news.naver.com/mnews/article/421/0009364860?sid=101"
+  },
+  {
+   "date": "2026-12-25 06:01",
+   "query": "보험 영업 AI",
+   "title": "[깐깐해진 IT보험 ㊤] AI 시대 덩치 커진 IDC, 보험사는 문턱 높였다…배...",
+   "desc": "건물과 장비를 보장하는 재산종합보험 외에 기계보험과 영업배상책임보험이 있고, 데이터센터 장애로 생긴... 과정에서 보험사가 추가 보험료를 요구하거나 조건을 조정하기도 한다. 인공지능(AI) 데이터센터가 늘면... ",
+   "url": "https://www.ddaily.co.kr/page/view/2026122410184823675",
+   "naver": "https://n.news.naver.com/mnews/article/138/0002253340?sid=105"
+  },
+  {
+   "date": "2026-12-25 06:00",
+   "query": "보험 판매중지",
+   "title": "기술수출 23조·'K-비만약' 탄생…2026 제약·바이오, 약가 개편에 반발...",
+   "desc": "먹는 임신중지약의 국내 첫 허가와 비대면 진료 제도화 등 국민의 의약품 접근성과 관련한 변화도... 알테오젠은 MSD의 면역항암제 '키트루다' 피하주사 제형 판매에 따라 올해 총 6500만 달러의 마일스톤(단계별 기술료)... ",
+   "url": "https://www.news1.kr/bio/pharmaceutical-bio/6395507",
+   "naver": "https://n.news.naver.com/mnews/article/421/0009364784?sid=103"
+  },
+  {
+   "date": "2026-12-24 06:30",
+   "query": "GA 시책",
+   "title": "배당 넘어 자본 확충도 제약…보험사 해약준비금 손질 임박",
+   "desc": "보험연구원은 계약 초기에 모집수수료와 시책비 등 사업비 지출이 늘어나면 보험계약마진(CSM·미래에... 당국은 지난 7월 법인보험대리점(GA) 소속 설계사에게도 초년도 모집수수료 지급 한도를 월납 보험료의 12배로... ",
+   "url": "https://view.asiae.co.kr/article/2026122316182087252",
+   "naver": "https://n.news.naver.com/mnews/article/277/0005860524?sid=101"
+  },
+  {
+   "date": "2026-12-23 13:48",
+   "query": "GA 시책",
+   "title": "한국MDRT협회, 2027년 회원 등록·세부 자격 기준 발표",
+   "desc": "등록 대상에는 MDRT협회 등록을 마친 이직자와 GA(법인보험대리점) 소속 설계사도 포함된다. 이직자는... 유지수수료와 보너스, 시책, 오버라이딩은 실적 산정에서 제외된다. 연간총수입 기준으로 신청하는 경우에는... ",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029587",
+   "naver": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029587"
+  },
+  {
+   "date": "2026-12-23 12:52",
+   "query": "GA 시책",
+   "title": "한국MDRT협회, 2027년 회원 자격 기준 개편… MDRT협회 사전 등록 필수",
+   "desc": "MDRT협회 등록을 완료한 이직자와 GA(법인보험대리점) 소속 설계사도 회원 등록 대상에 포함된다.... 유지수수료, 보너스, 시책, 오버라이딩 등은 성적 산정에 포함되지 않는다. 연간총수입 기준으로 신청할... ",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580208250011",
+   "naver": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580208250011"
+  },
+  {
+   "date": "2026-12-23 10:56",
+   "query": "GA 시책",
+   "title": "한국MDRT협회, 2027년 회원 등록 기준 발표",
+   "desc": "회원 등록 대상에는 MDRT협회 등록을 완료한 이직자와 법인보험대리점(GA) 소속 설계사도 포함된다.... 유지수수료와 보너스, 시책, 오버라이딩 등은 성적 산정에 포함되지 않는다. 연간총수입 기준으로 신청할... ",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03424326645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "naver": "https://n.news.naver.com/mnews/article/018/0006429842?sid=101"
+  },
+  {
+   "date": "2026-12-23 10:40",
+   "query": "보험 판매중지",
+   "title": "\"실손보험료 줄줄이 오른다는데\"...갈아타지 않고 부담 낮추는 방법은",
+   "desc": "장기체류자 보험료 납입 중지 제도를 안내했다. 먼저 2013년 3월 이전 가입해 재가입 조건이 없는 1·2세대... 가입 시기에 따라 보장 범위, 자기부담금, 보험료 산정 방식이 다르다. 초기 상품은 현재 판매되는 상품보다... ",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=332843",
+   "naver": "https://www.thepublic.kr/news/articleView.html?idxno=332843"
+  },
+  {
+   "date": "2026-12-23 00:46",
+   "query": "보험 절판",
+   "title": "보험 팔고 나면 끝? 고객 챙겨야 수수료 온전히 받는다",
+   "desc": "당장 연말에는 분급제 시행을 앞두고 ‘절판 마케팅’도 우려된다. 계약 초기에 수수료를 최대한 확보하려는 설계사들이 제도 변경을 이유로 연내 보험 가입이나 기존 계약의 재설계를 권유할 수 있어서다. 보험업계... ",
+   "url": "https://www.kmib.co.kr/article/20261222502020",
+   "naver": "https://n.news.naver.com/mnews/article/005/0001892877?sid=101"
+  },
+  {
+   "date": "2026-12-22 18:22",
+   "query": "보험 판매중지",
+   "title": "[현대코퍼레이션50년-18]두드려라, 그러면 열리리라",
+   "desc": "많은 시행착오를 거쳐 우리가 내린 결론은 특화된 상품이 부족한 입장에서 브랜드 마케팅식의 선진 판매방식... 그러나 공항은 이미 폐쇄되었고 일반 여객기 운항도 전면 중지되어, 일단 쿠웨이트에서 기본 생활필수품과... ",
+   "url": "https://www.thebigdata.co.kr/view.php?ud=202612221812233133570d99e4c8_23",
+   "naver": "https://www.thebigdata.co.kr/view.php?ud=202612221812233133570d99e4c8_23"
+  },
+  {
+   "date": "2026-12-22 11:03",
+   "query": "보험 판매중지",
+   "title": "손보사, 변호사 붙여줬더니 \"대표이사 고발\"…금감원은 '시누이'",
+   "desc": "22일 보험업계와 법조계에 따르면 대한변협은 최근 변호사 선임 현물급부 특약을 판매 중인 DB손해보험과 메리츠화재에 내용증명을 발송했다. 지난달 27일 공식 입장문에서 판매 중지를 요구한 데 이어, 불응 시 대표이사... ",
+   "url": "https://www.topdaily.kr/articles/113542",
+   "naver": "https://www.topdaily.kr/articles/113542"
+  },
+  {
+   "date": "2026-12-22 09:44",
+   "query": "보험 절판",
+   "title": "가입할 때만 친절했던 보험설계사…이제 고객 관리해야 수수료 받는다",
+   "desc": "당장 연말에는 분급제 시행을 앞두고 이른바 ‘절판 마케팅’에도 주의할 필요가 있다. 계약 초기에 수수료를 최대한 확보하려는 설계사들이 제도 변경을 앞세워 연내 보험 가입이나 기존 보험의 재설계를 권유할 수 있기... ",
+   "url": "https://www.kmib.co.kr/article/20261222500109",
+   "naver": "https://n.news.naver.com/mnews/article/005/0001892701?sid=101"
+  },
+  {
+   "date": "2026-12-22 07:02",
+   "query": "GA 시책",
+   "title": "[비바100] “보험 상품엔 죄가 없다”…AI가 영업 돕고 사람은 고객에 집...",
+   "desc": "◇ 수수료 분급제 시대…“얼마나 팔았느냐보다 얼마나 잘 유지하느냐” 내년 보험 판매수수료 분급제 시행을 앞두고 GA 업계의 경쟁 구도도 바뀔 전망이다. 높은 판매수수료와 시책, 정착지원금 등을 앞세워 설계사를... ",
+   "url": "https://www.viva100.com/article/20261221500063",
+   "naver": "https://www.viva100.com/article/20261221500063"
+  },
+  {
+   "date": "2026-12-22 06:50",
+   "query": "GA 시책",
+   "title": "[허정수칼럼] 보험회계 선진화의 이상과 엇나간 현실",
+   "desc": "원수보험사 수수료와 시책, GA 선지급과 정착지원금을 합친 실질 모집비용을 공개하고 관리해야 한다. 신계약 CSM보다 신계약비가 빠르게 커지는 보험사, 매출보다 선급비용이 빨리 증가하는 GA는 수익성을... ",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682018",
+   "naver": "https://n.news.naver.com/mnews/article/293/0000095199?sid=110"
+  },
+  {
+   "date": "2026-12-22 04:00",
+   "query": "보험 판매중지",
+   "title": "\"임신중지약 마침내 허가됐지만, 너무 오래 걸렸다\"",
+   "desc": "임신중지약이 허가되지 않았다. 원하지 않는 임신으로 약이 필요한 여성들은 소셜미디어에서 판매자를... 이 약을 들여오는 현대약품은 아직 건강보험 급여 신청 계획이 없다고 밝혔다. 위민온웹이 약을 제공하며 받는... ",
+   "url": "https://www.sidae.com/article/2026122113254129725",
+   "naver": "https://n.news.naver.com/mnews/article/417/0001168714?sid=102"
+  },
+  {
+   "date": "2026-12-21 16:06",
+   "query": "GA 시책",
+   "title": "내년 보험 판매수수료 분급제 시행…GA업계, 개편 준비 촉박",
+   "desc": "GA는 보험사가 제공한 한도와 실제 지급액을 바탕으로 자체 시책 등을 반영해 설계사 지급표를 작성해야 한다. 상품별 상한과 함께 첫해 지급수수료를 월납보험료의 12배 이내로 제한하는 '1200%룰'도 충족해야 한다. 정산... ",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372548",
+   "naver": "http://www.ftoday.co.kr/news/articleView.html?idxno=372548"
+  },
+  {
+   "date": "2026-12-20 10:54",
+   "query": "보험 절판",
+   "title": "[보험家] '내년 보험료 또 오르나'…실손 8~9%↑ 전망·기본자본 규제, ...",
+   "desc": "제3보험 CSM 쟁탈전의 두 얼굴…보장 확대 기회와 '절판 마케팅' 리스크 실손과 자동차보험의 수익성이 빠듯하고 기본자본 확충이 급선무로 떠오르면서, 생·손보사 모두 2027년 영업 화력을 이익 창출력이 높은... ",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577647641108",
+   "naver": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577647641108"
+  },
+  {
+   "date": "2026-12-19 12:48",
+   "query": "GA 시책",
+   "title": "KB손보 신계약 CSM 감소... 오병주, 수수료 개편기 채널 전략 시험대",
+   "desc": "정착지원금과 선지급 수수료, 판매 시책까지 한도 산정에 포함된다. 1200% 룰은 그동안 보험사가 GA에 주는 수수료에만 적용돼 왔으나 규제 차익을 줄이기 위해 GA가 소속 인력에 주는 수수료까지 적용 대상이... ",
+   "url": "https://www.pressman.kr/news/articleView.html?idxno=105040",
+   "naver": "https://www.pressman.kr/news/articleView.html?idxno=105040"
+  },
+  {
+   "date": "2026-12-19 06:16",
+   "query": "GA 시책",
+   "title": "[2026 금융 결산서③] 수익성 둔화·규제 강화…보험산업 재편 본격화",
+   "desc": "그동안 GA는 정착지원금과 시책, 선지급 수수료 등을 앞세워 설계사 유치 경쟁을 벌여 왔지만, 초년도 수수료 지급 한도와 분급 기간 확대로 단기 보상 중심의 영입 전략은 제약을 받게 됐다. 이에 따라 설계사의 장기... ",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895982",
+   "naver": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895982"
+  },
+  {
+   "date": "2026-12-18 14:48",
+   "query": "보험 절판",
+   "title": "암 주요치료비 가입한도 조정 가능성에 ‘절판’… 플랜비보험, 현행 기...",
+   "desc": "다만 연말 보험시장에서는 보장 축소나 보험료 인상을 앞세운 절판 영업이 이어지며 금융당국이 불완전판매를 경계해 왔다. 한도가 조정되더라도 상품과 보험사마다 적용 폭과 시점이 다를 수 있으므로 갱신 여부, 감액... ",
+   "url": "https://isplus.com/article/view/isp202612180064",
+   "naver": "https://n.news.naver.com/mnews/article/241/0003547418?sid=101"
+  },
+  {
+   "date": "2026-12-18 08:54",
+   "query": "GA 시책",
+   "title": "[2026 보험업 결산] ④커지는 GA 몸집…높아지는 규제 문턱",
+   "desc": "시책과 정착지원금 등에 대한 규제까지 맞물리면서 GA의 설계사 영입과 상품 판매 등 영업전략 전반에 변화가 불가피해졌다. ◇ 분급제 앞두고 추가 규제…GA업계 집단 반발 내년 판매수수료 4년 분급제 시행을 앞두고... ",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111017",
+   "naver": "http://www.fins.co.kr/news/articleView.html?idxno=111017"
+  },
+  {
+   "date": "2026-12-17 15:46",
+   "query": "GA 시책",
+   "title": "금감원 '보험모집감독반' 신설…규제 쏟아지는 보험시장, 성장 해법은?",
+   "desc": "또 다른 대형 GA 관계자는 \"보험 판매 과정에서 발생하는 문제는 GA만의 문제가 아니다\"라며 \"상품을 개발하고 수수료와 시책을 결정하는 보험사의 역할도 함께 고려해야 한다\"고 강조했다. 이어 \"GA의 판매 책임을... ",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907107",
+   "naver": "https://www.newsworks.co.kr/news/articleView.html?idxno=907107"
+  },
+  {
+   "date": "2026-12-17 14:36",
+   "query": "GA 시책",
+   "title": "수수료 분급제 앞둔 GA업계…보험계약 '유지율' 개선 총력",
+   "desc": "설계사에게 지급하는 정착지원금과 각종 시책도 인력 확보의 주요 수단이었다. 다만 2026년 7월부터 GA 소속 설계사에게도 1200%룰이 확대 적용되면서 설계사에게 지급하는 초년도 모집수수료가 월납 보험료의 12배... ",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026121710570713882",
+   "naver": "https://www.newsway.co.kr/news/view?ud=2026121710570713882"
+  },
+  {
+   "date": "2026-12-16 09:50",
+   "query": "GA 시책",
+   "title": "에이플러스에셋, 설계사 8927명 영업망에 차세대 ERP 구축 추진…디지털...",
+   "desc": "대형 GA의 사업적 강점이다. 회사는 분기보고서의 향후 개발계획을 통해 34개 원수사의 예상 수입액을 조회할 수 있는 IT 기반 시책 관리 시스템 구축 사업을 제시했다. 제휴 보험사별 수수료 및 판매 인센티브 관련 정보를... ",
+   "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101735",
+   "naver": "https://www.upkoreanews.kr/news/articleView.html?idxno=101735"
+  },
+  {
+   "date": "2026-12-16 06:00",
+   "query": "보험 절판",
+   "title": "간병보험 보장 줄고 판매수수료 체계 개편…연말 ‘신계약 경쟁’ 치열",
+   "desc": "연말을 앞두고 보험업계에 절판마케팅을 부추길 만한 요인이 잇따르고 있다. 간병보험 등 일부 상품의 보장 한도가 조정되는 데다 암·뇌심장질환보험의 정액형 담보 가입 한도 산정 기준도 강화될 예정이어서다. 여기에... ",
+   "url": "https://www.g-enews.com/view.php?ud=202612141420572906a6e8311f64_1",
+   "naver": "https://www.g-enews.com/view.php?ud=202612141420572906a6e8311f64_1"
+  },
+  {
+   "date": "2026-12-16 00:06",
+   "query": "보험 절판",
+   "title": "[김덕용의 바른 보험] 간병인 일당 구조개편, 소비자에게 득일까 독일까",
+   "desc": "하지만 자신에게 어떤 보장이 필요한지 살펴보지 않은 채 절판 마케팅에 쫓기듯 가입부터 하는 것은 오히려 독이 될 수도 있다. 평소 간병보험에 관심이 있었던 소비자라면 단순히 하루에 얼마의 보험금을 받을 수... ",
+   "url": "https://m.skyedaily.com/news_view.html?ID=316223",
+   "naver": "https://m.skyedaily.com/news_view.html?ID=316223"
+  },
+  {
+   "date": "2026-12-16 00:04",
+   "query": "보험 절판",
+   "title": "[스카이 View] 실손보험 절판 마케팅이 남긴 청구서",
+   "desc": "개혁의 성패는 보험사의 적자 감소가 아니라 국민이 합리적인 보험료로 필요한 치료를 받을 수 있느냐로 판단해야 한다. 17년 전 절판 마케팅에 열을 올렸던 것은 보험사였다. 그런데 그 청구서는 왜 소비자의 몫인가.",
+   "url": "https://m.skyedaily.com/news_view.html?ID=316159",
+   "naver": "https://m.skyedaily.com/news_view.html?ID=316159"
+  },
+  {
+   "date": "2026-12-15 13:26",
+   "query": "보험 절판",
+   "title": "[실손보험 30년①] 건강보험 있는데 또 보험을?…4000만명의 선택",
+   "desc": "한국소비자원에 따르면 표준화를 앞둔 2009년 8~9월 두 달 동안 절판 마케팅으로 체결된 실손보험 계약은 약 67만건에 달했다. 당시 보험업계 가집계에 따르면 같은 해 7월 손해보험사의 장기보험 월납 초회보험료는 약... ",
+   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131682",
+   "naver": "https://www.ntoday.co.kr/news/articleView.html?idxno=131682"
+  },
+  {
+   "date": "2026-12-14 11:24",
+   "query": "GA 시책",
+   "title": "보험설계사 수수료 분급제 눈앞… GA 영업판도 바뀌나",
+   "desc": "설계사에게 지급하는 정착지원금과 시책수수료도 한도 산정에 포함된다. 그동안 GA가 설계사를 영입하는 과정에서 활용해 온 금전적 유인에 제약이 생긴 가운데 수수료 분급까지 시행되면서 영업조직 운영 방식에도... ",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733387",
+   "naver": "http://www.the-biz.co.kr/news/articleView.html?idxno=733387"
+  },
+  {
+   "date": "2026-12-13 07:30",
+   "query": "GA 시책",
+   "title": "GA 소비자보호 평가 앞두고…업계, 기준 조정 요구",
+   "desc": "수수료 시책이 높은 상품의 판매가 특정 모집인 등에 집중될 경우 비교·설명의 적정성을 확인하고 개선 조치를 실시하는 내용도 포함된 것으로 알려졌다. 단순히 평가 항목을 축소하기보다는 GA의 업무 범위와 판매채널... ",
+   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110903",
+   "naver": "http://www.fins.co.kr/news/articleView.html?idxno=110903"
+  },
+  {
+   "date": "2026-12-12 06:02",
+   "query": "보험 절판",
+   "title": "보험료 인상·보장 축소 내세워…연말 보험시장 ‘절판마케팅’ 한창",
+   "desc": "쿠키뉴스=김미현 기자 | “1월 신계약부터 재가급여는 지금의 30%, 시설급여는 60% 수준까지 줄어들 예정입니다.” 내년 보험상품 개편을 앞두고 보장 축소와 보험료 인상을 내세운 ‘절판 마케팅’이 극성이다. 일부... ",
+   "url": "https://www.kukinews.com/article/view/kuk202612110157?mtm_campaign=naver",
+   "naver": "https://www.kukinews.com/article/view/kuk202612110157?mtm_campaign=naver"
+  },
+  {
+   "date": "2026-12-11 10:14",
+   "query": "GA 시책",
+   "title": "KB손해보험, 수수료 분급 앞두고 GA영업 수장 발탁",
+   "desc": "GA 설계사는 여러 회사의 상품을 취급하는 만큼 보험사들은 기본 수수료에 판매 실적에 따른 시책비를 얹어 자사 상품의 판매를 독려해 왔다. 올해 7월부터 GA가 소속 설계사에게 지급하는 첫해 모집수수료에도 월... ",
+   "url": "http://www.press9.kr/news/articleView.html?idxno=88196",
+   "naver": "http://www.press9.kr/news/articleView.html?idxno=88196"
+  },
+  {
+   "date": "2026-12-11 06:10",
+   "query": "GA 시책",
+   "title": "[2026 보험업계 10대 뉴스] 5세대 실손 출시, 설계사 1200%룰...국내외 대...",
+   "desc": "정착지원금과 시책수수료 등도 지급 한도에 포함됐다. 설계사 500명 이상 대형 GA는 보험계약 체결 과정에서 유사상품의 판매수수료 등급과 순위, 추천 사유 등을 소비자에게 설명해야 한다. 내년 1월부터는 보험... ",
+   "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=770096",
+   "naver": "http://www.consumernews.co.kr/news/articleView.html?idxno=770096"
+  },
+  {
+   "date": "2026-12-10 13:04",
+   "query": "GA 시책",
+   "title": "판매수수료 분급제 내달 시행…플랫폼 GA에 기회일까",
+   "desc": "기존 대형 GA가 정착지원금과 시책 등을 앞세워 경력 설계사를 영입해 왔다면 플랫폼 GA는 자체 서비스 이용자를 보험 상담으로 연결해 신규 고객 확보 비용과 외부 고객 데이터베이스(DB) 매입 부담을 줄일 수 있기... ",
+   "url": "https://www.viva100.com/article/20261210500644",
+   "naver": "https://www.viva100.com/article/20261210500644"
+  }
+ ]
+}
