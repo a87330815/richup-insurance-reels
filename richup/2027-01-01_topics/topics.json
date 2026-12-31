@@ -1,0 +1,3361 @@
+{
+ "made": "2027-01-01T08:20:16.055332+09:00",
+ "criteria": {
+  "required": true,
+  "max_age_days": 14,
+  "min_score": 6,
+  "min_impact": 2,
+  "ai_max_age_days": 30,
+  "ai_min_score": 5,
+  "knowhow_max_age_days": 60,
+  "_설명": "주제 검수 기준(contentagent/topics.py, 지점장 지시 2026-12-04). required=true 면 대본에 topic_review 기록 없으면 렌더 안 함."
+ },
+ "news_count": 302,
+ "practices": [
+  {
+   "id": "A1",
+   "name": "AI 에이전트가 매일 릴스 제작",
+   "what": "업계 뉴스 수집→대본→사진·음성 릴스까지 AI 에이전트가 매일 만들고 지점장이 확인 후 게시"
+  },
+  {
+   "id": "A2",
+   "name": "네이버 뉴스로 업계 소식 자동 수집",
+   "what": "GA·수수료·제재·판매중지 뉴스를 매일 모아 최신순으로 걸러 설계사용으로 정리"
+  },
+  {
+   "id": "A3",
+   "name": "설계사 모집 지원서 자동 접수",
+   "what": "구글폼 지원서 → 응답 시트 자동 정리 → 지점장 메일 알림"
+  },
+  {
+   "id": "A4",
+   "name": "보장점검 상담 DB 폼",
+   "what": "고객 보장점검 신청을 폼으로 받아 상담 DB 시트로 자동 정리(개인정보 동의 포함)"
+  },
+  {
+   "id": "A5",
+   "name": "주간미팅 PPT 자동 생성",
+   "what": "청약 실적 엑셀을 넣으면 본부 주간·월간 미팅 PPT가 자동으로 만들어짐"
+  }
+ ],
+ "passed_news": 7,
+ "passed_pool": 0,
+ "news": [
+  {
+   "type": "뉴스형",
+   "headline": "[보험업 재편②] GA에 영업하는 보험사들…달라지는 수수료 경쟁",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [
+    "수수료·시책",
+    "GA업계·채널"
+   ],
+   "score": 7,
+   "passed": true,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)",
+    "설계사 영향 +4: 수수료·시책·GA업계·채널",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [],
+   "urls": [
+    "https://www.smarttoday.co.kr/ko-kr/articles/115006"
+   ],
+   "titles": [
+    "[보험업 재편②] GA에 영업하는 보험사들…달라지는 수수료 경쟁"
+   ],
+   "id": "N1"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[단독] 다온경영지원단, 불법 모집수수료 36억원...업무정지 및 과태료...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [
+    "제재·처분",
+    "수수료·시책"
+   ],
+   "score": 7,
+   "passed": true,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)",
+    "설계사 영향 +4: 제재·처분·수수료·시책",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [],
+   "urls": [
+    "https://www.dailybrief.co.kr/news/articleView.html?idxno=7737"
+   ],
+   "titles": [
+    "[단독] 다온경영지원단, 불법 모집수수료 36억원...업무정지 및 과태료..."
+   ],
+   "id": "N2"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[단독] 홈인슈 보험대리점, 불법광고-무자격자 수수료 적발 \"과태료 10....",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [
+    "제재·처분",
+    "수수료·시책",
+    "GA업계·채널"
+   ],
+   "score": 7,
+   "passed": true,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)",
+    "설계사 영향 +4: 제재·처분·수수료·시책·GA업계·채널",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [],
+   "urls": [
+    "https://www.dailybrief.co.kr/news/articleView.html?idxno=7736"
+   ],
+   "titles": [
+    "[단독] 홈인슈 보험대리점, 불법광고-무자격자 수수료 적발 \"과태료 10...."
+   ],
+   "id": "N3"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "‘GA 내부통제’ 성적표 받아보니…업계가 판전사에 매달리는 이유",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [
+    "모집질서·불완전판매",
+    "GA업계·채널"
+   ],
+   "score": 7,
+   "passed": true,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)",
+    "설계사 영향 +4: 모집질서·불완전판매·GA업계·채널",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [],
+   "urls": [
+    "https://www.ekn.kr/web/view.php?key=20261230029389399"
+   ],
+   "titles": [
+    "‘GA 내부통제’ 성적표 받아보니…업계가 판전사에 매달리는 이유"
+   ],
+   "id": "N4"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[더벨][Sanction Radar] GA 내부통제 성적 나온다…'지사·DB 관리' 승부...",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [
+    "모집질서·불완전판매",
+    "GA업계·채널"
+   ],
+   "score": 7,
+   "passed": true,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)",
+    "설계사 영향 +4: 모집질서·불완전판매·GA업계·채널",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [],
+   "urls": [
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612111451210640107252"
+   ],
+   "titles": [
+    "[더벨][Sanction Radar] GA 내부통제 성적 나온다…'지사·DB 관리' 승부..."
+   ],
+   "id": "N5"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[금융 포커스] 수수료 경쟁 누르던 보험 준비금 푸는데…통제법은 아직...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [
+    "수수료·시책"
+   ],
+   "score": 6,
+   "passed": true,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)",
+    "설계사 영향 +3: 수수료·시책"
+   ],
+   "rejects": [],
+   "urls": [
+    "https://www.polinews.co.kr/news/articleView.html?idxno=751967"
+   ],
+   "titles": [
+    "[금융 포커스] 수수료 경쟁 누르던 보험 준비금 푸는데…통제법은 아직..."
+   ],
+   "id": "N6"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "김중현 메리츠화재 대표, 생성형 AI로 2만 N잡 설계사 고객 보장 분석·...",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 6,
+   "passed": true,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)",
+    "설계사·GA 직접 언급",
+    "AI 활용: 설계사 업무 '보장 분석'에 적용 가능"
+   ],
+   "rejects": [],
+   "urls": [
+    "https://www.fntimes.com/html/view.php?ud=202612281940549044ed56b8e1f8_18"
+   ],
+   "titles": [
+    "김중현 메리츠화재 대표, 생성형 AI로 2만 N잡 설계사 고객 보장 분석·..."
+   ],
+   "id": "N7"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "실손보험 놓친 진료비 찾는다…새해 달라지는 보험제도",
+   "first_date": "2026-12-30",
+   "latest_date": "2027-01-01",
+   "articles": 27,
+   "categories": [
+    "수수료·시책",
+    "GA업계·채널"
+   ],
+   "score": 9,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전, 첫 보도 2026-12-30)",
+    "설계사 영향 +4: 수수료·시책·GA업계·채널",
+    "설계사·GA 직접 언급",
+    "화제성 +2: 기사 27건"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-15_미청구실손찾기규정예고 '안 찾아간 실손보험금 1조원, 앱으로 찾게 됩니다' (겹치는 낱말 3년, 내역, 놓친, 미리, 미청구, 실손)"
+   ],
+   "urls": [
+    "https://www.cstimes.com/news/articleView.html?idxno=733984",
+    "https://www.etoday.co.kr/news/view/2667339",
+    "https://www.apnews.kr/news/articleView.html?idxno=3054781"
+   ],
+   "titles": [
+    "실손보험 놓친 진료비 찾는다…새해 달라지는 보험제도",
+    "실손24서 놓친 보험금 찾는다⋯키즈풀도 배상책임보험 의무화 [새해 달...",
+    "'놓친 실손' 찾아준다…2027년 보험제도 뭐가 달라지나",
+    "[새해 달라지는 보험 제도] 실손보험 미청구 진료 내역 한눈에 확인",
+    "[2027년 보험제도] 미청구 실손보험금 찾고 보험약관 쉬워진다"
+   ],
+   "id": "N8"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "[신년사] 김철주 생보협회장 \"장수위험 보장하는 새 연금상품 도입 추진...",
+   "first_date": "2026-12-11",
+   "latest_date": "2027-01-01",
+   "articles": 89,
+   "categories": [
+    "수수료·시책",
+    "법규·감독규정",
+    "판매중지·상품개정",
+    "GA업계·채널",
+    "자격·교육"
+   ],
+   "score": 9,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전, 첫 보도 2026-12-11)",
+    "설계사 영향 +4: 수수료·시책·법규·감독규정·판매중지·상품개정·GA업계·채널·자격·교육",
+    "설계사·GA 직접 언급",
+    "AI 활용: 설계사 업무 '코칭'에 적용 가능",
+    "화제성 +2: 기사 89건"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '신년사'",
+    "이미 만든 소재: 2026-12-09_이직정착지원금보증제외 '이직 정착지원금, 내년부터 보증 안 됩니다' (겹치는 낱말 개선, 과열, 부담, 요구, 인상, 정착)"
+   ],
+   "urls": [
+    "http://www.the-biz.co.kr/news/articleView.html?idxno=734450",
+    "https://www.seoultimes.news/news/article.html?no=2000104256",
+    "https://www.fetv.co.kr/news/articleView.html?idxno=316255"
+   ],
+   "titles": [
+    "[신년사] 김철주 생보협회장 \"장수위험 보장하는 새 연금상품 도입 추진...",
+    "[신년사] 김철주 생명보험협회장, 본업 다지고 연금·요양서 성장 기회...",
+    "[2027 신년사] 김철주 생보협회장 \"기본자본 K-ICS 정착 지원\"",
+    "[신년사2027] 김철주 생명보험협회장 \"연금보험 활성화 집중…본업 강화...",
+    "[신년사] 김철주 생보협회장 “본업 경쟁력 강화…사업영역 확대”"
+   ],
+   "id": "N9"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[2027 보험제도] 실손보험료 9.2% 인상…수수료 분급제 시행",
+   "first_date": "2026-12-22",
+   "latest_date": "2027-01-01",
+   "articles": 16,
+   "categories": [
+    "수수료·시책",
+    "GA업계·채널"
+   ],
+   "score": 9,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전, 첫 보도 2026-12-22)",
+    "설계사 영향 +4: 수수료·시책·GA업계·채널",
+    "설계사·GA 직접 언급",
+    "화제성 +2: 기사 16건"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-05_1월전절판영업 '1월 보험료 오르기 전, 이 영업은 위험합니다' (겹치는 낱말 갈아타기, 인상, 한국보험대리점협회)"
+   ],
+   "urls": [
+    "https://www.fetv.co.kr/news/articleView.html?idxno=316223",
+    "https://news.mtn.co.kr/article/2026123014492871824",
+    "https://www.fetv.co.kr/news/articleView.html?idxno=316091"
+   ],
+   "titles": [
+    "[2027 보험제도] 실손보험료 9.2% 인상…수수료 분급제 시행",
+    "실손보험료 평균 9.2% 인상…새해부터 달라지는 보험제도는",
+    "[2027 신년사] 김용태 GA협회장 \"수수료 분급제 안착 지원\"",
+    "[2027 신년사/김용태 한국보험대리점협회 회장] \"GA의 새로운 도약과 발...",
+    "김용태 GA협회장, 판매전문회사 법제화…소비자 보호 강화"
+   ],
+   "id": "N10"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "수수료 4년 나눠 받는다…보험사 ‘신계약 경쟁’서 ‘유지 관리’로",
+   "first_date": "2026-12-21",
+   "latest_date": "2026-12-31",
+   "articles": 29,
+   "categories": [
+    "수수료·시책",
+    "법규·감독규정",
+    "모집질서·불완전판매",
+    "GA업계·채널"
+   ],
+   "score": 9,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전, 첫 보도 2026-12-21)",
+    "설계사 영향 +4: 수수료·시책·법규·감독규정·모집질서·불완전판매·GA업계·채널",
+    "설계사·GA 직접 언급",
+    "화제성 +2: 기사 29건"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-31_대형GA내부통제평가 '대형 GA 70곳 중 52곳, 내부통제 '취약·위험'' (겹치는 낱말 3%, 34곳, 52곳, 60점, 70곳, 대형)"
+   ],
+   "urls": [
+    "https://www.sedaily.com/article/20133244?ref=naver",
+    "https://www.rcast.co.kr/news/articleView.html?idxno=32441",
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=331874"
+   ],
+   "titles": [
+    "수수료 4년 나눠 받는다…보험사 ‘신계약 경쟁’서 ‘유지 관리’로",
+    "1월부터 보험설계사 수수료 '나눠 받는다'…가입자에게 뭐가 달라지나",
+    "보험설계사 수수료 '4년 분급제' 시행…2029년부터 최대 7년",
+    "“보험 팔고 수수료 한꺼번에 못 받는다”…내년부터 최대 7년 분할 지...",
+    "대형 GA 중심, 시장 재편···4년 분급제 '코앞'"
+   ],
+   "id": "N11"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "김용태 보험GA협회장 \"판매수수료 추가 규제 합리적 제도 개선 추진\" [2...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [
+    "수수료·시책",
+    "법규·감독규정",
+    "GA업계·채널"
+   ],
+   "score": 7,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)",
+    "설계사 영향 +4: 수수료·시책·법규·감독규정·GA업계·채널",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://www.fntimes.com/html/view.php?ud=2026123120341170768a55064dd1_18"
+   ],
+   "titles": [
+    "김용태 보험GA협회장 \"판매수수료 추가 규제 합리적 제도 개선 추진\" [2..."
+   ],
+   "id": "N12"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "내일부터 보험수수료 4년 분급인데…새해 영업 전략도 못 짠 GA '비상'",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [
+    "수수료·시책",
+    "GA업계·채널"
+   ],
+   "score": 7,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)",
+    "설계사 영향 +4: 수수료·시책·GA업계·채널",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://www.news1.kr/finance/insurance-card/6404330"
+   ],
+   "titles": [
+    "내일부터 보험수수료 4년 분급인데…새해 영업 전략도 못 짠 GA '비상'"
+   ],
+   "id": "N13"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "1200%룰 시행에 달라진 GA 판도…토스인슈어런스, 플랫폼 경쟁력 강화",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [
+    "수수료·시책",
+    "GA업계·채널"
+   ],
+   "score": 7,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)",
+    "설계사 영향 +4: 수수료·시책·GA업계·채널",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=899802"
+   ],
+   "titles": [
+    "1200%룰 시행에 달라진 GA 판도…토스인슈어런스, 플랫폼 경쟁력 강화"
+   ],
+   "id": "N14"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "금감원 보험사 제재, 삼성생명·DB손보 6건씩 '최다'…10건 중 6건이 GA",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [
+    "제재·처분",
+    "GA업계·채널"
+   ],
+   "score": 7,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (2일 전)",
+    "설계사 영향 +4: 제재·처분·GA업계·채널",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-30_올해보험제재10건중6건GA '올해 보험 제재 122건, 10건 중 6건이 GA' (근거 기사 주소가 같음)"
+   ],
+   "urls": [
+    "https://www.consumernews.co.kr/news/articleView.html?idxno=771542"
+   ],
+   "titles": [
+    "금감원 보험사 제재, 삼성생명·DB손보 6건씩 '최다'…10건 중 6건이 GA"
+   ],
+   "id": "N15"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "대형 GA 10곳 중 7곳 내부통제 '취약'…외형 성장에 관리체계는 뒷걸음",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-30",
+   "articles": 2,
+   "categories": [
+    "모집질서·불완전판매",
+    "GA업계·채널"
+   ],
+   "score": 7,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (2일 전, 첫 보도 2026-12-28)",
+    "설계사 영향 +4: 모집질서·불완전판매·GA업계·채널",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-31_대형GA내부통제평가 '대형 GA 70곳 중 52곳, 내부통제 '취약·위험'' (근거 기사 주소가 같음)"
+   ],
+   "urls": [
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=331692",
+    "https://www.consumernews.co.kr/news/articleView.html?idxno=771480"
+   ],
+   "titles": [
+    "대형 GA 10곳 중 7곳 내부통제 '취약'…외형 성장에 관리체계는 뒷걸음",
+    "대형 GA 70곳 중 52곳 내부통제 '취약·위험'…지사형 90% 달해"
+   ],
+   "id": "N16"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[신년사] 하태경 보험연수원장 \"올해 독립경영 원년… 외부 인사 개입 ...",
+   "first_date": "2026-12-31",
+   "latest_date": "2027-01-01",
+   "articles": 3,
+   "categories": [
+    "자격·교육"
+   ],
+   "score": 6,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전, 첫 보도 2026-12-31)",
+    "설계사 영향 +2: 자격·교육",
+    "화제성 +1: 기사 3건"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '신년사'",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.the-biz.co.kr/news/articleView.html?idxno=734427",
+    "https://www.insnews.co.kr/news/articleView.html?idxno=94740",
+    "https://www.fntimes.com/html/view.php?ud=2026123017310478041b5a221379_18"
+   ],
+   "titles": [
+    "[신년사] 하태경 보험연수원장 \"올해 독립경영 원년… 외부 인사 개입 ...",
+    "[2027 신년사/하태경 보험연수원 원장] \"2027년 독립경영의 원년, 글로벌...",
+    "해킹조사조직 확대·파격 인사…박상원 원장, 역량 강화 '작심' [2027 금융..."
+   ],
+   "id": "N17"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "새해부터 설계사 분급제 시행… 금감원, 보험사 불러 '막판 점검'",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [
+    "수수료·시책"
+   ],
+   "score": 6,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)",
+    "설계사 영향 +3: 수수료·시책",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=309818"
+   ],
+   "titles": [
+    "새해부터 설계사 분급제 시행… 금감원, 보험사 불러 '막판 점검'"
+   ],
+   "id": "N18"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "[칼럼] AI 이체 실증, 승인 버튼이 면책 버튼 돼선 안 된다",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 6,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)",
+    "AI 활용: 설계사 업무 '녹취'에 적용 가능"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사·보험 영업 현장과 연결 없음"
+   ],
+   "urls": [
+    "https://www.raonnews.com/news/article.html?no=64055"
+   ],
+   "titles": [
+    "[칼럼] AI 이체 실증, 승인 버튼이 면책 버튼 돼선 안 된다"
+   ],
+   "id": "N19"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "생·손보협회 \"내년 보험 판매수수료 분급제 시행·기본자본비율 규제 ...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [
+    "수수료·시책"
+   ],
+   "score": 6,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)",
+    "설계사 영향 +3: 수수료·시책"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=309570"
+   ],
+   "titles": [
+    "생·손보협회 \"내년 보험 판매수수료 분급제 시행·기본자본비율 규제 ..."
+   ],
+   "id": "N20"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "우리금융, AI 내부통제 플랫폼 가동…BNK금융, 국산 AI 반도체 도입 [금...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [
+    "모집질서·불완전판매"
+   ],
+   "score": 6,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)",
+    "설계사 영향 +3: 모집질서·불완전판매"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "AI 일반론 — 설계사 업무에 바로 쓰는 구체적 활용법이 없음",
+    "설계사·보험 영업 현장과 연결 없음"
+   ],
+   "urls": [
+    "https://www.sisaon.co.kr/news/articleView.html?idxno=207370"
+   ],
+   "titles": [
+    "우리금융, AI 내부통제 플랫폼 가동…BNK금융, 국산 AI 반도체 도입 [금..."
+   ],
+   "id": "N21"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "금융사고 징후부터 임원 책무까지…AI가 내부통제",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [
+    "모집질서·불완전판매"
+   ],
+   "score": 6,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)",
+    "설계사 영향 +3: 모집질서·불완전판매"
+   ],
+   "rejects": [
+    "보험 업계와 무관"
+   ],
+   "urls": [
+    "http://www.4th.kr/news/articleView.html?idxno=2125204"
+   ],
+   "titles": [
+    "금융사고 징후부터 임원 책무까지…AI가 내부통제"
+   ],
+   "id": "N22"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "삼성생명, 반복된 제재에 25.8억 과징금·과태료...임원 8명 징계",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-29",
+   "articles": 2,
+   "categories": [
+    "제재·처분"
+   ],
+   "score": 6,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전, 첫 보도 2026-12-28)",
+    "설계사 영향 +3: 제재·처분"
+   ],
+   "rejects": [
+    "이미 만든 소재: 2026-12-30_올해보험제재10건중6건GA '올해 보험 제재 122건, 10건 중 6건이 GA' (겹치는 낱말 과태료, 반복된, 삼성생명)"
+   ],
+   "urls": [
+    "http://www.newslock.co.kr/news/articleView.html?idxno=143649",
+    "http://www.breaknews.com/1264585"
+   ],
+   "titles": [
+    "삼성생명, 반복된 제재에 25.8억 과징금·과태료...임원 8명 징계",
+    "\"보험료 더 받고 보험금 덜 지급\" 삼성생명 과징금..임원 8명 제재"
+   ],
+   "id": "N23"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "관세청, 올해 무역기반 재정·금융범죄 4천666억 적발",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [
+    "제재·처분"
+   ],
+   "score": 6,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)",
+    "설계사 영향 +3: 제재·처분"
+   ],
+   "rejects": [
+    "보험 업계와 무관"
+   ],
+   "urls": [
+    "https://www.taxtimes.co.kr/news/article.html?no=278454"
+   ],
+   "titles": [
+    "관세청, 올해 무역기반 재정·금융범죄 4천666억 적발"
+   ],
+   "id": "N24"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "자금세탁 검사 앞두고 고객 기록 2만7천건 조작…FIU, 제재 100건 공개",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [
+    "제재·처분"
+   ],
+   "score": 6,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)",
+    "설계사 영향 +3: 제재·처분"
+   ],
+   "rejects": [
+    "보험 업계와 무관"
+   ],
+   "urls": [
+    "https://www.raonnews.com/news/article.html?no=63993"
+   ],
+   "titles": [
+    "자금세탁 검사 앞두고 고객 기록 2만7천건 조작…FIU, 제재 100건 공개"
+   ],
+   "id": "N25"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[신년사] 이병래 손보협회장 \"실손보험 세대별 해법 모색… 비급여 관리...",
+   "first_date": "2026-12-31",
+   "latest_date": "2027-01-01",
+   "articles": 5,
+   "categories": [],
+   "score": 4,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전, 첫 보도 2026-12-31)",
+    "화제성 +1: 기사 5건"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '신년사'",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.the-biz.co.kr/news/articleView.html?idxno=734437",
+    "https://www.seoultimes.news/news/article.html?no=2000104257",
+    "https://weekly.hankooki.com/news/articleView.html?idxno=7201596"
+   ],
+   "titles": [
+    "[신년사] 이병래 손보협회장 \"실손보험 세대별 해법 모색… 비급여 관리...",
+    "[신년사] 이병래 손해보험협회장, \"변화의 흐름 정확히 읽고 능동적 대...",
+    "[신년사2027] 이병래 손해보험협회장 \"실손·자동차보험 체질 개선해야...",
+    "[신년사] 이병래 손보협회장 “수익구조 정상화·혁신성장 가속화”",
+    "[2027 신년사] 이병래 손해보험협회장 \"수익구조 정상화로 지속 가능한..."
+   ],
+   "id": "N26"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[신년사] “현장의 목소리로 세우는 의료기기산업의 정당한 가치”",
+   "first_date": "2026-12-31",
+   "latest_date": "2027-01-01",
+   "articles": 4,
+   "categories": [],
+   "score": 4,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전, 첫 보도 2026-12-31)",
+    "화제성 +1: 기사 4건"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '신년사'",
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337232",
+    "https://www.bosa.co.kr/news/articleView.html?idxno=3020145",
+    "https://www.dailypharm.com/user/news/346277?REFERER=NP"
+   ],
+   "titles": [
+    "[신년사] “현장의 목소리로 세우는 의료기기산업의 정당한 가치”",
+    "김영민 의료기기협회장 \"현장의 목소리로 의료기기산업의 정당한 가치 ...",
+    "[신년사] 한국의료기기산업협회 김영민 협회장",
+    "의료기기협회장 \"규제 합리화와 공정거래 추진\"[신년사]"
+   ],
+   "id": "N27"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-31",
+   "articles": 3,
+   "categories": [],
+   "score": 4,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전, 첫 보도 2026-12-30)",
+    "화제성 +1: 기사 3건"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '배당'",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.bloter.net/news/articleView.html?idxno=682911",
+    "https://bizhankook.com/articles/jung-kyung-sun-appointed-hyundai-marine-ceo.html",
+    "https://www.press9.kr/news/articleView.html?idxno=91225"
+   ],
+   "titles": [
+    "해약환급금준비금 39조 줄어든다는데…보험사 배당 재개 가를 변수는",
+    "입사 3년 만에 현대해상 사장 되는 정경선, 실적 개선·배당 재개 시험...",
+    "한화생명, 준비금 5조원대 줄어든다…배당 재개 청신호"
+   ],
+   "id": "N28"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "김철회 농협손보 대표 취임… 현장경영·수익성 강화 추진",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-31",
+   "articles": 5,
+   "categories": [],
+   "score": 4,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전, 첫 보도 2026-12-29)",
+    "화제성 +1: 기사 5건"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '취임'",
+    "AI 일반론 — 설계사 업무에 바로 쓰는 구체적 활용법이 없음",
+    "설계사·보험 영업 현장과 연결 없음"
+   ],
+   "urls": [
+    "https://www.insnews.co.kr/news/articleView.html?idxno=94804",
+    "https://www.joongangenews.com/news/articleView.html?idxno=574600",
+    "https://www.g-enews.com/view.php?ud=202612311558256390cd0bfacc1c_1"
+   ],
+   "titles": [
+    "김철회 농협손보 대표 취임… 현장경영·수익성 강화 추진",
+    "김철회 농협손보 대표 취임…'정도경영'으로 신뢰 쌓는다",
+    "김철회 NH농협손보 대표 취임…\"현장경영 보험 경쟁력 강화\"",
+    "김철회 농협손보 대표, 수익성 관리·AI 업무 혁신 추진 예고",
+    "성대규 동양생명 대표, 디지털 영업지원·AI 서비스 고도화…고객 접점..."
+   ],
+   "id": "N29"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "'행동하는 AI' 내달 뜬다···1분기 계좌이체·결제 실증",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-31",
+   "articles": 3,
+   "categories": [],
+   "score": 4,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (1일 전, 첫 보도 2026-12-30)",
+    "화제성 +1: 기사 3건"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "AI 일반론 — 설계사 업무에 바로 쓰는 구체적 활용법이 없음",
+    "설계사·보험 영업 현장과 연결 없음"
+   ],
+   "urls": [
+    "https://www.smartbizn.com/news/articleView.html?idxno=163971",
+    "https://www.newsis.com/view/NISX20261230_0003928812",
+    "https://www.businessplus.kr/news/articleView.html?idxno=122296"
+   ],
+   "titles": [
+    "'행동하는 AI' 내달 뜬다···1분기 계좌이체·결제 실증",
+    "내년 1분기 금융권 'AI 에이전트' 첫 실증…본인계좌 간 이체부터",
+    "[금융권 이모저모]삼성자산운용, 美 AI 에이전트 ETF 2주 수익률 13.44% 外"
+   ],
+   "id": "N30"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "동양·ABL생명, 핵심 임원 4명 교차 인사…55조 통합 보험사 출범 속도",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 3,
+   "categories": [],
+   "score": 4,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전, 첫 보도 2026-12-30)",
+    "화제성 +1: 기사 3건"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '인사'",
+    "AI 일반론 — 설계사 업무에 바로 쓰는 구체적 활용법이 없음",
+    "설계사·보험 영업 현장과 연결 없음"
+   ],
+   "urls": [
+    "https://www.newsworks.co.kr/news/articleView.html?idxno=908635",
+    "https://www.raonnews.com/news/article.html?no=63988",
+    "https://www.fetv.co.kr/news/articleView.html?idxno=316002"
+   ],
+   "titles": [
+    "동양·ABL생명, 핵심 임원 4명 교차 인사…55조 통합 보험사 출범 속도",
+    "내년 10월 통합 동양·ABL생명, 성대규 사장 \"AI 혁신 결합해 퍼스트 무...",
+    "[2027 키워드-M&A] '총자산 53조' 동양·ABL 통합법인 출범"
+   ],
+   "id": "N31"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "암 주요치료비 가입한도 조정 가능성에 ‘절판’… 플랜비보험, 현행 기...",
+   "first_date": "2026-12-18",
+   "latest_date": "2026-12-18",
+   "articles": 1,
+   "categories": [
+    "판매중지·상품개정"
+   ],
+   "score": 4,
+   "passed": false,
+   "reasons": [
+    "최신성 +1: 최근 보도 2026-12-18 (13일 전)",
+    "설계사 영향 +3: 판매중지·상품개정"
+   ],
+   "rejects": [
+    "점수 부족(4 < 6)"
+   ],
+   "urls": [
+    "https://isplus.com/article/view/isp202612180064"
+   ],
+   "titles": [
+    "암 주요치료비 가입한도 조정 가능성에 ‘절판’… 플랜비보험, 현행 기..."
+   ],
+   "id": "N32"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "하나금융지주 채용·연봉·복지… 함영주 회장과 3분기 역대 최대",
+   "first_date": "2027-01-01",
+   "latest_date": "2027-01-01",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089580"
+   ],
+   "titles": [
+    "하나금융지주 채용·연봉·복지… 함영주 회장과 3분기 역대 최대"
+   ],
+   "id": "N33"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[달라지는 금융정책] ① 대출액 4억·DSR 35% 넘으면 '고위험'...주담대 ...",
+   "first_date": "2027-01-01",
+   "latest_date": "2027-01-01",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음",
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://www.newspim.com/news/view/20261230000642"
+   ],
+   "titles": [
+    "[달라지는 금융정책] ① 대출액 4억·DSR 35% 넘으면 '고위험'...주담대 ..."
+   ],
+   "id": "N34"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "서기원은 회사통장, 김정남은 월급통장, 강성묵은 수출대금: KB·신한·하...",
+   "first_date": "2027-01-01",
+   "latest_date": "2027-01-01",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.huffingtonpost.kr/article/263411"
+   ],
+   "titles": [
+    "서기원은 회사통장, 김정남은 월급통장, 강성묵은 수출대금: KB·신한·하..."
+   ],
+   "id": "N35"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "이찬우 농협금융 회장 \"내년 '지속가능한 성장궤도'…안전판 역할 강화...",
+   "first_date": "2027-01-01",
+   "latest_date": "2027-01-01",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.news1.kr/finance/bank/6404744"
+   ],
+   "titles": [
+    "이찬우 농협금융 회장 \"내년 '지속가능한 성장궤도'…안전판 역할 강화..."
+   ],
+   "id": "N36"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[2027년 달라지는 것들] 출산지원금 최대 2000만원, 주거·세금·금융·일...",
+   "first_date": "2027-01-01",
+   "latest_date": "2027-01-01",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2027-01-01 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.newswhoplus.com/news/articleView.html?idxno=78618"
+   ],
+   "titles": [
+    "[2027년 달라지는 것들] 출산지원금 최대 2000만원, 주거·세금·금융·일..."
+   ],
+   "id": "N37"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[2026 보험업권 10대 뉴스] 성장의 방식도, 경쟁의 기준도 달라졌다",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음",
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "http://www.newslock.co.kr/news/articleView.html?idxno=143748"
+   ],
+   "titles": [
+    "[2026 보험업권 10대 뉴스] 성장의 방식도, 경쟁의 기준도 달라졌다"
+   ],
+   "id": "N38"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[박상민의 별별창업] 은행 방탄문에서 탄생한 누뱅크",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.kfenews.co.kr/news/articleView.html?idxno=671035"
+   ],
+   "titles": [
+    "[박상민의 별별창업] 은행 방탄문에서 탄생한 누뱅크"
+   ],
+   "id": "N39"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "오늘의 인사-헌법재판소, 외교부, 행정안전부 외",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '인사'",
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.khan.co.kr/article/202612311740001"
+   ],
+   "titles": [
+    "오늘의 인사-헌법재판소, 외교부, 행정안전부 외"
+   ],
+   "id": "N40"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[2027 이렇게 바뀐다-일자리] 인재 유입·안전망 동시 개편, 체류 유인 ...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.newsworks.co.kr/news/articleView.html?idxno=908845"
+   ],
+   "titles": [
+    "[2027 이렇게 바뀐다-일자리] 인재 유입·안전망 동시 개편, 체류 유인 ..."
+   ],
+   "id": "N41"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "iM라이프, CSM 증가분 77% 변액연금서 나왔다",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.bloter.net/news/articleView.html?idxno=682541"
+   ],
+   "titles": [
+    "iM라이프, CSM 증가분 77% 변액연금서 나왔다"
+   ],
+   "id": "N42"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[인사] KB손해보험, 2027년 부서장 인사…26명 신규 선임·26명 이동",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '인사'",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.thevaluenews.co.kr/news/view.php?idx=204961"
+   ],
+   "titles": [
+    "[인사] KB손해보험, 2027년 부서장 인사…26명 신규 선임·26명 이동"
+   ],
+   "id": "N43"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태 [...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음",
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "http://www.joseilbo.com/news/news_read.php?uid=582958&class=18&grp="
+   ],
+   "titles": [
+    "실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태 [..."
+   ],
+   "id": "N44"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[인사] 국민권익위원회 외",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '인사'",
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.hankookilbo.com/news/article/A2026123116420005638?did=NA"
+   ],
+   "titles": [
+    "[인사] 국민권익위원회 외"
+   ],
+   "id": "N45"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "수가·규제·수출 혁신…의료기기산업 도약 이끈다",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.bokuennews.com/news/article.html?no=289474"
+   ],
+   "titles": [
+    "수가·규제·수출 혁신…의료기기산업 도약 이끈다"
+   ],
+   "id": "N46"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "새해부터 보험 제도 뭐가 바뀌나...\"미청구 실손보험금 3년 치 앱으로 조...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음",
+    "이미 만든 소재: 2026-12-15_미청구실손찾기규정예고 '안 찾아간 실손보험금 1조원, 앱으로 찾게 됩니다' (겹치는 낱말 3년, 미청구, 실손, 앱으)"
+   ],
+   "urls": [
+    "https://www.greened.kr/news/articleView.html?idxno=359196"
+   ],
+   "titles": [
+    "새해부터 보험 제도 뭐가 바뀌나...\"미청구 실손보험금 3년 치 앱으로 조..."
+   ],
+   "id": "N47"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "Kwangwoon University holds research internship achievement presentation",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)"
+   ],
+   "urls": [
+    "https://www.koreatimes.co.kr/path/A2026123114190000401"
+   ],
+   "titles": [
+    "Kwangwoon University holds research internship achievement presentation"
+   ],
+   "id": "N48"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "금융당국, 해약환급금준비금 개편 불구···신용도 개선 효과 '제한적'",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.finomy.com/news/articleView.html?idxno=271529"
+   ],
+   "titles": [
+    "금융당국, 해약환급금준비금 개편 불구···신용도 개선 효과 '제한적'"
+   ],
+   "id": "N49"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "새해 프리랜서 원천징수 2.2%로 인하…보험설계사는 3.3% 유지",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (겹치는 낱말 2%, 3%, 원천징수, 유지, 인하, 프리랜서)"
+   ],
+   "urls": [
+    "https://www.raonnews.com/news/article.html?no=64065"
+   ],
+   "titles": [
+    "새해 프리랜서 원천징수 2.2%로 인하…보험설계사는 3.3% 유지"
+   ],
+   "id": "N50"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "국산 비만약·CAR-T 시대 개막 … K바이오 뒤흔든 약가 대수술·첫 전면...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150115.html"
+   ],
+   "titles": [
+    "국산 비만약·CAR-T 시대 개막 … K바이오 뒤흔든 약가 대수술·첫 전면..."
+   ],
+   "id": "N51"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[더벨][영상 | People & Story] 충성심 금지한 승부사…대통령은 왜 김용...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612311100593400102770"
+   ],
+   "titles": [
+    "[더벨][영상 | People & Story] 충성심 금지한 승부사…대통령은 왜 김용..."
+   ],
+   "id": "N52"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[2027년 이렇게 달라진다] 출산 최대 2천만원·결혼 100만원…18세 첫 국...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.4th.kr/news/articleView.html?idxno=2125303"
+   ],
+   "titles": [
+    "[2027년 이렇게 달라진다] 출산 최대 2천만원·결혼 100만원…18세 첫 국..."
+   ],
+   "id": "N53"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "한화손해보험, 기본자본 2147억원 늘렸다…탄탄해진 재무체력 앞세워 자...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.upkoreanews.kr/news/articleView.html?idxno=101976"
+   ],
+   "titles": [
+    "한화손해보험, 기본자본 2147억원 늘렸다…탄탄해진 재무체력 앞세워 자..."
+   ],
+   "id": "N54"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[2027 금융 무엇이 바뀌나] 非은행권 'PF 한도' 신설·중금리 인정 폭 확...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음",
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519480"
+   ],
+   "titles": [
+    "[2027 금융 무엇이 바뀌나] 非은행권 'PF 한도' 신설·중금리 인정 폭 확..."
+   ],
+   "id": "N55"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "아이에프에이, 보험 AI 서비스 영역 확대… TV조선 경영대상 4차산업경...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "AI 일반론 — 설계사 업무에 바로 쓰는 구체적 활용법이 없음",
+    "설계사·보험 영업 현장과 연결 없음"
+   ],
+   "urls": [
+    "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080053.html"
+   ],
+   "titles": [
+    "아이에프에이, 보험 AI 서비스 영역 확대… TV조선 경영대상 4차산업경..."
+   ],
+   "id": "N56"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[데스크칼럼] 2026년 은행은 이자로 벌고 증권사는 장세를 탔다..고객에...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (0일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://kpenews.com/View.aspx?No=4381097"
+   ],
+   "titles": [
+    "[데스크칼럼] 2026년 은행은 이자로 벌고 증권사는 장세를 탔다..고객에..."
+   ],
+   "id": "N57"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[오늘의 브릿지경제 1면] 공정위, 네이버·두나무 합병 불허⋯ 해당 시...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.viva100.com/article/20261230500871"
+   ],
+   "titles": [
+    "[오늘의 브릿지경제 1면] 공정위, 네이버·두나무 합병 불허⋯ 해당 시..."
+   ],
+   "id": "N58"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[Who Is ?] 김남구 한국투자금융지주 대표이사 회장",
+   "first_date": "2026-12-27",
+   "latest_date": "2026-12-31",
+   "articles": 2,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (1일 전, 첫 보도 2026-12-27)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.businesspost.co.kr/BP?command=article_view&num=455220",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=454901"
+   ],
+   "titles": [
+    "[Who Is ?] 김남구 한국투자금융지주 대표이사 회장",
+    "[Who Is ?] 송근석 HK이노엔 대표이사 사장"
+   ],
+   "id": "N59"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "보험판매사 따로 뒀다가… 실적악화에 고민 커진 생보사",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (1일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음",
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004477"
+   ],
+   "titles": [
+    "보험판매사 따로 뒀다가… 실적악화에 고민 커진 생보사"
+   ],
+   "id": "N60"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "기술수출 ‘훈풍’·약가인하 ‘한파’…기로에 선 제약바이오산업 [20...",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.kukinews.com/article/view/kuk202612300164?mtm_campaign=naver"
+   ],
+   "titles": [
+    "기술수출 ‘훈풍’·약가인하 ‘한파’…기로에 선 제약바이오산업 [20..."
+   ],
+   "id": "N61"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[2026 금융입법 결산] 혁신에 길 열고 불법에 빗장…올해 성과는",
+   "first_date": "2026-12-31",
+   "latest_date": "2026-12-31",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-31 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.kbanker.co.kr/news/articleView.html?idxno=226807"
+   ],
+   "titles": [
+    "[2026 금융입법 결산] 혁신에 길 열고 불법에 빗장…올해 성과는"
+   ],
+   "id": "N62"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[아듀 2026 금융결산-下] 실적 떠받치던 투자수익 '역풍'…보험·저축은...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519241"
+   ],
+   "titles": [
+    "[아듀 2026 금융결산-下] 실적 떠받치던 투자수익 '역풍'…보험·저축은..."
+   ],
+   "id": "N63"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[미리보는 이데일리 신문] 킹달러 VS 킹위안…G2 통화전쟁 격화",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=05664566645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+   ],
+   "titles": [
+    "[미리보는 이데일리 신문] 킹달러 VS 킹위안…G2 통화전쟁 격화"
+   ],
+   "id": "N64"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "이석현 현대해상 대표, 태아보험 가입설계에 AI 접목…설계 소요 시간 ...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "AI 일반론 — 설계사 업무에 바로 쓰는 구체적 활용법이 없음",
+    "설계사·보험 영업 현장과 연결 없음"
+   ],
+   "urls": [
+    "https://www.fntimes.com/html/view.php?ud=202612301603005472ed56b8e1f8_18"
+   ],
+   "titles": [
+    "이석현 현대해상 대표, 태아보험 가입설계에 AI 접목…설계 소요 시간 ..."
+   ],
+   "id": "N65"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "보험설계사 경쟁력, '계약 유지·관리'가 좌우",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)"
+   ],
+   "urls": [
+    "https://www.fnnews.com/news/202612301817462187"
+   ],
+   "titles": [
+    "보험설계사 경쟁력, '계약 유지·관리'가 좌우"
+   ],
+   "id": "N66"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[현장에서]2026 금융권 마무리 키워드 '노조 반발'…새해에도 이어질까",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://news.bizwatch.co.kr/article/finance/2026/12/30/0020"
+   ],
+   "titles": [
+    "[현장에서]2026 금융권 마무리 키워드 '노조 반발'…새해에도 이어질까"
+   ],
+   "id": "N67"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[고견을 듣는다] “세상은 절대 혼자 아냐… ‘사람 살리는 금융’으로...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.dt.co.kr/article/12103269?ref=naver"
+   ],
+   "titles": [
+    "[고견을 듣는다] “세상은 절대 혼자 아냐… ‘사람 살리는 금융’으로..."
+   ],
+   "id": "N68"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "금융권, AI 위험관리도 공시…생물다양성까지 확대",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "AI 일반론 — 설계사 업무에 바로 쓰는 구체적 활용법이 없음",
+    "설계사·보험 영업 현장과 연결 없음"
+   ],
+   "urls": [
+    "http://www.4th.kr/news/articleView.html?idxno=2125251"
+   ],
+   "titles": [
+    "금융권, AI 위험관리도 공시…생물다양성까지 확대"
+   ],
+   "id": "N69"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "굿리치, 보신각서 '종신보험의 종' 나눈다…연말 이벤트 예고",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "홍보·사회공헌·행사성 기사: '이벤트'",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.newsis.com/view/NISX20261230_0003929891"
+   ],
+   "titles": [
+    "굿리치, 보신각서 '종신보험의 종' 나눈다…연말 이벤트 예고"
+   ],
+   "id": "N70"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "예보 4급 이어 5급 직원도 세종 이전 철회 촉구",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.yna.co.kr/view/AKR20261230143000002?input=1195m"
+   ],
+   "titles": [
+    "예보 4급 이어 5급 직원도 세종 이전 철회 촉구"
+   ],
+   "id": "N71"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "현대해상·한화손보도 수혜 기대… 보험주 주주환원 물꼬 트이나",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519307"
+   ],
+   "titles": [
+    "현대해상·한화손보도 수혜 기대… 보험주 주주환원 물꼬 트이나"
+   ],
+   "id": "N72"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "호텔 숙박에 방문재활까지…손보사, 보험금 넘어 환자 돌봄 '각축'",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.ftoday.co.kr/news/articleView.html?idxno=373211"
+   ],
+   "titles": [
+    "호텔 숙박에 방문재활까지…손보사, 보험금 넘어 환자 돌봄 '각축'"
+   ],
+   "id": "N73"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "현대해상, 운전자보험 법률서비스 확대…변호사 선임 지원 강화",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '선임'",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.lkp.news/news/articleView.html?idxno=87766"
+   ],
+   "titles": [
+    "현대해상, 운전자보험 법률서비스 확대…변호사 선임 지원 강화"
+   ],
+   "id": "N74"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "코스피 9000 시대의 명암…전쟁·고금리·반도체가 뒤흔든 한 해 [2026 금...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.joseilbo.com/news/news_read.php?uid=582876&class=18&grp="
+   ],
+   "titles": [
+    "코스피 9000 시대의 명암…전쟁·고금리·반도체가 뒤흔든 한 해 [2026 금..."
+   ],
+   "id": "N75"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "AIA생명, 6분기 연속 사업비 예실차 손실...누적 317억 '생보업계 최대'",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.greened.kr/news/articleView.html?idxno=359067"
+   ],
+   "titles": [
+    "AIA생명, 6분기 연속 사업비 예실차 손실...누적 317억 '생보업계 최대'"
+   ],
+   "id": "N76"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "“보험만 잘 팔면 돈 번다더니”…새해부터 보험설계사 돈 버는 방식 ‘...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://www.mk.co.kr/article/12246044"
+   ],
+   "titles": [
+    "“보험만 잘 팔면 돈 번다더니”…새해부터 보험설계사 돈 버는 방식 ‘..."
+   ],
+   "id": "N77"
+  },
+  {
+   "type": "AI 활용형",
+   "headline": "[체험기] 'AI 비서'로 메일 정리부터 광고 전화 수신 거부…새해맞이 '디...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "AI 일반론 — 설계사 업무에 바로 쓰는 구체적 활용법이 없음",
+    "설계사·보험 영업 현장과 연결 없음"
+   ],
+   "urls": [
+    "http://www.dailypop.kr/news/articleView.html?idxno=106368"
+   ],
+   "titles": [
+    "[체험기] 'AI 비서'로 메일 정리부터 광고 전화 수신 거부…새해맞이 '디..."
+   ],
+   "id": "N78"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "한화생명, 신속민원 처리기간 54.5% 단축…금융소비자보호 체계 강화",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 2,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전, 첫 보도 2026-12-30)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.polinews.co.kr/news/articleView.html?idxno=751960",
+    "https://www.joongangenews.com/news/articleView.html?idxno=574200"
+   ],
+   "titles": [
+    "한화생명, 신속민원 처리기간 54.5% 단축…금융소비자보호 체계 강화",
+    "한화생명, 신속민원 처리시간 '반나절' 단축...고객 여정 혁신 앞장"
+   ],
+   "id": "N79"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "새해부터 놀이터·병원·문신업자 의무보험 확대",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.naeil.com/news/read/614135?ref=naver"
+   ],
+   "titles": [
+    "새해부터 놀이터·병원·문신업자 의무보험 확대"
+   ],
+   "id": "N80"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[금융레이더] JB금융/BNK금융/iM뱅크/카카오페이/삼성생명/한화손보/NH농...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612300934421190272"
+   ],
+   "titles": [
+    "[금융레이더] JB금융/BNK금융/iM뱅크/카카오페이/삼성생명/한화손보/NH농..."
+   ],
+   "id": "N81"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[2026 은행권 10대 뉴스] 이익의 풍년, 신뢰의 흉년",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (1일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.newslock.co.kr/news/articleView.html?idxno=143672"
+   ],
+   "titles": [
+    "[2026 은행권 10대 뉴스] 이익의 풍년, 신뢰의 흉년"
+   ],
+   "id": "N82"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[금융, 안전지대는 없다] ③'이상 없다'던 우리은행, 두 달 만에 뚫렸다",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (2일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://theviewers.co.kr/View.aspx?No=4376589"
+   ],
+   "titles": [
+    "[금융, 안전지대는 없다] ③'이상 없다'던 우리은행, 두 달 만에 뚫렸다"
+   ],
+   "id": "N83"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "생보사 ‘보험사기 소송’ 전부승소율 4.2%p↑…삼성·한화·교보 빅 3는...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (2일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.ceoscoredaily.com/page/view/2026122521133599526"
+   ],
+   "titles": [
+    "생보사 ‘보험사기 소송’ 전부승소율 4.2%p↑…삼성·한화·교보 빅 3는..."
+   ],
+   "id": "N84"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "히트뉴스 기자들이 골랐습니다, 2026년 엄지척 의약품 8選",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (2일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.hitnews.co.kr/news/articleView.html?idxno=82086"
+   ],
+   "titles": [
+    "히트뉴스 기자들이 골랐습니다, 2026년 엄지척 의약품 8選"
+   ],
+   "id": "N85"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[광화문]금융감독행정 쇄신의 첫 시험대",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (2일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.mt.co.kr/opinion/2026/12/30/2026122915311081275"
+   ],
+   "titles": [
+    "[광화문]금융감독행정 쇄신의 첫 시험대"
+   ],
+   "id": "N86"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "금감원 2인자 거쳐 금융권 요직으로",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (2일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.sidae.com/article/2026122912580572338"
+   ],
+   "titles": [
+    "금감원 2인자 거쳐 금융권 요직으로"
+   ],
+   "id": "N87"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "['26 금융권 결산 中] 투자손익에 울고 웃은 보험사…영업·자본구조 변...",
+   "first_date": "2026-12-30",
+   "latest_date": "2026-12-30",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-30 (2일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음",
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://news.tf.co.kr/read/economy/2406548.htm"
+   ],
+   "titles": [
+    "['26 금융권 결산 中] 투자손익에 울고 웃은 보험사…영업·자본구조 변..."
+   ],
+   "id": "N88"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[2026 증권시장 10대 뉴스] 조용한 날 없던 여의도…축포와 경보음 사이",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.newslock.co.kr/news/articleView.html?idxno=143552"
+   ],
+   "titles": [
+    "[2026 증권시장 10대 뉴스] 조용한 날 없던 여의도…축포와 경보음 사이"
+   ],
+   "id": "N89"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "동양생명, 해약준비금 완화로 배당 여력 커지나",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '배당'",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.newspost.kr/news/articleView.html?idxno=228924"
+   ],
+   "titles": [
+    "동양생명, 해약준비금 완화로 배당 여력 커지나"
+   ],
+   "id": "N90"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "NH농협금융지주 '논란'들로 확 꼬인 연말, '낙하산 회장' '금감원 점검 ...",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.businesspost.co.kr/BP?command=article_view&num=455530"
+   ],
+   "titles": [
+    "NH농협금융지주 '논란'들로 확 꼬인 연말, '낙하산 회장' '금감원 점검 ..."
+   ],
+   "id": "N91"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "미래에셋생명, 보장성·변액보험 투트랙 전략 가속…수익성 과제",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=899289"
+   ],
+   "titles": [
+    "미래에셋생명, 보장성·변액보험 투트랙 전략 가속…수익성 과제"
+   ],
+   "id": "N92"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "내년부터 월 80만원 벌면 고용보험 가입…실업급여 보험료율 2%로 인상",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.metroseoul.co.kr/article/20261229500993"
+   ],
+   "titles": [
+    "내년부터 월 80만원 벌면 고용보험 가입…실업급여 보험료율 2%로 인상"
+   ],
+   "id": "N93"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[파워인터뷰] 김성욱 보만세 대표 \"설계사가 커야 회사도 산다...중립성...",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://www.joongangenews.com/news/articleView.html?idxno=574022"
+   ],
+   "titles": [
+    "[파워인터뷰] 김성욱 보만세 대표 \"설계사가 커야 회사도 산다...중립성..."
+   ],
+   "id": "N94"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "고객 연락처 허위 기재하고 검사자료는 조작… 자금세탁방지 위반 백태",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.hankookilbo.com/news/article/A2026122910520005894?did=NA"
+   ],
+   "titles": [
+    "고객 연락처 허위 기재하고 검사자료는 조작… 자금세탁방지 위반 백태"
+   ],
+   "id": "N95"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "'아이지넷, 보험 가망고객 DB 판매↑ 1~3Q 영업익 369%↑'…더밸류연구소...",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.thevaluenews.co.kr/news/view.php?idx=204847"
+   ],
+   "titles": [
+    "'아이지넷, 보험 가망고객 DB 판매↑ 1~3Q 영업익 369%↑'…더밸류연구소..."
+   ],
+   "id": "N96"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "\"감독하던 농협금융 수장으로\"…이세훈 앞에 놓인 취업심사, 강태영과 ...",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://news.tf.co.kr/read/economy/2406458.htm"
+   ],
+   "titles": [
+    "\"감독하던 농협금융 수장으로\"…이세훈 앞에 놓인 취업심사, 강태영과 ..."
+   ],
+   "id": "N97"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "배양숙 글로벌인사이트포럼 대표 - 나를 지킨 인문학을 다음 세대에게 ...",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403158"
+   ],
+   "titles": [
+    "배양숙 글로벌인사이트포럼 대표 - 나를 지킨 인문학을 다음 세대에게 ..."
+   ],
+   "id": "N98"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[퇴직연금, 누가 굴리나(中)] 금융사들, 수탁법인 세울 길 열리지만 출...",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (2일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.globalepic.co.kr/view.php?ud=2026122908150999847cc35ccc5c_29"
+   ],
+   "titles": [
+    "[퇴직연금, 누가 굴리나(中)] 금융사들, 수탁법인 세울 길 열리지만 출..."
+   ],
+   "id": "N99"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[Who Is ?] 송미령 농림축산식품부 장관",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (3일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.businesspost.co.kr/BP?command=article_view&num=455369"
+   ],
+   "titles": [
+    "[Who Is ?] 송미령 농림축산식품부 장관"
+   ],
+   "id": "N100"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[5세대 실손, 반년 성적표②] 가입자·보험사·설계사 모두 '요지부동'…...",
+   "first_date": "2026-12-29",
+   "latest_date": "2026-12-29",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-29 (3일 전)",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "이미 만든 소재: 2026-11-30_초기실손할인 '2013년 전 실손, 이번 달 바뀐 점' (겹치는 낱말 5세, 가입자, 실손)"
+   ],
+   "urls": [
+    "https://www.news2day.co.kr/article/20261228500289"
+   ],
+   "titles": [
+    "[5세대 실손, 반년 성적표②] 가입자·보험사·설계사 모두 '요지부동'…..."
+   ],
+   "id": "N101"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "한은 국회로, 예보 청와대로…금융권 이전 반대 물결",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-28",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-28 (3일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://weekly.hankooki.com/news/articleView.html?idxno=7200887"
+   ],
+   "titles": [
+    "한은 국회로, 예보 청와대로…금융권 이전 반대 물결"
+   ],
+   "id": "N102"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "금감원 안창국 첫 출근 무산…노조 \"깜깜이 권한행사\"",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-28",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-28 (3일 전)"
+   ],
+   "rejects": [
+    "홍보·사회공헌·행사성 기사: '행사'",
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.4th.kr/news/articleView.html?idxno=2125051"
+   ],
+   "titles": [
+    "금감원 안창국 첫 출근 무산…노조 \"깜깜이 권한행사\""
+   ],
+   "id": "N103"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "금감원 부원장 인사...수석부원장 안창국, 자본시장 서재완 임명",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-28",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-28 (3일 전)"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '인사'",
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.peoplewatch.co.kr/article/view/ppw202612280019"
+   ],
+   "titles": [
+    "금감원 부원장 인사...수석부원장 안창국, 자본시장 서재완 임명"
+   ],
+   "id": "N104"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[보험분쟁 실록] 퇴직하면 끊기는 단체실손…개인실손으로 전환하려면",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-28",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-28 (3일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.tfmedia.co.kr/news/article.html?no=210172"
+   ],
+   "titles": [
+    "[보험분쟁 실록] 퇴직하면 끊기는 단체실손…개인실손으로 전환하려면"
+   ],
+   "id": "N105"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[KB금융지주 인사추적] 이재근 첫 연말 인사… 재무·리스크관리 발탁,...",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-28",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-28 (3일 전)"
+   ],
+   "rejects": [
+    "주가·실적·인사 기사: '인사'",
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088784"
+   ],
+   "titles": [
+    "[KB금융지주 인사추적] 이재근 첫 연말 인사… 재무·리스크관리 발탁,..."
+   ],
+   "id": "N106"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "보험사 해약환급금준비금 39조원 줄어든다…사업비 규제는 강화",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-28",
+   "articles": 1,
+   "categories": [],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "최신성 +3: 최근 보도 2026-12-28 (3일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://news.mtn.co.kr/article/2026122810540559707"
+   ],
+   "titles": [
+    "보험사 해약환급금준비금 39조원 줄어든다…사업비 규제는 강화"
+   ],
+   "id": "N107"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[스카이 View] 실손보험 절판 마케팅이 남긴 청구서",
+   "first_date": "2026-12-16",
+   "latest_date": "2026-12-16",
+   "articles": 1,
+   "categories": [
+    "판매중지·상품개정"
+   ],
+   "score": 3,
+   "passed": false,
+   "reasons": [
+    "설계사 영향 +3: 판매중지·상품개정"
+   ],
+   "rejects": [
+    "오래된 소식(최근 보도 2026-12-16, 16일 전 > 기준 14일)"
+   ],
+   "urls": [
+    "https://m.skyedaily.com/news_view.html?ID=316159"
+   ],
+   "titles": [
+    "[스카이 View] 실손보험 절판 마케팅이 남긴 청구서"
+   ],
+   "id": "N108"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[에코프로비엠 리스크] 오창 사망사고 벌금 1억원… 캐나다선 1567억원 ...",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-28",
+   "articles": 1,
+   "categories": [],
+   "score": 2,
+   "passed": false,
+   "reasons": [
+    "최신성 +2: 최근 보도 2026-12-28 (4일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088660"
+   ],
+   "titles": [
+    "[에코프로비엠 리스크] 오창 사망사고 벌금 1억원… 캐나다선 1567억원 ..."
+   ],
+   "id": "N109"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[삶] \"여직원은 하루에 30번 욕설 들어요…남직원은 안 듣는다는데\"",
+   "first_date": "2026-12-28",
+   "latest_date": "2026-12-28",
+   "articles": 1,
+   "categories": [],
+   "score": 2,
+   "passed": false,
+   "reasons": [
+    "최신성 +2: 최근 보도 2026-12-28 (4일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.yna.co.kr/view/AKR20261227057300546?input=1195m"
+   ],
+   "titles": [
+    "[삶] \"여직원은 하루에 30번 욕설 들어요…남직원은 안 듣는다는데\""
+   ],
+   "id": "N110"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "'우리아이자립펀드' 노후 자산까지⋯\"개인연금·IRP 연계해야\"",
+   "first_date": "2026-12-27",
+   "latest_date": "2026-12-27",
+   "articles": 1,
+   "categories": [],
+   "score": 2,
+   "passed": false,
+   "reasons": [
+    "최신성 +2: 최근 보도 2026-12-27 (4일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "http://www.inews24.com/view/9992004"
+   ],
+   "titles": [
+    "'우리아이자립펀드' 노후 자산까지⋯\"개인연금·IRP 연계해야\""
+   ],
+   "id": "N111"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "기본소득 늘리고 청년농 붙잡는다⋯2027년 농정 10대 과제",
+   "first_date": "2026-12-26",
+   "latest_date": "2026-12-26",
+   "articles": 1,
+   "categories": [],
+   "score": 2,
+   "passed": false,
+   "reasons": [
+    "최신성 +2: 최근 보도 2026-12-26 (6일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.etoday.co.kr/news/view/2665352"
+   ],
+   "titles": [
+    "기본소득 늘리고 청년농 붙잡는다⋯2027년 농정 10대 과제"
+   ],
+   "id": "N112"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "기술수출 23조·'K-비만약' 탄생…2026 제약·바이오, 약가 개편에 반발...",
+   "first_date": "2026-12-25",
+   "latest_date": "2026-12-25",
+   "articles": 1,
+   "categories": [],
+   "score": 2,
+   "passed": false,
+   "reasons": [
+    "최신성 +2: 최근 보도 2026-12-25 (7일 전)"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.news1.kr/bio/pharmaceutical-bio/6395507"
+   ],
+   "titles": [
+    "기술수출 23조·'K-비만약' 탄생…2026 제약·바이오, 약가 개편에 반발..."
+   ],
+   "id": "N113"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "한국MDRT협회, 2027년 회원 등록·세부 자격 기준 발표",
+   "first_date": "2026-12-23",
+   "latest_date": "2026-12-23",
+   "articles": 3,
+   "categories": [],
+   "score": 2,
+   "passed": false,
+   "reasons": [
+    "최신성 +1: 최근 보도 2026-12-23 (8일 전, 첫 보도 2026-12-23)",
+    "화제성 +1: 기사 3건"
+   ],
+   "rejects": [
+    "보험 업계와 무관",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.nbntv.co.kr/news/articleView.html?idxno=4029587",
+    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580208250011",
+    "https://www.edaily.co.kr/News/Read?newsId=03424326645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+   ],
+   "titles": [
+    "한국MDRT협회, 2027년 회원 등록·세부 자격 기준 발표",
+    "한국MDRT협회, 2027년 회원 자격 기준 개편… MDRT협회 사전 등록 필수",
+    "한국MDRT협회, 2027년 회원 등록 기준 발표"
+   ],
+   "id": "N114"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[비바100] “보험 상품엔 죄가 없다”…AI가 영업 돕고 사람은 고객에 집...",
+   "first_date": "2026-12-22",
+   "latest_date": "2026-12-22",
+   "articles": 1,
+   "categories": [],
+   "score": 1,
+   "passed": false,
+   "reasons": [
+    "최신성 +1: 최근 보도 2026-12-22 (10일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음",
+    "이미 만든 소재: 2026-12-23_설계사원천징수3퍼센트유지 '내년 원천징수 3%→2%, 보험설계사는 빠졌습니다' (같은 이슈 묶음 '판매수수료 개편(분급제·수수료 한도·1200%룰)'을 이미 다룸)"
+   ],
+   "urls": [
+    "https://www.viva100.com/article/20261221500063"
+   ],
+   "titles": [
+    "[비바100] “보험 상품엔 죄가 없다”…AI가 영업 돕고 사람은 고객에 집..."
+   ],
+   "id": "N115"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[허정수칼럼] 보험회계 선진화의 이상과 엇나간 현실",
+   "first_date": "2026-12-22",
+   "latest_date": "2026-12-22",
+   "articles": 1,
+   "categories": [],
+   "score": 1,
+   "passed": false,
+   "reasons": [
+    "최신성 +1: 최근 보도 2026-12-22 (10일 전)"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.bloter.net/news/articleView.html?idxno=682018"
+   ],
+   "titles": [
+    "[허정수칼럼] 보험회계 선진화의 이상과 엇나간 현실"
+   ],
+   "id": "N116"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "금감원 '보험모집감독반' 신설…규제 쏟아지는 보험시장, 성장 해법은?",
+   "first_date": "2026-12-17",
+   "latest_date": "2026-12-17",
+   "articles": 1,
+   "categories": [],
+   "score": 1,
+   "passed": false,
+   "reasons": [
+    "최신성 +1: 최근 보도 2026-12-17 (14일 전)",
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)"
+   ],
+   "urls": [
+    "https://www.newsworks.co.kr/news/articleView.html?idxno=907107"
+   ],
+   "titles": [
+    "금감원 '보험모집감독반' 신설…규제 쏟아지는 보험시장, 성장 해법은?"
+   ],
+   "id": "N117"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "에이플러스에셋, 설계사 8927명 영업망에 차세대 ERP 구축 추진…디지털...",
+   "first_date": "2026-12-16",
+   "latest_date": "2026-12-16",
+   "articles": 1,
+   "categories": [],
+   "score": 0,
+   "passed": false,
+   "reasons": [
+    "설계사·GA 직접 언급"
+   ],
+   "rejects": [
+    "오래된 소식(최근 보도 2026-12-16, 15일 전 > 기준 14일)",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)"
+   ],
+   "urls": [
+    "https://www.upkoreanews.kr/news/articleView.html?idxno=101735"
+   ],
+   "titles": [
+    "에이플러스에셋, 설계사 8927명 영업망에 차세대 ERP 구축 추진…디지털..."
+   ],
+   "id": "N118"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[김덕용의 바른 보험] 간병인 일당 구조개편, 소비자에게 득일까 독일까",
+   "first_date": "2026-12-16",
+   "latest_date": "2026-12-16",
+   "articles": 1,
+   "categories": [],
+   "score": 0,
+   "passed": false,
+   "reasons": [],
+   "rejects": [
+    "오래된 소식(최근 보도 2026-12-16, 16일 전 > 기준 14일)",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://m.skyedaily.com/news_view.html?ID=316223"
+   ],
+   "titles": [
+    "[김덕용의 바른 보험] 간병인 일당 구조개편, 소비자에게 득일까 독일까"
+   ],
+   "id": "N119"
+  },
+  {
+   "type": "뉴스형",
+   "headline": "[실손보험 30년①] 건강보험 있는데 또 보험을?…4000만명의 선택",
+   "first_date": "2026-12-15",
+   "latest_date": "2026-12-15",
+   "articles": 1,
+   "categories": [],
+   "score": 0,
+   "passed": false,
+   "reasons": [],
+   "rejects": [
+    "오래된 소식(최근 보도 2026-12-15, 16일 전 > 기준 14일)",
+    "설계사 실무가 바뀌는 내용이 아님(수수료·제재·판매중지·법규·GA 업계 아님)",
+    "설계사가 '내 얘기'로 느낄 연결고리 없음"
+   ],
+   "urls": [
+    "https://www.ntoday.co.kr/news/articleView.html?idxno=131682"
+   ],
+   "titles": [
+    "[실손보험 30년①] 건강보험 있는데 또 보험을?…4000만명의 선택"
+   ],
+   "id": "N120"
+  }
+ ],
+ "pool": [
+  {
+   "type": "이슈성 정보형",
+   "topic": "1200%룰과 수수료 분급 개편",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P1"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "판매수수료 공시(GA 수수료 비교공시)",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P2"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "승환계약 규제와 비교설명 의무",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P3"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "경유계약·명의대여 제재 사례",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P4"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "특별이익 제공 금지 범위",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P5"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "GA 내부통제·준법감시 강화",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P6"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "설계사 유지율·13회차 관리",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P7"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "예정이율 변경과 보험료 영향",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P8"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "무·저해지 상품 규제",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P9"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "불완전판매 비율 공시",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P10"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "보험설계사 자격시험·등록·교육 이수",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P11"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "초회 상담 흐름(TA→니즈 환기→보장분석)",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P12"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "거절 처리 유형별 대응",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P13"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "소개 요청 타이밍",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P14"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "완전판매 체크리스트",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P15"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "제판분리와 GA 시장 재편",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P16"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "설계사 정착지원금 규제",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P17"
+  },
+  {
+   "type": "이슈성 정보형",
+   "topic": "보험 비교·추천 플랫폼과 GA 영업",
+   "passed": false,
+   "linked": [],
+   "reasons": [],
+   "rejects": [
+    "최근 이슈와 연결 없음 — 지금 올리면 교과서 일반론"
+   ],
+   "id": "P18"
+  }
+ ],
+ "made_count": 42
+}
